@@ -1,0 +1,18 @@
+# Python environments
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+# Simulation results
+results/*
+!results/.gitkeep
+# Local reports and secrets
+environment_report.txt
+.env
+.env.*
+!.env.example
+.vscode/*.local.json
