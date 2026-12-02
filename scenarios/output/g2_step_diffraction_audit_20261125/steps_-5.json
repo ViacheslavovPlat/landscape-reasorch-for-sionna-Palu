@@ -1,0 +1,70 @@
+[
+  {
+    "side": "west",
+    "origin": [
+      -11,
+      0,
+      -2.5
+    ],
+    "hit": true,
+    "distance_m": 1.0,
+    "primitive": 25,
+    "shape": "[PLYMesh[\n  name = \"b_-5_11_3.5e+09_ground.ply\",\n  bbox = BoundingBox3f[\n    min = [-200, -200, -5],\n    max = [200, 200, 0]\n  ],\n  vertex_count = 52,\n  vertices = [624 B of vertex data],\n  face_count = 26,\n  faces = [312 B of face data],\n  face_normals = 1,\n  bsdf = ITURadioMaterial type=concrete\n                   eta_r=5.240\n                   sigma=0.123\n                   thickness=0.100\n                   scattering_coefficient=0.000\n                   xpd_coefficient=0.000\n]]",
+    "position": [
+      -10.0,
+      0.0,
+      -2.5
+    ]
+  },
+  {
+    "side": "east",
+    "origin": [
+      11,
+      0,
+      -2.5
+    ],
+    "hit": true,
+    "distance_m": 1.0,
+    "primitive": 21,
+    "shape": "[PLYMesh[\n  name = \"b_-5_11_3.5e+09_ground.ply\",\n  bbox = BoundingBox3f[\n    min = [-200, -200, -5],\n    max = [200, 200, 0]\n  ],\n  vertex_count = 52,\n  vertices = [624 B of vertex data],\n  face_count = 26,\n  faces = [312 B of face data],\n  face_normals = 1,\n  bsdf = ITURadioMaterial type=concrete\n                   eta_r=5.240\n                   sigma=0.123\n                   thickness=0.100\n                   scattering_coefficient=0.000\n                   xpd_coefficient=0.000\n]]",
+    "position": [
+      10.0,
+      0.0,
+      -2.5
+    ]
+  },
+  {
+    "side": "south",
+    "origin": [
+      0,
+      -11,
+      -2.5
+    ],
+    "hit": true,
+    "distance_m": 1.0,
+    "primitive": 19,
+    "shape": "[PLYMesh[\n  name = \"b_-5_11_3.5e+09_ground.ply\",\n  bbox = BoundingBox3f[\n    min = [-200, -200, -5],\n    max = [200, 200, 0]\n  ],\n  vertex_count = 52,\n  vertices = [624 B of vertex data],\n  face_count = 26,\n  faces = [312 B of face data],\n  face_normals = 1,\n  bsdf = ITURadioMaterial type=concrete\n                   eta_r=5.240\n                   sigma=0.123\n                   thickness=0.100\n                   scattering_coefficient=0.000\n                   xpd_coefficient=0.000\n]]",
+    "position": [
+      0.0,
+      -10.0,
+      -2.5
+    ]
+  },
+  {
+    "side": "north",
+    "origin": [
+      0,
+      11,
+      -2.5
+    ],
+    "hit": true,
+    "distance_m": 1.0,
+    "primitive": 23,
+    "shape": "[PLYMesh[\n  name = \"b_-5_11_3.5e+09_ground.ply\",\n  bbox = BoundingBox3f[\n    min = [-200, -200, -5],\n    max = [200, 200, 0]\n  ],\n  vertex_count = 52,\n  vertices = [624 B of vertex data],\n  face_count = 26,\n  faces = [312 B of face data],\n  face_normals = 1,\n  bsdf = ITURadioMaterial type=concrete\n                   eta_r=5.240\n                   sigma=0.123\n                   thickness=0.100\n                   scattering_coefficient=0.000\n                   xpd_coefficient=0.000\n]]",
+    "position": [
+      0.0,
+      10.0,
+      -2.5
+    ]
+  }
+]

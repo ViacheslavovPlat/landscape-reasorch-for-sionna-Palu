@@ -1,0 +1,38 @@
+[
+  {
+    "candidate": "C1",
+    "status": "ГИПОТЕЗА",
+    "water_fraction_hypothesis": 0.00811092081435372,
+    "land_area_m2_hypothesis": 991889.0791856463,
+    "land_area_km2_hypothesis": 0.9918890791856463,
+    "destroyed_all_square": 65,
+    "destroyed_on_land_hypothesis": 65,
+    "destroyed_in_water_hypothesis": 0,
+    "destroyed_per_land_km2_hypothesis": 65.5315209774926,
+    "all_destroyed_divided_by_land_km2": 65.5315209774926
+  },
+  {
+    "candidate": "C2",
+    "status": "ГИПОТЕЗА",
+    "water_fraction_hypothesis": 0.6551978202131559,
+    "land_area_m2_hypothesis": 344802.17978684406,
+    "land_area_km2_hypothesis": 0.3448021797868441,
+    "destroyed_all_square": 237,
+    "destroyed_on_land_hypothesis": 237,
+    "destroyed_in_water_hypothesis": 0,
+    "destroyed_per_land_km2_hypothesis": 687.3506430455656,
+    "all_destroyed_divided_by_land_km2": 687.3506430455656
+  },
+  {
+    "candidate": "C3",
+    "status": "ГИПОТЕЗА",
+    "water_fraction_hypothesis": 0.0,
+    "land_area_m2_hypothesis": 1000000.0,
+    "land_area_km2_hypothesis": 1.0,
+    "destroyed_all_square": 86,
+    "destroyed_on_land_hypothesis": 86,
+    "destroyed_in_water_hypothesis": 0,
+    "destroyed_per_land_km2_hypothesis": 86.0,
+    "all_destroyed_divided_by_land_km2": 86.0
+  }
+]

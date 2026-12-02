@@ -1,0 +1,20 @@
+{
+  "missing": 530,
+  "missing_by_mask_class": {
+    "0": 0,
+    "1": 0,
+    "2": 530
+  },
+  "missing_water_hypothesis": 503,
+  "missing_land_hypothesis": 27,
+  "missing_on_window_edge": 0,
+  "water_disagree": 170,
+  "water_total": 4224,
+  "water_fraction": 0.04024621212121212,
+  "water_disagreement_distance_quantiles_m": [
+    0.6943570424090063,
+    57.61189916362737,
+    462.63713539655856,
+    632.4965854441814
+  ]
+}

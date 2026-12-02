@@ -1,0 +1,13 @@
+{
+  "river_source": "EMSR317 07 PALU v3 hydrography_l BH140-River name Binangga Palu, or_src_id 994",
+  "group_selection": "bbox from 99-point component, coordinates and class/side filters",
+  "n": 102,
+  "distance_to_river_m_p10_median_p90": [
+    5.677088053569879,
+    30.871393306815655,
+    93.33874944646698
+  ],
+  "within_30m_count": 48,
+  "warning": "river is source 994 and therefore not independent of OSM; proximity does not verify historical water boundaries or width",
+  "distance_threshold_30m": "diagnostic assumption comparable to raster resolution, not acceptance criterion"
+}

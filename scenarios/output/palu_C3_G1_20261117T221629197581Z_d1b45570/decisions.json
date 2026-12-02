@@ -1,0 +1,29 @@
+{
+  "buffer_B_m": 400,
+  "default_height_H0_m": 6,
+  "default_height_sensitivity_m": [
+    3,
+    9
+  ],
+  "wall_material_itu": "concrete",
+  "carrier_frequency_GHz": 3.5,
+  "tx_position_xy_utm_m": [
+    817500,
+    9901500
+  ],
+  "tx_height_above_local_ground_m": 150,
+  "drone_heights_above_local_ground_m": [
+    151
+  ],
+  "user_height_m": 1.5,
+  "coverage_threshold_dB": -100,
+  "rss_metrics_enabled": false,
+  "ohsome_base_url": "https://api.heigit.org/ohsome-api/v2/",
+  "notes": {
+    "status": "assumptions confirmed by user 2026-11-17",
+    "tx": "C3 center, user confirmed; building footprint check pending",
+    "threshold": "-100 dB path gain, model comparison assumption, not measured service threshold",
+    "H0_sensitivity": "3 and 9 m, not measured",
+    "drone_height": "151 m above local ground"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "stage": 0,
+  "started_at_utc": "2026-11-08T11:05:48.273274+00:00",
+  "data_request_time_utc": null,
+  "source": "Installed Sionna RT built-in simple_street_canyon; no network request",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "executable": "D:\\Drone_Sim_Sionna\\.venv\\Scripts\\python.exe",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "sionna-rt": "2.2.0",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.4",
+    "osmnx": "2.1.1",
+    "geopandas": "1.2.0",
+    "shapely": "2.2.0",
+    "trimesh": "5.2.0",
+    "pytest": "9.2.0"
+  },
+  "missing_packages": [],
+  "gpu": [
+    "NVIDIA GeForce RTX 4060 Laptop GPU"
+  ],
+  "status": "failed",
+  "mitsuba_backend": "cuda_ad_mono_polarized",
+  "api_signatures": {
+    "load_scene": "(filename: 'str | None' = None, merge_shapes: 'bool' = True, merge_shapes_exclude_regex: 'str | None' = None, remove_duplicate_vertices: 'bool' = False) -> 'Scene'",
+    "Scene.add": "(self, item: 'sionna.rt.SceneObject | sionna.rt.RadioDevice | RadioMaterialBase | list[sionna.rt.SceneObject | sionna.rt.RadioDevice | RadioMaterialBase]') -> 'None'",
+    "Transmitter": "(name: str, position: mitsuba.Point3f, orientation: mitsuba.Point3f | None = None, look_at: Union[mitsuba.Point3f, Self, NoneType] = None, velocity: mitsuba.Vector3f | None = None, power_dbm=44, color: Tuple[float, float, float] = (1.0, 0.0, 0.0), display_radius: float | None = None)",
+    "Receiver": "(name: str, position: mitsuba.Point3f, orientation: mitsuba.Point3f | None = None, look_at: Union[mitsuba.Point3f, Self, NoneType] = None, velocity: mitsuba.Vector3f | None = None, color: Tuple[float, float, float] = (0.4, 0.8, 0.4), display_radius: float | None = None)",
+    "PlanarArray": "(*, num_rows: int, num_cols: int, vertical_spacing: float = 0.5, horizontal_spacing: float = 0.5, pattern: str, **kwargs)",
+    "PathSolver": "(deterministic: bool = False)",
+    "PathSolver.__call__": "(self, scene: sionna.rt.scene.Scene, max_depth: int = 3, max_num_paths_per_src: int = 1000000, samples_per_src: int = 1000000, synthetic_array: bool = True, los: bool = True, specular_reflection: bool = True, diffuse_reflection: bool = False, refraction: bool = True, diffraction: bool = False, edge_diffraction: bool = False, diffraction_lit_region: bool = True, seed: int = 42) -> sionna.rt.path_solvers.paths.Paths"
+  },
+  "parameters": {
+    "stage": 0,
+    "status": "ПРЕДПОЛОЖЕНИЕ: диагностический опыт, не параметры Палу",
+    "coordinate_system": "Локальные координаты встроенной сцены, метры, Z вверх; географическая привязка отсутствует",
+    "frequency_hz": 3500000000,
+    "tx_position_m": [
+      0,
+      0,
+      60
+    ],
+    "rx_position_m": [
+      0,
+      10,
+      60
+    ],
+    "position_rationale": "ПРЕДПОЛОЖЕНИЕ: высота 60 м выбрана выше всей сцены. Измеренная через scene.mi_scene.bbox() верхняя граница Z = 50.9438 м. Первая попытка на Z=10 м дала ноль допустимых прямых путей; причина отсутствия пути отдельно не исследована.",
+    "orientation_rad": [
+      0,
+      0,
+      0
+    ],
+    "tx_power_dbm": 0,
+    "array": {
+      "num_rows": 1,
+      "num_cols": 1,
+      "vertical_spacing": 0.5,
+      "horizontal_spacing": 0.5,
+      "pattern": "iso",
+      "polarization": "V",
+      "polarization_model": "tr38901_2"
+    },
+    "array_spacing_note": "Интервалы API заданы в длинах волн; при одной антенне не влияют на её размещение. Координаты геометрии — метры.",
+    "solver": {
+      "max_depth": 0,
+      "max_num_paths_per_src": 1000,
+      "samples_per_src": 1000,
+      "synthetic_array": true,
+      "los": true,
+      "specular_reflection": false,
+      "diffuse_reflection": false,
+      "refraction": false,
+      "diffraction": false,
+      "edge_diffraction": false,
+      "diffraction_lit_region": false,
+      "seed": 42
+    },
+    "deterministic": true,
+    "street_check": {
+      "status": "ПРЕДПОЛОЖЕНИЕ: диагностический уличный линк, не Палу",
+      "tx_xy_m": [
+        -20,
+        0
+      ],
+      "rx_xy_m": [
+        0,
+        0
+      ],
+      "antenna_height_above_floor_m": 1.5,
+      "floor_shape_id": "mesh-floor",
+      "position_source": "XY выбраны в свободном коридоре y=0 между AABB зданий установленной simple_street_canyon. Z пола измеряется из bbox mesh-floor при каждом запуске. Коридор и планарность пола проверяются программно.",
+      "max_depth": 1,
+      "samples_per_src": 100000,
+      "max_num_paths_per_src": 10000,
+      "fspl_tolerance_db": 0.01,
+      "tolerance_note": "Инженерный диагностический допуск, не согласованная независимая физическая приёмка. Сравнивается исключительно прямой путь при iso/V и одинаковой высоте антенн.",
+      "speed_of_light_m_s": 299792458,
+      "speed_of_light_source": "Точное значение скорости света в вакууме в СИ; сверяется с scipy.constants.speed_of_light, используемой установленной Sionna RT в Scene.wavelength",
+      "formula": "FSPL_dB = 20*log10(4*pi*d_m*f_hz/c_m_s); L_direct_dB = -10*log10(Re(a)^2+Im(a)^2); delta_dB = L_direct_dB - FSPL_dB"
+    },
+    "rationale": "Одна антенна на каждом конце и только прямой путь позволяют проверить запуск без исследования многолучевого распространения. Частота и мощность не описывают реальную сеть. Геометрия и материалы взяты без изменений из установленной Sionna RT."
+  },
+  "assumptions_sha256": "12e930e0b0ad5894b12130ce6a6622dc6ebc5f20c6e0c51e9f299dc75b9cb108",
+  "script_sha256": "d9a81ed9cb2f18f3abc260dd5dd001d81f951224815615a19136b68e5f18f2ab",
+  "scene_file": "D:\\Drone_Sim_Sionna\\.venv\\Lib\\site-packages\\sionna\\rt\\scenes\\simple_street_canyon\\simple_street_canyon.xml",
+  "scene_asset_sha256": {
+    "meshes\\building_1.ply": "b8d90a9dc1813d9415187808c8e2d143fbde98d406b5a1eef90d6374aaef3886",
+    "meshes\\building_2.ply": "68b2d70c2c8f2e11f4bf7075757323076c806f2a7e9282e357373512973a374d",
+    "meshes\\building_3.ply": "626e25b2e41490e643bdc982e161e93149141cede7e3f3b0715a3ef1a5f6b538",
+    "meshes\\building_4.ply": "8ef103c850e286c3dd152c350c567565e63a261ea738b5e6fbd75fa6481eacc5",
+    "meshes\\building_5.ply": "65844f67abe2262753429d9a26aaf9d83df487f11e517c4c9ecc041710dfa996",
+    "meshes\\building_6.ply": "da449d68dbe60531d14f8d2c3ed1841ab97d98e6d453eb7a098d905bd175cc92",
+    "meshes\\floor.ply": "638802fa86a5e6961418784d3873d89556e21f0227ae0f67455f8d71fba90756",
+    "simple_street_canyon.xml": "02e4c97a82dfa3fbcc42a1742ed28a3b64fdeeeb962a15f505445b38a9179dc0"
+  },
+  "scene_object_count": 5,
+  "valid_mask_shape": [
+    1,
+    1,
+    1
+  ],
+  "number_of_paths": 1,
+  "error": "ValueError: Expected one TX/RX with one antenna each",
+  "finished_at_utc": "2026-11-08T11:05:53.922734+00:00"
+}

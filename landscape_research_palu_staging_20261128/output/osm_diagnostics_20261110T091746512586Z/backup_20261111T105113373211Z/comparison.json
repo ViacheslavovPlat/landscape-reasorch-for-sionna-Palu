@@ -1,0 +1,137 @@
+[
+  {
+    "candidate": "C1",
+    "date": "2018-09-27T23:59:59Z",
+    "building_denominator": null,
+    "height_tag_fraction": null,
+    "point_denominator": 64,
+    "status": "unavailable",
+    "error": "Network probe unavailable"
+  },
+  {
+    "candidate": "C2",
+    "date": "2018-09-27T23:59:59Z",
+    "building_denominator": null,
+    "height_tag_fraction": null,
+    "point_denominator": 232,
+    "status": "unavailable",
+    "error": "Network probe unavailable"
+  },
+  {
+    "candidate": "C3",
+    "date": "2018-09-27T23:59:59Z",
+    "building_denominator": null,
+    "height_tag_fraction": null,
+    "point_denominator": 86,
+    "status": "unavailable",
+    "error": "Network probe unavailable"
+  },
+  {
+    "candidate": "C1",
+    "date": "2018-10-10T23:59:59Z",
+    "building_denominator": null,
+    "height_tag_fraction": null,
+    "point_denominator": 64,
+    "status": "unavailable",
+    "error": "Network probe unavailable"
+  },
+  {
+    "candidate": "C2",
+    "date": "2018-10-10T23:59:59Z",
+    "building_denominator": null,
+    "height_tag_fraction": null,
+    "point_denominator": 232,
+    "status": "unavailable",
+    "error": "Network probe unavailable"
+  },
+  {
+    "candidate": "C3",
+    "date": "2018-10-10T23:59:59Z",
+    "building_denominator": null,
+    "height_tag_fraction": null,
+    "point_denominator": 86,
+    "status": "unavailable",
+    "error": "Network probe unavailable"
+  },
+  {
+    "candidate": "C1",
+    "date": "2018-10-31T23:59:59Z",
+    "building_denominator": null,
+    "height_tag_fraction": null,
+    "point_denominator": 64,
+    "status": "unavailable",
+    "error": "Network probe unavailable"
+  },
+  {
+    "candidate": "C2",
+    "date": "2018-10-31T23:59:59Z",
+    "building_denominator": null,
+    "height_tag_fraction": null,
+    "point_denominator": 232,
+    "status": "unavailable",
+    "error": "Network probe unavailable"
+  },
+  {
+    "candidate": "C3",
+    "date": "2018-10-31T23:59:59Z",
+    "building_denominator": null,
+    "height_tag_fraction": null,
+    "point_denominator": 86,
+    "status": "unavailable",
+    "error": "Network probe unavailable"
+  },
+  {
+    "candidate": "C1",
+    "date": "2018-12-31T23:59:59Z",
+    "building_denominator": null,
+    "height_tag_fraction": null,
+    "point_denominator": 64,
+    "status": "unavailable",
+    "error": "Network probe unavailable"
+  },
+  {
+    "candidate": "C2",
+    "date": "2018-12-31T23:59:59Z",
+    "building_denominator": null,
+    "height_tag_fraction": null,
+    "point_denominator": 232,
+    "status": "unavailable",
+    "error": "Network probe unavailable"
+  },
+  {
+    "candidate": "C3",
+    "date": "2018-12-31T23:59:59Z",
+    "building_denominator": null,
+    "height_tag_fraction": null,
+    "point_denominator": 86,
+    "status": "unavailable",
+    "error": "Network probe unavailable"
+  },
+  {
+    "candidate": "C1",
+    "date": "2026-11-10T09:17:47Z",
+    "building_denominator": null,
+    "height_tag_fraction": null,
+    "point_denominator": 64,
+    "status": "unavailable",
+    "error": "Network probe unavailable"
+  },
+  {
+    "candidate": "C2",
+    "date": "2026-11-10T09:17:47Z",
+    "building_denominator": null,
+    "height_tag_fraction": null,
+    "point_denominator": 232,
+    "status": "unavailable",
+    "error": "Network probe unavailable"
+  },
+  {
+    "candidate": "C3",
+    "date": "2026-11-10T09:17:47Z",
+    "building_denominator": null,
+    "height_tag_fraction": null,
+    "point_denominator": 86,
+    "status": "unavailable",
+    "error": "Network probe unavailable"
+  }
+]

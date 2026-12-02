@@ -1,0 +1,172 @@
+{
+  "status": "loaded",
+  "input": "D:\\Drone_Sim_Sionna\\scenarios\\output\\qa_stage3_20261108_first\\SYNTHETIC_STAGE3_NOT_PALU0\\SYNTHETIC_OSM.geojson",
+  "input_sha256": "b9613b7acd729ccc7155f1a08e5b1693f3586579d88e8dd1d1fb9a76185a2616",
+  "created_at_utc": "2026-11-08T16:52:53.166777+00:00",
+  "epsg": 32750,
+  "origin_utm_m": [
+    500000.0,
+    9900000.0
+  ],
+  "config": {
+    "side_m": 500.0,
+    "side_source": "User stage 2: scene size 500 m",
+    "level_height_m": 3.0,
+    "level_height_source": "User instruction levels x 3 m; still an approximation of actual height",
+    "default_height_m": 9.0,
+    "default_height_status": "ПРЕДПОЛОЖЕНИЕ: fallback only when no valid positive height or building:levels; not a measured Palu height",
+    "ground_z_m": 0.0,
+    "ground_status": "ПРЕДПОЛОЖЕНИЕ: horizontal terrain and all building bases at local Z=0; no terrain/min_height/roof geometry",
+    "building_material": "concrete",
+    "ground_material": "very_dry_ground",
+    "materials_status": "ПРЕДПОЛОЖЕНИЕ: homogeneous ITU materials, not identified real materials; names verified in installed Sionna RT 2.2.0 table",
+    "material_thickness_m": 0.1,
+    "material_thickness_status": "ПРЕДПОЛОЖЕНИЕ: radio material slab parameter, not the building height",
+    "frequency_hz": 3500000000,
+    "frequency_status": "ПРЕДПОЛОЖЕНИЕ: diagnostic frequency within both verified material model ranges",
+    "minimum_footprint_area_m2": 1e-06,
+    "minimum_triangle_area_m2": 1e-10,
+    "extent_tolerance_m": 0.001,
+    "geometry_area_relative_tolerance": 1e-06,
+    "tolerances_status": "Engineering numerical tolerances; independent validation not claimed",
+    "boundary_policy": "Clip building footprints to square; record every clipped object; artificial walls at crop boundary",
+    "multipolygon_policy": "One source building object -> one PLY mesh containing all polygon components; courtyards preserved",
+    "height_policy": "Positive numeric height in metres (optional m suffix), else positive numeric building:levels x 3 m, else default. Invalid/unsupported values logged; no parsing of ambiguous units/ranges",
+    "render": {
+      "resolution": [
+        800,
+        600
+      ],
+      "num_samples": 16,
+      "camera_side_multipliers": [
+        1,
+        -1,
+        1
+      ],
+      "status": "Engineering visual settings; camera Z additionally includes tallest building height"
+    },
+    "demo_link": {
+      "clearance_above_roofs_m": 5,
+      "x_side_fraction": 0.25,
+      "max_depth": 1,
+      "samples_per_src": 10000,
+      "max_num_paths_per_src": 10000,
+      "seed": 42,
+      "status": "ПРЕДПОЛОЖЕНИЕ: optional diagnostic link above roofs, not street coverage"
+    }
+  },
+  "accepted": [
+    {
+      "source_row": 0,
+      "osm_element": "way",
+      "osm_id": "1",
+      "name": "building_000000",
+      "height_m": 12.0,
+      "height_source": "height",
+      "raw_height": "12",
+      "raw_levels": "",
+      "clipped": false,
+      "footprint_area_m2": 100.00000000407454,
+      "parts": 1,
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "source_row": 1,
+      "osm_element": "way",
+      "osm_id": "2",
+      "name": "building_000001",
+      "height_m": 6.0,
+      "height_source": "height",
+      "raw_height": "6",
+      "raw_levels": "",
+      "clipped": false,
+      "footprint_area_m2": 100.00000001164153,
+      "parts": 1,
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "source_row": 2,
+      "osm_element": "way",
+      "osm_id": "3",
+      "name": "building_000002",
+      "height_m": 9.0,
+      "height_source": "assumed_default",
+      "raw_height": "nan",
+      "raw_levels": "",
+      "clipped": false,
+      "footprint_area_m2": 100.00000001338776,
+      "parts": 1,
+      "vertices": 8,
+      "triangles": 12
+    },
+    {
+      "source_row": 3,
+      "osm_element": "way",
+      "osm_id": "4",
+      "name": "building_000003",
+      "height_m": 10.0,
+      "height_source": "height",
+      "raw_height": "10",
+      "raw_levels": "",
+      "clipped": false,
+      "footprint_area_m2": 99.99999999679858,
+      "parts": 1,
+      "vertices": 8,
+      "triangles": 12
+    }
+  ],
+  "discarded": [],
+  "discarded_by_reason": {},
+  "input_features": 4,
+  "building_objects": 4,
+  "total_objects_including_ground": 5,
+  "loaded_extents_m": [
+    500.0,
+    500.0,
+    12.0
+  ],
+  "available_itu_types": [
+    "vacuum",
+    "concrete",
+    "brick",
+    "plasterboard",
+    "wood",
+    "glass",
+    "clear_acrylic",
+    "ceiling_board",
+    "chipboard",
+    "plywood",
+    "marble",
+    "floorboard",
+    "vinyl_tile",
+    "carpet_tile",
+    "asphalt_concrete",
+    "metal",
+    "very_dry_ground",
+    "medium_dry_ground",
+    "wet_ground"
+  ],
+  "versions": {
+    "sionna-rt": "2.2.0",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "shapely": "2.2.0",
+    "geopandas": "1.2.0",
+    "trimesh": "5.2.0"
+  },
+  "script_sha256": "d627fe6fcde7897b3bf4509f2a694efbe57d60dbda4b71df9140dd70420ea38b",
+  "mesh_sha256": {
+    "building_000000": "e62ae2c8728681952b27893dcf6b8ef280f0ba16e590539befa838f0a059bdba",
+    "building_000001": "4ab53216f760042dd39b732d0b10ad8037a20017be1f8d4f126673670705ee8c",
+    "building_000002": "1d7a96edbc20a12efe1ff57aa7e87399cecaa84416a61f8c7efc27a42387a573",
+    "building_000003": "5f01522a900b73466632e569438f24e57abfe2f5e7a6bff8dbc7c56cf895d1a2",
+    "ground": "4274cf6fc63ef942280a42d148464fb6e7910e4bbe8eaf24ffea72903bd6dc9a"
+  },
+  "api": {
+    "load_scene": "(filename: 'str | None' = None, merge_shapes: 'bool' = True, merge_shapes_exclude_regex: 'str | None' = None, remove_duplicate_vertices: 'bool' = False) -> 'Scene'",
+    "ITURadioMaterial": "(name: str | None = None, itu_type: str | None = None, thickness: float | drjit.cuda.ad.Float | None = None, scattering_coefficient: float | drjit.cuda.ad.Float = 0.0, xpd_coefficient: float | drjit.cuda.ad.Float = 0.0, scattering_pattern: str = 'lambertian', color: Optional[Tuple[float, float, float]] = None, props: mitsuba.Properties | None = None, **kwargs)",
+    "render": "(self, *, camera: 'Camera | str', clip_at: 'float | None' = None, clip_plane_orientation: 'tuple[float, float, float]' = (0, 0, -1), envmap: 'str | None' = None, fov: 'float | None' = None, lighting_scale: 'float' = 1.0, num_samples: 'int' = 128, paths: 'sionna.rt.Paths | None' = None, radio_map: 'sionna.rt.RadioMap | None' = None, resolution: 'tuple[int, int]' = (655, 500), return_bitmap: 'bool' = False, rm_db_scale: 'bool' = True, rm_metric: 'str' = 'path_gain', rm_show_color_bar: 'bool' = False, rm_tx: 'int | str | None' = None, rm_vmax: 'float | None' = None, rm_vmin: 'float | None' = None, rm_cmap: 'str | Callable | None' = None, show_devices: 'bool' = True, show_orientations: 'bool' = False) -> 'plt.Figure | mi.Bitmap'"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "status": "PARTIAL - spatial dependence and small 500m-group count; no PASS",
+  "G1_sha256": "66bbc3a0a61ca779ba41cd1200a366d3c95a5ea687be3883492686313c64ace8",
+  "method": "5x5 grid (~139m); ring 2 cells (~55m); GEDTM class2 excluded; full G1 footprint union clipped only for area; per-block slope median from approximate metric gradient; centres in scene; quadrants not cadastral blocks",
+  "assumptions": "zero differences included in total eligible blocks as not positive, per R1; independent Bernoulli assumption violated by spatial autocorrelation",
+  "groups": {
+    "zero / 0-5": {
+      "n": 4,
+      "positive": 1,
+      "zero": 0,
+      "negative": 3
+    },
+    "zero / 5-15": {
+      "n": 0,
+      "positive": 0,
+      "zero": 0,
+      "negative": 0
+    },
+    "zero / >15": {
+      "n": 0,
+      "positive": 0,
+      "zero": 0,
+      "negative": 0
+    },
+    "0-10% / 0-5": {
+      "n": 21,
+      "positive": 5,
+      "zero": 3,
+      "negative": 13
+    },
+    "0-10% / 5-15": {
+      "n": 0,
+      "positive": 0,
+      "zero": 0,
+      "negative": 0
+    },
+    "0-10% / >15": {
+      "n": 0,
+      "positive": 0,
+      "zero": 0,
+      "negative": 0
+    },
+    ">10% / 0-5": {
+      "n": 123,
+      "positive": 51,
+      "zero": 25,
+      "negative": 47
+    },
+    ">10% / 5-15": {
+      "n": 0,
+      "positive": 0,
+      "zero": 0,
+      "negative": 0
+    },
+    ">10% / >15": {
+      "n": 0,
+      "positive": 0,
+      "zero": 0,
+      "negative": 0
+    }
+  },
+  "eligible_blocks": 123,
+  "positive": 51,
+  "negative": 47,
+  "zero": 25,
+  "positive_fraction_all_eligible": 0.4146341463414634,
+  "positive_fraction_nonzero_diagnostic": 0.5204081632653061,
+  "binomial_one_sided_p": 0.976574960406772,
+  "exact_binomial_95_ci": [
+    0.32654111426365295,
+    0.506936017180895
+  ],
+  "ci_warning": "optimistic: treats spatially dependent blocks as independent",
+  "spatial_500m_cells": 13,
+  "spatial_500m_indices": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      2
+    ]
+  ],
+  "spatial_cell_warning": "500m groups are not demonstrated independent; <20 means no robust conclusion",
+  "excluded": {
+    "outside_scene": 779,
+    "invalid_ring_or_interior": 8,
+    "partial_scene_block": 26
+  },
+  "accepted_thresholds": {
+    "occupancy_gt": 0.1,
+    "positive_fraction_ge": 0.6,
+    "alpha": 0.05
+  },
+  "building_contours": "full G1, not clipped B batch",
+  "n_records": 148
+}

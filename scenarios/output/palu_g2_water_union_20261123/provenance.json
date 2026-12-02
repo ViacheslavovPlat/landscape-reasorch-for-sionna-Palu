@@ -1,0 +1,63 @@
+{
+  "status": "HYPOTHESIS_NOT_ACCEPTED_FOR_SCENE",
+  "rule": "water = coastwater OR GEDTM class 2; coast land + invalid GEDTM = unknown",
+  "pixel_centre_counts": {
+    "C3": {
+      "pixels": 1296,
+      "land_hypothesis": 1296,
+      "coast_water": 0,
+      "gedtm_added_water": 0,
+      "unknown": 0
+    },
+    "scene": {
+      "pixels": 4224,
+      "land_hypothesis": 3507,
+      "coast_water": 550,
+      "gedtm_added_water": 167,
+      "unknown": 0
+    },
+    "buffer": {
+      "pixels": 2928,
+      "land_hypothesis": 2211,
+      "coast_water": 550,
+      "gedtm_added_water": 167,
+      "unknown": 0
+    }
+  },
+  "area_m2_grid_cells_clipped": {
+    "1": {
+      "scene": 422397.911401765,
+      "C3": 0.0
+    },
+    "2": {
+      "scene": 127978.44476653544,
+      "C3": 0.0
+    },
+    "3": {
+      "scene": 0.0,
+      "C3": 0.0
+    }
+  },
+  "buildings_intersecting_added_cells": 75,
+  "osm_building_semantics": "intersection, not proof of actual dry land",
+  "sources": {
+    "gedtm_mask_sha256": "858aac9391bb7b371836f300960ad4b268eaf7145c9343ec75b62620c99b043f",
+    "archive_sha256": "fed7cc6858ba011281eee7e7e1828b98ddfbb86eca97ee16b43d816328dd3452",
+    "previous_disagreement_points": 170
+  },
+  "limitations": [
+    "coast water side is hypothesis",
+    "class 2 may contain rivers/inland water or misclassification and need not describe 2018",
+    "pixel centres and full pixel polygons cause boundary approximation",
+    "water remains absent as a reflecting surface in W0",
+    "no radio coverage computed"
+  ],
+  "gedtm_mask_water_source": {
+    "source": "JRC Global Surface Water per GEDTM30 v1.1 release",
+    "reference": "https://github.com/openlandmap/GEDTM30/releases/tag/v1.1",
+    "JRC_version_year": null,
+    "year_status": "NOT VERIFIED",
+    "independence": "JRC not independent of GEDTM class 2",
+    "checked_utc": "2026-11-23T11:07:55.222203+00:00"
+  }
+}

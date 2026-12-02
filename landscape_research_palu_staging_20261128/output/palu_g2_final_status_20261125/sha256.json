@@ -1,0 +1,14 @@
+{
+  "decisions.json": "a5d83472a5eb242cbfa15e88070928cb699081e894fbbb3e798bae6ceaea3435",
+  "data/palu/assumptions.json": "bbeb6c35ba12fdd15b24b83f9f5fe4e511f3cb29fd1c58a4d573d24bdfb191e7",
+  "scripts/g2_mask_steps.py": "079759b6f4e9799763c5c5026c3fab1f88b3a3cf80f0c20c1c46b3e5a998507c",
+  "scripts/g2_block_r1_r3.py": "250b502a302dacdcef2754276e93a11beb7a8c600d2758644b7750d3a00a23c3",
+  "scripts/g2_water_167.py": "18b8f085dc0ed2a899dc65416fec327e51c4ff695794b5b5c0c3c86a68c625c6",
+  "output/palu_g2_mask_steps_20261123/summary.json": "db053e4d5db3acc127f3a3c35caeb46488ca23a5aa84d2d3c9d00aefd68d0ede",
+  "output/palu_g2_R1_R3_final_20261125/summary.json": "dfb0ef059cdccc19ed3c69312fc9633ae1b7ee5b253eecaadf848532c40f717f",
+  "output/palu_g2_R1_R3_final_20261125/blocks.json": "e169f575c6cccd3b1886ba2ee305feb8582c5e9e0dcf6ab5687e61d44ed73a55",
+  "output/palu_g2_water167_20261125/summary.json": "f7d1738de9c44743f22c4726127050f653e4bace5a0886189bf466504b96059d",
+  "output/palu_g2_water167_20261125/pixels.json": "28d2805ca7d2fe0ec7b478354d2e1c79e0e593bd29cf907a8d2c8b811aac36fc",
+  "output/palu_g2_geer_20261125/publication_metadata.json": "8595151986b3caa4fb9cc5b515ae712a932b9897fc2e45d4eede1b0c5b4dcf5d",
+  "output/palu_C3_G1_20261117T221704875389Z_90c0d654/features.parquet": "66bbc3a0a61ca779ba41cd1200a366d3c95a5ea687be3883492686313c64ace8"
+}

@@ -1,0 +1,7 @@
+{
+  "returncode": 1,
+  "refused_existing_output": true,
+  "existing_files_unchanged": true,
+  "request_started": false,
+  "reason": "mkdir fails before network code; confirmed code order"
+}

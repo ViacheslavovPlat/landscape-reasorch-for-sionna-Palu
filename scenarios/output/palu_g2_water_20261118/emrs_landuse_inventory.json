@@ -1,0 +1,254 @@
+{
+  "source_archive": "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\ESMR317\\EMSR317_07PALU_02GRADING_MAP_v3_vector.zip",
+  "layer": "EMSR317_07PALU_GRA_v3_natural_land_use_a.shp",
+  "sha256": "fed7cc6858ba011281eee7e7e1828b98ddfbb86eca97ee16b43d816328dd3452",
+  "counts_info": {
+    "None": 19,
+    "24-Heterogeneous agricultural areas": 8,
+    "31-Forests": 7,
+    "321-Natural grassland": 4,
+    "41-Inland wetlands": 2
+  },
+  "objects": [
+    {
+      "source_record_zero_based": 0,
+      "obj_type": "3-Forests and Semi-natural Areas",
+      "info": "31-Forests",
+      "classification": "forest"
+    },
+    {
+      "source_record_zero_based": 1,
+      "obj_type": "3-Forests and Semi-natural Areas",
+      "info": "321-Natural grassland",
+      "classification": "grassland"
+    },
+    {
+      "source_record_zero_based": 2,
+      "obj_type": "3-Forests and Semi-natural Areas",
+      "info": "321-Natural grassland",
+      "classification": "grassland"
+    },
+    {
+      "source_record_zero_based": 3,
+      "obj_type": "3-Forests and Semi-natural Areas",
+      "info": "321-Natural grassland",
+      "classification": "grassland"
+    },
+    {
+      "source_record_zero_based": 4,
+      "obj_type": "2-Agricultural Areas",
+      "info": "24-Heterogeneous agricultural areas",
+      "classification": "agricultural_mixed"
+    },
+    {
+      "source_record_zero_based": 5,
+      "obj_type": "2-Agricultural Areas",
+      "info": "24-Heterogeneous agricultural areas",
+      "classification": "agricultural_mixed"
+    },
+    {
+      "source_record_zero_based": 6,
+      "obj_type": "2-Agricultural Areas",
+      "info": "24-Heterogeneous agricultural areas",
+      "classification": "agricultural_mixed"
+    },
+    {
+      "source_record_zero_based": 7,
+      "obj_type": "2-Agricultural Areas",
+      "info": "24-Heterogeneous agricultural areas",
+      "classification": "agricultural_mixed"
+    },
+    {
+      "source_record_zero_based": 8,
+      "obj_type": "2-Agricultural Areas",
+      "info": "24-Heterogeneous agricultural areas",
+      "classification": "agricultural_mixed"
+    },
+    {
+      "source_record_zero_based": 9,
+      "obj_type": "2-Agricultural Areas",
+      "info": "24-Heterogeneous agricultural areas",
+      "classification": "agricultural_mixed"
+    },
+    {
+      "source_record_zero_based": 10,
+      "obj_type": "2-Agricultural Areas",
+      "info": "24-Heterogeneous agricultural areas",
+      "classification": "agricultural_mixed"
+    },
+    {
+      "source_record_zero_based": 11,
+      "obj_type": "2-Agricultural Areas",
+      "info": "24-Heterogeneous agricultural areas",
+      "classification": "agricultural_mixed"
+    },
+    {
+      "source_record_zero_based": 12,
+      "obj_type": "3-Forests and Semi-natural Areas",
+      "info": "31-Forests",
+      "classification": "forest"
+    },
+    {
+      "source_record_zero_based": 13,
+      "obj_type": "3-Forests and Semi-natural Areas",
+      "info": "31-Forests",
+      "classification": "forest"
+    },
+    {
+      "source_record_zero_based": 14,
+      "obj_type": "3-Forests and Semi-natural Areas",
+      "info": "31-Forests",
+      "classification": "forest"
+    },
+    {
+      "source_record_zero_based": 15,
+      "obj_type": "3-Forests and Semi-natural Areas",
+      "info": "31-Forests",
+      "classification": "forest"
+    },
+    {
+      "source_record_zero_based": 16,
+      "obj_type": "3-Forests and Semi-natural Areas",
+      "info": "31-Forests",
+      "classification": "forest"
+    },
+    {
+      "source_record_zero_based": 17,
+      "obj_type": "3-Forests and Semi-natural Areas",
+      "info": "31-Forests",
+      "classification": "forest"
+    },
+    {
+      "source_record_zero_based": 18,
+      "obj_type": "3-Forests and Semi-natural Areas",
+      "info": "321-Natural grassland",
+      "classification": "grassland"
+    },
+    {
+      "source_record_zero_based": 19,
+      "obj_type": "4-Wetlands",
+      "info": "41-Inland wetlands",
+      "classification": "wetland"
+    },
+    {
+      "source_record_zero_based": 20,
+      "obj_type": "4-Wetlands",
+      "info": "41-Inland wetlands",
+      "classification": "wetland"
+    },
+    {
+      "source_record_zero_based": 21,
+      "obj_type": "2-Agricultural Areas",
+      "info": "None",
+      "classification": "unknown"
+    },
+    {
+      "source_record_zero_based": 22,
+      "obj_type": "2-Agricultural Areas",
+      "info": "None",
+      "classification": "unknown"
+    },
+    {
+      "source_record_zero_based": 23,
+      "obj_type": "2-Agricultural Areas",
+      "info": "None",
+      "classification": "unknown"
+    },
+    {
+      "source_record_zero_based": 24,
+      "obj_type": "2-Agricultural Areas",
+      "info": "None",
+      "classification": "unknown"
+    },
+    {
+      "source_record_zero_based": 25,
+      "obj_type": "2-Agricultural Areas",
+      "info": "None",
+      "classification": "unknown"
+    },
+    {
+      "source_record_zero_based": 26,
+      "obj_type": "2-Agricultural Areas",
+      "info": "None",
+      "classification": "unknown"
+    },
+    {
+      "source_record_zero_based": 27,
+      "obj_type": "2-Agricultural Areas",
+      "info": "None",
+      "classification": "unknown"
+    },
+    {
+      "source_record_zero_based": 28,
+      "obj_type": "3-Forests and Semi-natural Areas",
+      "info": "None",
+      "classification": "unknown"
+    },
+    {
+      "source_record_zero_based": 29,
+      "obj_type": "3-Forests and Semi-natural Areas",
+      "info": "None",
+      "classification": "unknown"
+    },
+    {
+      "source_record_zero_based": 30,
+      "obj_type": "3-Forests and Semi-natural Areas",
+      "info": "None",
+      "classification": "unknown"
+    },
+    {
+      "source_record_zero_based": 31,
+      "obj_type": "3-Forests and Semi-natural Areas",
+      "info": "None",
+      "classification": "unknown"
+    },
+    {
+      "source_record_zero_based": 32,
+      "obj_type": "3-Forests and Semi-natural Areas",
+      "info": "None",
+      "classification": "unknown"
+    },
+    {
+      "source_record_zero_based": 33,
+      "obj_type": "3-Forests and Semi-natural Areas",
+      "info": "None",
+      "classification": "unknown"
+    },
+    {
+      "source_record_zero_based": 34,
+      "obj_type": "4-Wetlands",
+      "info": "None",
+      "classification": "unknown"
+    },
+    {
+      "source_record_zero_based": 35,
+      "obj_type": "4-Wetlands",
+      "info": "None",
+      "classification": "unknown"
+    },
+    {
+      "source_record_zero_based": 36,
+      "obj_type": "2-Agricultural Areas",
+      "info": "None",
+      "classification": "unknown"
+    },
+    {
+      "source_record_zero_based": 37,
+      "obj_type": "2-Agricultural Areas",
+      "info": "None",
+      "classification": "unknown"
+    },
+    {
+      "source_record_zero_based": 38,
+      "obj_type": "2-Agricultural Areas",
+      "info": "None",
+      "classification": "unknown"
+    },
+    {
+      "source_record_zero_based": 39,
+      "obj_type": "3-Forests and Semi-natural Areas",
+      "info": "None",
+      "classification": "unknown"
+    }
+  ]
+}

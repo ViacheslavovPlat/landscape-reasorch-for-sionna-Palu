@@ -1,0 +1,24 @@
+{
+  "status": "PARTIAL exploratory only: scene classification independence from GEDTM water source and classification accuracy not established",
+  "sample_count": 167,
+  "scl_counts": {
+    "8": 4,
+    "6": 31,
+    "5": 75,
+    "7": 51,
+    "4": 6
+  },
+  "ndwi_count": 167,
+  "ndwi_median": -0.06099290780141844,
+  "note": "SCL sampled nearest pixel; NDWI raw diagnostic only, no threshold; local cloud and shadows may affect image",
+  "class_documentation": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/S2L2A.html",
+  "processing_documentation": "https://sentiwiki.copernicus.eu/web/s2-processing",
+  "class_interpretation": {
+    "4": "vegetation",
+    "5": "bare soils",
+    "6": "water",
+    "7": "low cloud / unclassified",
+    "8": "medium cloud probability"
+  },
+  "independence_note": "SCL algorithm may use auxiliary DEM and land-cover; exact processing and overlap with GEDTM sources not checked; not accepted as independent reference"
+}

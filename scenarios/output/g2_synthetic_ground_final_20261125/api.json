@@ -1,0 +1,12 @@
+{
+  "backend": "cuda_ad_mono_polarized",
+  "solver": "(scene: sionna.rt.scene.Scene, max_depth: int = 3, max_num_paths_per_src: int = 1000000, samples_per_src: int = 1000000, synthetic_array: bool = True, los: bool = True, specular_reflection: bool = True, diffuse_reflection: bool = False, refraction: bool = True, diffraction: bool = False, edge_diffraction: bool = False, diffraction_lit_region: bool = True, seed: int = 42) -> sionna.rt.path_solvers.paths.Paths",
+  "load_scene": "(filename: 'str | None' = None, merge_shapes: 'bool' = True, merge_shapes_exclude_regex: 'str | None' = None, remove_duplicate_vertices: 'bool' = False) -> 'Scene'",
+  "versions": {
+    "sionna-rt": "2.2.0",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.4",
+    "trimesh": "5.2.0"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "std": {
+    "source_filename": "gedtm_rf_std_30m_s_20060101_20151231_go_epsg.4326.3855_v20250611.tif",
+    "dtype": [
+      "uint16"
+    ],
+    "scales": [
+      0.01
+    ],
+    "offsets": [
+      0.0
+    ],
+    "resolution": [
+      0.00024999999999999643,
+      0.00024999999999999643
+    ],
+    "bounds": [
+      -180.00125,
+      -65.00124999999787,
+      180.00124999999488,
+      85.00125
+    ],
+    "tags": {
+      "VERTICAL_DATUM": "EGM2008/EPSG:3855",
+      "AREA_OR_POINT": "Area"
+    },
+    "nodata": 0.0,
+    "url": "https://s3.opengeohub.org/global/edtm/gedtm_rf_std_30m_s_20060101_20151231_go_epsg.4326.3855_v20250611.tif",
+    "valid": 18198,
+    "min": 9.0,
+    "max": 807.0,
+    "window_sha256": "07ce73cec18a0fe785cc57c09629f8cf60f0841a41145a5092cee539ea5d7300"
+  },
+  "mask": {
+    "source_filename": "gedtm_mask_c_30m_s_20060101_20151231_go_epsg.4326.3855_v20250611.tif",
+    "dtype": [
+      "uint8"
+    ],
+    "scales": [
+      1.0
+    ],
+    "offsets": [
+      0.0
+    ],
+    "resolution": [
+      0.00024999999999999643,
+      0.00024999999999999643
+    ],
+    "bounds": [
+      -180.00125,
+      -65.00124999999787,
+      180.00124999999488,
+      85.00125
+    ],
+    "tags": {
+      "0": "global",
+      "1": "global-to-local",
+      "2": "surfacewater",
+      "AREA_OR_POINT": "Area"
+    },
+    "nodata": 255.0,
+    "url": "https://s3.opengeohub.org/global/edtm/gedtm_mask_c_30m_s_20060101_20151231_go_epsg.4326.3855_v20250611.tif",
+    "valid": 25600,
+    "min": 0.0,
+    "max": 2.0,
+    "window_sha256": "858aac9391bb7b371836f300960ad4b268eaf7145c9343ec75b62620c99b043f"
+  },
+  "height": {
+    "source_filename": "gedtm_rf_m_30m_s_20060101_20151231_go_epsg.4326.3855_v20250611.tif",
+    "dtype": [
+      "int32"
+    ],
+    "scales": [
+      0.1
+    ],
+    "offsets": [
+      0.0
+    ],
+    "resolution": [
+      0.00024999999999999643,
+      0.00024999999999999643
+    ],
+    "bounds": [
+      -180.00125,
+      -65.00124999999787,
+      180.00124999999488,
+      85.00125
+    ],
+    "tags": {
+      "VERTICAL_DATUM": "EGM2008/EPSG:3855",
+      "AREA_OR_POINT": "Area"
+    },
+    "nodata": -2147483648.0,
+    "url": "https://s3.opengeohub.org/global/edtm/gedtm_rf_m_30m_s_20060101_20151231_go_epsg.4326.3855_v20250611.tif",
+    "valid": 25600,
+    "min": 0.0,
+    "max": 1701.0
+  }
+}

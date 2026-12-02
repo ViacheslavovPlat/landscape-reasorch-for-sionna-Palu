@@ -1,0 +1,110 @@
+{
+  "jobs": [
+    {
+      "kind": "validate",
+      "name": "forest",
+      "url": "https://api.heigit.org/ohsome-api/v2/filter/validation",
+      "body": {
+        "filter": "(natural=wood or landuse=forest) and geometry:polygon"
+      }
+    },
+    {
+      "kind": "validate",
+      "name": "water_lines",
+      "url": "https://api.heigit.org/ohsome-api/v2/filter/validation",
+      "body": {
+        "filter": "waterway in (river,canal,drain) and geometry:line"
+      }
+    },
+    {
+      "kind": "validate",
+      "name": "water_polygons",
+      "url": "https://api.heigit.org/ohsome-api/v2/filter/validation",
+      "body": {
+        "filter": "natural=water and geometry:polygon"
+      }
+    },
+    {
+      "kind": "count",
+      "name": "landuse",
+      "url": "https://api.heigit.org/ohsome-api/v2/stats/features/count.json",
+      "body": {
+        "aoi": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                119.86053315181486,
+                -0.8981743122799092
+              ],
+              [
+                119.86052061046922,
+                -0.881909615527664
+              ],
+              [
+                119.84436274092,
+                -0.8819220892731984
+              ],
+              [
+                119.8443752116585,
+                -0.8981870161094604
+              ],
+              [
+                119.86053315181486,
+                -0.8981743122799092
+              ]
+            ]
+          ]
+        },
+        "time": "2018-09-27T23:59:59Z",
+        "filter": "landuse=*"
+      }
+    },
+    {
+      "kind": "count",
+      "name": "natural",
+      "url": "https://api.heigit.org/ohsome-api/v2/stats/features/count.json",
+      "body": {
+        "aoi": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                119.86053315181486,
+                -0.8981743122799092
+              ],
+              [
+                119.86052061046922,
+                -0.881909615527664
+              ],
+              [
+                119.84436274092,
+                -0.8819220892731984
+              ],
+              [
+                119.8443752116585,
+                -0.8981870161094604
+              ],
+              [
+                119.86053315181486,
+                -0.8981743122799092
+              ]
+            ]
+          ]
+        },
+        "time": "2018-09-27T23:59:59Z",
+        "filter": "natural=*"
+      }
+    }
+  ],
+  "starting_quota": {
+    "extraction": 246,
+    "stats": 246,
+    "source": "last batch response headers 2026-11-23",
+    "validation_cost": "unknown until headers"
+  },
+  "max_requests": 5,
+  "previous_attempt": "palu_g2_filter_controls_20261123T122418525557Z_d495d870: buildings HTTP 200 empty body; parser expected JSON and stopped, no retry",
+  "no_retries": true,
+  "status": "SPEC_RECORDED_BEFORE_REQUEST"
+}

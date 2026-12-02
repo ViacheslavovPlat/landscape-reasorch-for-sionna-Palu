@@ -1,0 +1,16 @@
+{
+  "stage": 0,
+  "status": "ПРЕДПОЛОЖЕНИЕ: диагностический опыт, не параметры Палу",
+  "coordinate_system": "Локальные координаты встроенной сцены, метры, Z вверх; географическая привязка отсутствует",
+  "frequency_hz": 3500000000,
+  "tx_position_m": [0, 0, 60],
+  "rx_position_m": [0, 10, 60],
+  "position_rationale": "ПРЕДПОЛОЖЕНИЕ: высота 60 м выбрана выше всей сцены. Измеренная через scene.mi_scene.bbox() верхняя граница Z = 50.9438 м. Первая попытка на Z=10 м дала ноль допустимых прямых путей; причина отсутствия пути отдельно не исследована.",
+  "orientation_rad": [0, 0, 0],
+  "tx_power_dbm": 0,
+  "array": {"num_rows": 1, "num_cols": 1, "vertical_spacing": 0.5, "horizontal_spacing": 0.5, "pattern": "iso", "polarization": "V", "polarization_model": "tr38901_2"},
+  "array_spacing_note": "Интервалы API заданы в длинах волн; при одной антенне не влияют на её размещение. Координаты геометрии — метры.",
+  "solver": {"max_depth": 0, "max_num_paths_per_src": 1000, "samples_per_src": 1000, "synthetic_array": true, "los": true, "specular_reflection": false, "diffuse_reflection": false, "refraction": false, "diffraction": false, "edge_diffraction": false, "diffraction_lit_region": false, "seed": 42},
+  "deterministic": true,
+  "rationale": "Одна антенна на каждом конце и только прямой путь позволяют проверить запуск без исследования многолучевого распространения. Частота и мощность не описывают реальную сеть. Геометрия и материалы взяты без изменений из установленной Sionna RT."
+}

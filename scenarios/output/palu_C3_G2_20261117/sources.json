@@ -1,0 +1,17 @@
+{
+  "requested_utc": "2026-11-17T22:20:36.748794+00:00",
+  "files": {
+    "source_dsm.tif": {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_S01_00_E119_00_DEM/Copernicus_DSM_COG_10_S01_00_E119_00_DEM.tif",
+      "sha256": "c245f6da74b57e63335baeacb27748c1ff73d7d8aad9d0800a67047fd44055d1",
+      "bytes": 13911654,
+      "http_status": 200
+    },
+    "license.pdf": {
+      "url": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+      "sha256": "9cd37d37ea654bbcaf0a2e059e6a3a5b5f76072824d8dd860ccf274ada8951bd",
+      "bytes": 113786,
+      "http_status": 200
+    }
+  }
+}

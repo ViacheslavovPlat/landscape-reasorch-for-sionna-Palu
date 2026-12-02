@@ -1,0 +1,16 @@
+{
+  "endpoint": "https://overpass.private.coffee/api/interpreter",
+  "parameters": {
+    "data": "[out:json][timeout:180][date:\"2018-09-27T23:59:59Z\"];node(1);out meta;"
+  },
+  "method": "POST",
+  "started_utc": "20261112T075708888590Z",
+  "timeouts_seconds": [
+    30,
+    240
+  ],
+  "http_status": 504,
+  "error": "HTTPError: 504 Server Error: Gateway Timeout for url: https://overpass.private.coffee/api/interpreter",
+  "response_body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n    \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\">\n<head>\n  <meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\" lang=\"en\"/>\n  <title>OSM3S Response</title>\n</head>\n<body>\n\n<p>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</p>\n<p><strong style=\"color:#FF0000\">Error</strong>: runtime error: open64: 0 Success /osm3s_osm_base Dispatcher_Client::request_read_and_idx::timeout. The server is probably too busy to handle your request. </p>\n\n</body>\n</html>\n",
+  "ended_utc": "2026-11-12T07:58:52.666501+00:00"
+}

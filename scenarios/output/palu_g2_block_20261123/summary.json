@@ -1,0 +1,14 @@
+{
+  "status": "NOT EVALUATED: no agreed threshold for systematic offset and no terrain trend control",
+  "grid_block": 5,
+  "ring_width_cells": 2,
+  "nominal_block_size": "5 \u00d7 0.00025 degrees, approximately 139 m near Palu",
+  "ring_width": "1 \u00d7 0.00025 degrees, approximately 28 m near Palu; BELOW required >=30 m, exploratory only",
+  "blocks": 123,
+  "positive": 50,
+  "zero": 15,
+  "negative": 58,
+  "positive_fraction": 0.4065040650406504,
+  "median_difference_m": 0.0,
+  "sources": "batch clipped buildings and GEDTM v1.1; GEDTM water excluded; coarse pixels, slopes/confounding vegetation not controlled"
+}

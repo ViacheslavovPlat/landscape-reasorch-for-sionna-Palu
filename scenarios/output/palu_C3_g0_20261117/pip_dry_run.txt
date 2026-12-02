@@ -1,0 +1,17 @@
+Collecting rasterio
+  Using cached rasterio-1.5.2-cp312-cp312-win_amd64.whl.metadata (8.9 kB)
+Collecting affine (from rasterio)
+  Using cached affine-3.0.1-py3-none-any.whl.metadata (4.5 kB)
+Requirement already satisfied: attrs in d:\drone_sim_sionna\.venv\lib\site-packages (from rasterio) (26.1.0)
+Requirement already satisfied: certifi in d:\drone_sim_sionna\.venv\lib\site-packages (from rasterio) (2026.10.23)
+Collecting click!=8.2.*,>=4.0 (from rasterio)
+  Using cached click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+Requirement already satisfied: numpy>=2 in d:\drone_sim_sionna\.venv\lib\site-packages (from rasterio) (2.5.4)
+Requirement already satisfied: pyparsing>=3.0 in d:\drone_sim_sionna\.venv\lib\site-packages (from rasterio) (3.3.3)
+Using cached rasterio-1.5.2-cp312-cp312-win_amd64.whl (30.7 MB)
+Using cached click-8.5.1-py3-none-any.whl (126 kB)
+Using cached affine-3.0.1-py3-none-any.whl (10 kB)
+Would install affine-3.0.1 click-8.5.1 rasterio-1.5.2
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: D:\Drone_Sim_Sionna\.venv\Scripts\python.exe -m pip install --upgrade pip

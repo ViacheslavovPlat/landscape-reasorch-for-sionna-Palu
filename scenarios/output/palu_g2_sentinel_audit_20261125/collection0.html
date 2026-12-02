@@ -1,0 +1,4395 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+		
+			<!DOCTYPE html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<html class="ltr" dir="ltr" lang="en-US">
+
+<head>
+	<title>Collection 0 Level-2A - Sentinel Online</title>
+
+	<meta content="initial-scale=1.0, width=device-width" name="viewport" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<meta content="text/html; charset=UTF-8" http-equiv="content-type" />
+
+
+
+
+
+
+
+
+
+
+
+
+<script type="importmap">{"imports":{"@clayui/breadcrumb":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$breadcrumb.js","@clayui/form":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$form.js","react-dom":"/o/frontend-js-react-web/__liferay__/exports/react-dom.js","@clayui/popover":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$popover.js","@clayui/charts":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$charts.js","@clayui/shared":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$shared.js","@clayui/localized-input":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$localized-input.js","@clayui/modal":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$modal.js","@clayui/empty-state":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$empty-state.js","@clayui/color-picker":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$color-picker.js","@clayui/navigation-bar":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$navigation-bar.js","react":"/o/frontend-js-react-web/__liferay__/exports/react.js","@clayui/pagination":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$pagination.js","@clayui/icon":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$icon.js","@clayui/table":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$table.js","@clayui/autocomplete":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$autocomplete.js","@clayui/slider":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$slider.js","@clayui/management-toolbar":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$management-toolbar.js","@clayui/multi-select":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$multi-select.js","@clayui/nav":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$nav.js","@clayui/time-picker":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$time-picker.js","@clayui/provider":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$provider.js","@clayui/upper-toolbar":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$upper-toolbar.js","@clayui/loading-indicator":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$loading-indicator.js","@clayui/panel":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$panel.js","@clayui/drop-down":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$drop-down.js","@clayui/list":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$list.js","@clayui/date-picker":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$date-picker.js","@clayui/label":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$label.js","@clayui/data-provider":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$data-provider.js","@liferay/frontend-js-api/data-set":"/o/frontend-js-dependencies-web/__liferay__/exports/@liferay$js-api$data-set.js","@clayui/core":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$core.js","@clayui/pagination-bar":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$pagination-bar.js","@clayui/layout":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$layout.js","@clayui/multi-step-nav":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$multi-step-nav.js","@liferay/frontend-js-api":"/o/frontend-js-dependencies-web/__liferay__/exports/@liferay$js-api.js","@clayui/css":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$css.js","@clayui/toolbar":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$toolbar.js","@clayui/alert":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$alert.js","@clayui/badge":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$badge.js","@clayui/link":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$link.js","@clayui/card":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$card.js","@clayui/progress-bar":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$progress-bar.js","@clayui/tooltip":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$tooltip.js","@clayui/button":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$button.js","@clayui/tabs":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$tabs.js","@clayui/sticker":"/o/frontend-taglib-clay/__liferay__/exports/@clayui$sticker.js"},"scopes":{}}</script><script data-senna-track="temporary">var Liferay = window.Liferay || {};Liferay.Icons = Liferay.Icons || {};Liferay.Icons.controlPanelSpritemap = 'https://sentinels.copernicus.eu/o/admin-theme/images/clay/icons.svg';Liferay.Icons.spritemap = 'https://sentinels.copernicus.eu/o/evo-theme/images/clay/icons.svg';</script>
+<script data-senna-track="permanent" src="/combo?browserId=other&minifierType=js&languageId=en_US&t=1794554417756&/o/frontend-js-jquery-web/jquery/jquery.min.js&/o/frontend-js-jquery-web/jquery/init.js&/o/frontend-js-jquery-web/jquery/ajax.js&/o/frontend-js-jquery-web/jquery/bootstrap.bundle.min.js&/o/frontend-js-jquery-web/jquery/collapsible_search.js&/o/frontend-js-jquery-web/jquery/fm.js&/o/frontend-js-jquery-web/jquery/form.js&/o/frontend-js-jquery-web/jquery/popper.min.js&/o/frontend-js-jquery-web/jquery/side_navigation.js" type="text/javascript"></script>
+<script data-senna-track="permanent" type="text/javascript">window.Liferay = window.Liferay || {}; window.Liferay.CSP = {nonce: ''};</script>
+<link data-senna-track="temporary" href="https://sentinels.copernicus.eu/sentinel-data-access/sentinel-products/sentinel-2-data-products/collection-0-level-2a" rel="canonical" />
+<link data-senna-track="temporary" href="https://sentinels.copernicus.eu/sentinel-data-access/sentinel-products/sentinel-2-data-products/collection-0-level-2a" hreflang="en-US" rel="alternate" />
+<link data-senna-track="temporary" href="https://sentinels.copernicus.eu/sentinel-data-access/sentinel-products/sentinel-2-data-products/collection-0-level-2a" hreflang="x-default" rel="alternate" />
+
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:site_name" content="Sentinel Online">
+<meta property="og:title" content="Collection 0 Level-2A - Sentinel Online">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sentinels.copernicus.eu/sentinel-data-access/sentinel-products/sentinel-2-data-products/collection-0-level-2a">
+<meta property="og:image" content="https://sentinels.copernicus.eu/documents/247904/5632279/sentinel-online_open-graph+%281%29.png/02eb7a6e-5565-a6dd-3d20-5e0afbb447b7?version=1.0&amp;t=1730718952053&amp;imagePreview=1">
+<meta property="og:image:alt" content="Copernicus programme logo on a black background">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:url" content="https://sentinels.copernicus.eu/documents/247904/5632279/sentinel-online_open-graph+%281%29.png/02eb7a6e-5565-a6dd-3d20-5e0afbb447b7?version=1.0&amp;t=1730718952053&amp;imagePreview=1">
+<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200">
+
+
+<link href="https://sentinels.copernicus.eu/o/evo-theme/images/favicon.ico" rel="apple-touch-icon" />
+<link href="https://sentinels.copernicus.eu/o/evo-theme/images/favicon.ico" rel="icon" />
+
+
+
+<link class="lfr-css-file" data-senna-track="temporary" href="https://sentinels.copernicus.eu/o/evo-theme/css/clay.css?browserId=other&amp;themeId=evotheme_WAR_evotheme&amp;minifierType=css&amp;languageId=en_US&amp;t=1794554438000" id="liferayAUICSS" rel="stylesheet" type="text/css" />
+
+
+
+
+
+
+
+
+
+	<link href="/combo?browserId=other&amp;minifierType=css&amp;themeId=evotheme_WAR_evotheme&amp;languageId=en_US&amp;com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_FugSXtpogaRw:%2Fo%2Fjournal-content-web%2Fcss%2Fmain.css&amp;com_liferay_portal_search_web_search_bar_portlet_SearchBarPortlet_INSTANCE_75duzkpmeCbk:%2Fo%2Fportal-search-web%2Fcss%2Fmain.css&amp;com_liferay_product_navigation_product_menu_web_portlet_ProductMenuPortlet:%2Fo%2Fproduct-navigation-product-menu-web%2Fcss%2Fmain.css&amp;com_liferay_site_navigation_menu_web_portlet_SiteNavigationMenuPortlet_INSTANCE_2NTAAZqLW2j9:%2Fo%2Fsite-navigation-menu-web%2Fcss%2Fmain.css&amp;t=1794554438000" rel="stylesheet" type="text/css"
+ data-senna-track="temporary" id="78e65a3e" />
+
+
+
+
+
+
+
+
+<script type="text/javascript" data-senna-track="temporary">
+	// <![CDATA[
+		var Liferay = Liferay || {};
+
+		Liferay.Browser = {
+			acceptsGzip: function() {
+				return true;
+			},
+
+			
+
+			getMajorVersion: function() {
+				return 0;
+			},
+
+			getRevision: function() {
+				return '';
+			},
+			getVersion: function() {
+				return '';
+			},
+
+			
+
+			isAir: function() {
+				return false;
+			},
+			isChrome: function() {
+				return false;
+			},
+			isEdge: function() {
+				return false;
+			},
+			isFirefox: function() {
+				return false;
+			},
+			isGecko: function() {
+				return false;
+			},
+			isIe: function() {
+				return false;
+			},
+			isIphone: function() {
+				return false;
+			},
+			isLinux: function() {
+				return false;
+			},
+			isMac: function() {
+				return false;
+			},
+			isMobile: function() {
+				return false;
+			},
+			isMozilla: function() {
+				return false;
+			},
+			isOpera: function() {
+				return false;
+			},
+			isRtf: function() {
+				return false;
+			},
+			isSafari: function() {
+				return false;
+			},
+			isSun: function() {
+				return false;
+			},
+			isWebKit: function() {
+				return false;
+			},
+			isWindows: function() {
+				return false;
+			}
+		};
+
+		Liferay.Data = Liferay.Data || {};
+
+		Liferay.Data.ICONS_INLINE_SVG = true;
+
+		Liferay.Data.NAV_SELECTOR = '#navigation';
+
+		Liferay.Data.NAV_SELECTOR_MOBILE = '#navigationCollapse';
+
+		Liferay.Data.isCustomizationView = function() {
+			return false;
+		};
+
+		Liferay.Data.notices = [
+			
+		];
+
+		(function () {
+			var available = {};
+
+			var direction = {};
+
+			
+
+				available['en_US'] = 'English\x20\x28United\x20States\x29';
+				direction['en_US'] = 'ltr';
+
+			
+
+				available['ar_SA'] = 'Arabic\x20\x28Saudi\x20Arabia\x29';
+				direction['ar_SA'] = 'rtl';
+
+			
+
+				available['ca_ES'] = 'Catalan\x20\x28Spain\x29';
+				direction['ca_ES'] = 'ltr';
+
+			
+
+				available['zh_CN'] = 'Chinese\x20\x28China\x29';
+				direction['zh_CN'] = 'ltr';
+
+			
+
+				available['nl_NL'] = 'Dutch\x20\x28Netherlands\x29';
+				direction['nl_NL'] = 'ltr';
+
+			
+
+				available['fi_FI'] = 'Finnish\x20\x28Finland\x29';
+				direction['fi_FI'] = 'ltr';
+
+			
+
+				available['fr_FR'] = 'French\x20\x28France\x29';
+				direction['fr_FR'] = 'ltr';
+
+			
+
+				available['de_DE'] = 'German\x20\x28Germany\x29';
+				direction['de_DE'] = 'ltr';
+
+			
+
+				available['hu_HU'] = 'Hungarian\x20\x28Hungary\x29';
+				direction['hu_HU'] = 'ltr';
+
+			
+
+				available['ja_JP'] = 'Japanese\x20\x28Japan\x29';
+				direction['ja_JP'] = 'ltr';
+
+			
+
+				available['pt_BR'] = 'Portuguese\x20\x28Brazil\x29';
+				direction['pt_BR'] = 'ltr';
+
+			
+
+				available['es_ES'] = 'Spanish\x20\x28Spain\x29';
+				direction['es_ES'] = 'ltr';
+
+			
+
+				available['sv_SE'] = 'Swedish\x20\x28Sweden\x29';
+				direction['sv_SE'] = 'ltr';
+
+			
+
+			Liferay.Language = {
+				available,
+				direction,
+				get: function(key) {
+					return key;
+				}
+			};
+		})();
+
+		var featureFlags = {"LPD-11018":false,"LPD-10964":false,"LPD-10887":false,"LPS-193884":false,"LPD-11218":false,"LPS-178642":false,"LPD-11253":false,"LPD-16469":false,"LPS-193005":false,"LPS-187284":false,"LPS-187285":false,"LPD-11377":false,"LPD-10562":false,"LPD-11179":false,"LPS-114786":false,"LPS-192957":false,"COMMERCE-8087":false,"LRAC-10757":false,"LPS-180090":false,"LPS-178052":false,"LPS-189856":false,"LPD-19465":false,"LPS-187436":false,"LPS-182184":false,"LPS-185892":false,"LPS-186620":false,"LPS-184404":false,"LPS-198183":false,"LPS-171364":false,"LPD-6378":false,"LPS-153714":false,"LPS-96845":false,"LPS-170670":false,"LPS-141392":false,"LPS-169981":false,"LPS-153839":false,"LPS-200135":false,"LPD-11165":false,"LPS-187793":false,"LPS-177027":false,"LPD-10793":false,"LPD-11003":false,"LPS-196847":false,"LPS-114700":false,"LPS-135430":false,"LPS-134060":false,"LPS-164563":false,"LPS-122920":false,"LPS-199086":false,"LPD-6683":false,"LPS-203351":false,"LPD-10588":false,"LPD-10862":false,"LPD-11313":false,"LPD-6368":false,"LPD-10701":false,"LPD-10703":false,"LPS-202104":false,"LPS-187142":false,"LPD-15596":false,"LPS-196935":true,"LPS-187854":false,"LPS-176691":false,"LPS-197909":false,"LPD-23210":false,"COMMERCE-8949":false,"LPS-165481":false,"LPS-153813":false,"LPS-174455":false,"LPD-10856":false,"COMMERCE-13024":false,"LPS-165482":false,"LPD-10855":false,"LPS-193551":false,"LPS-197477":false,"LPD-17965":false,"LPS-174816":false,"LPS-186360":false,"LPS-153332":false,"LPS-179669":false,"LPS-174417":false,"LPD-18730":false,"LPD-11147":false,"LPS-183882":false,"LPS-155284":false,"LRAC-15017":false,"LPD-19870":false,"LPS-200108":false,"LPS-159643":false,"LPS-161033":false,"LPS-164948":false,"LPD-11070":false,"LPS-188058":false,"LPS-129412":false,"LPS-169837":false,"LPD-20213":false};
+
+		Liferay.FeatureFlags = Object.keys(featureFlags).reduce(
+			(acc, key) => ({
+				...acc, [key]: featureFlags[key] === 'true' || featureFlags[key] === true
+			}), {}
+		);
+
+		Liferay.PortletKeys = {
+			DOCUMENT_LIBRARY: 'com_liferay_document_library_web_portlet_DLPortlet',
+			DYNAMIC_DATA_MAPPING: 'com_liferay_dynamic_data_mapping_web_portlet_DDMPortlet',
+			ITEM_SELECTOR: 'com_liferay_item_selector_web_portlet_ItemSelectorPortlet'
+		};
+
+		Liferay.PropsValues = {
+			JAVASCRIPT_SINGLE_PAGE_APPLICATION_TIMEOUT: 0,
+			UPLOAD_SERVLET_REQUEST_IMPL_MAX_SIZE: 104857600
+		};
+
+		Liferay.ThemeDisplay = {
+
+			
+
+			
+				getLayoutId: function() {
+					return '1250';
+				},
+
+				
+
+				getLayoutRelativeControlPanelURL: function() {
+					return '/group/sentinel/~/control_panel/manage';
+				},
+
+				getLayoutRelativeURL: function() {
+					return '/sentinel-data-access/sentinel-products/sentinel-2-data-products/collection-0-level-2a';
+				},
+				getLayoutURL: function() {
+					return 'https://sentinels.copernicus.eu/sentinel-data-access/sentinel-products/sentinel-2-data-products/collection-0-level-2a';
+				},
+				getParentLayoutId: function() {
+					return '1244';
+				},
+				isControlPanel: function() {
+					return false;
+				},
+				isPrivateLayout: function() {
+					return 'false';
+				},
+				isVirtualLayout: function() {
+					return false;
+				},
+			
+
+			getBCP47LanguageId: function() {
+				return 'en-US';
+			},
+			getCanonicalURL: function() {
+
+				
+
+				return 'https\x3a\x2f\x2fsentinels\x2ecopernicus\x2eeu\x2fsentinel-data-access\x2fsentinel-products\x2fsentinel-2-data-products\x2fcollection-0-level-2a';
+			},
+			getCDNBaseURL: function() {
+				return 'https://sentinels.copernicus.eu';
+			},
+			getCDNDynamicResourcesHost: function() {
+				return '';
+			},
+			getCDNHost: function() {
+				return '';
+			},
+			getCompanyGroupId: function() {
+				return '529384';
+			},
+			getCompanyId: function() {
+				return '10112';
+			},
+			getDefaultLanguageId: function() {
+				return 'en_US';
+			},
+			getDoAsUserIdEncoded: function() {
+				return '';
+			},
+			getLanguageId: function() {
+				return 'en_US';
+			},
+			getParentGroupId: function() {
+				return '247904';
+			},
+			getPathContext: function() {
+				return '';
+			},
+			getPathImage: function() {
+				return '/image';
+			},
+			getPathJavaScript: function() {
+				return '/o/frontend-js-web';
+			},
+			getPathMain: function() {
+				return '/c';
+			},
+			getPathThemeImages: function() {
+				return 'https://sentinels.copernicus.eu/o/evo-theme/images';
+			},
+			getPathThemeRoot: function() {
+				return '/o/evo-theme';
+			},
+			getPlid: function() {
+				return '4193360';
+			},
+			getPortalURL: function() {
+				return 'https://sentinels.copernicus.eu';
+			},
+			getRealUserId: function() {
+				return '10115';
+			},
+			getRemoteAddr: function() {
+				return '100.96.5.243';
+			},
+			getRemoteHost: function() {
+				return '100.96.5.243';
+			},
+			getScopeGroupId: function() {
+				return '247904';
+			},
+			getScopeGroupIdOrLiveGroupId: function() {
+				return '247904';
+			},
+			getSessionId: function() {
+				return '';
+			},
+			getSiteAdminURL: function() {
+				return 'https://sentinels.copernicus.eu/group/sentinel/~/control_panel/manage?p_p_lifecycle=0&p_p_state=maximized&p_p_mode=view';
+			},
+			getSiteGroupId: function() {
+				return '247904';
+			},
+			getURLControlPanel: function() {
+				return '/group/control_panel?refererPlid=4193360';
+			},
+			getURLHome: function() {
+				return 'https\x3a\x2f\x2fsentinels\x2ecopernicus\x2eeu\x2fweb\x2fsentinel\x2fhome';
+			},
+			getUserEmailAddress: function() {
+				return '';
+			},
+			getUserId: function() {
+				return '10115';
+			},
+			getUserName: function() {
+				return '';
+			},
+			isAddSessionIdToURL: function() {
+				return false;
+			},
+			isImpersonated: function() {
+				return false;
+			},
+			isSignedIn: function() {
+				return false;
+			},
+
+			isStagedPortlet: function() {
+				
+					
+						return false;
+					
+				
+			},
+
+			isStateExclusive: function() {
+				return false;
+			},
+			isStateMaximized: function() {
+				return false;
+			},
+			isStatePopUp: function() {
+				return false;
+			}
+		};
+
+		var themeDisplay = Liferay.ThemeDisplay;
+
+		Liferay.AUI = {
+
+			
+
+			getCombine: function() {
+				return true;
+			},
+			getComboPath: function() {
+				return '/combo/?browserId=other&minifierType=&languageId=en_US&t=1718226785277&';
+			},
+			getDateFormat: function() {
+				return '%m/%d/%Y';
+			},
+			getEditorCKEditorPath: function() {
+				return '/o/frontend-editor-ckeditor-web';
+			},
+			getFilter: function() {
+				var filter = 'raw';
+
+				
+					
+						filter = 'min';
+					
+					
+
+				return filter;
+			},
+			getFilterConfig: function() {
+				var instance = this;
+
+				var filterConfig = null;
+
+				if (!instance.getCombine()) {
+					filterConfig = {
+						replaceStr: '.js' + instance.getStaticResourceURLParams(),
+						searchExp: '\\.js$'
+					};
+				}
+
+				return filterConfig;
+			},
+			getJavaScriptRootPath: function() {
+				return '/o/frontend-js-web';
+			},
+			getPortletRootPath: function() {
+				return '/html/portlet';
+			},
+			getStaticResourceURLParams: function() {
+				return '?browserId=other&minifierType=&languageId=en_US&t=1718226785277';
+			}
+		};
+
+		Liferay.authToken = 'bnP6eWtb';
+
+		
+
+		Liferay.currentURL = '\x2fweb\x2fsentinel\x2fsentinel-data-access\x2fsentinel-products\x2fsentinel-2-data-products\x2fcollection-0-level-2a';
+		Liferay.currentURLEncoded = '\x252Fweb\x252Fsentinel\x252Fsentinel-data-access\x252Fsentinel-products\x252Fsentinel-2-data-products\x252Fcollection-0-level-2a';
+	// ]]>
+</script>
+
+<script data-senna-track="temporary" type="text/javascript">window.__CONFIG__= {basePath: '',combine: true, defaultURLParams: null, explainResolutions: false, exposeGlobal: false, logLevel: 'warn', moduleType: 'module', namespace:'Liferay', nonce: '', reportMismatchedAnonymousModules: 'warn', resolvePath: '/o/js_resolve_modules', url: '/combo/?browserId=other&minifierType=js&languageId=en_US&t=1718226785277&', waitTimeout: 60000};</script><script data-senna-track="permanent" src="/o/frontend-js-loader-modules-extender/loader.js?&mac=9WaMmhziBCkScHZwrrVcOR7VZF4=&browserId=other&languageId=en_US&minifierType=js" type="text/javascript"></script><script data-senna-track="permanent" src="/combo?browserId=other&minifierType=js&languageId=en_US&t=1718226785277&/o/frontend-js-aui-web/aui/aui/aui-min.js&/o/frontend-js-aui-web/liferay/modules.js&/o/frontend-js-aui-web/liferay/aui_sandbox.js&/o/frontend-js-aui-web/aui/attribute-base/attribute-base-min.js&/o/frontend-js-aui-web/aui/attribute-complex/attribute-complex-min.js&/o/frontend-js-aui-web/aui/attribute-core/attribute-core-min.js&/o/frontend-js-aui-web/aui/attribute-observable/attribute-observable-min.js&/o/frontend-js-aui-web/aui/attribute-extras/attribute-extras-min.js&/o/frontend-js-aui-web/aui/event-custom-base/event-custom-base-min.js&/o/frontend-js-aui-web/aui/event-custom-complex/event-custom-complex-min.js&/o/frontend-js-aui-web/aui/oop/oop-min.js&/o/frontend-js-aui-web/aui/aui-base-lang/aui-base-lang-min.js&/o/frontend-js-aui-web/liferay/dependency.js&/o/frontend-js-aui-web/liferay/util.js&/o/oauth2-provider-web/js/liferay.js&/o/frontend-js-web/liferay/dom_task_runner.js&/o/frontend-js-web/liferay/events.js&/o/frontend-js-web/liferay/lazy_load.js&/o/frontend-js-web/liferay/liferay.js&/o/frontend-js-web/liferay/global.bundle.js&/o/frontend-js-web/liferay/portlet.js&/o/frontend-js-web/liferay/workflow.js" type="text/javascript"></script>
+<script data-senna-track="temporary" type="text/javascript">window.Liferay = Liferay || {}; window.Liferay.OAuth2 = {getAuthorizeURL: function() {return 'https://sentinels.copernicus.eu/o/oauth2/authorize';}, getBuiltInRedirectURL: function() {return 'https://sentinels.copernicus.eu/o/oauth2/redirect';}, getIntrospectURL: function() { return 'https://sentinels.copernicus.eu/o/oauth2/introspect';}, getTokenURL: function() {return 'https://sentinels.copernicus.eu/o/oauth2/token';}, getUserAgentApplication: function(externalReferenceCode) {return Liferay.OAuth2._userAgentApplications[externalReferenceCode];}, _userAgentApplications: {}}</script><script data-senna-track="temporary" type="text/javascript">try {var MODULE_MAIN='contacts-web@5.0.58/index';var MODULE_PATH='/o/contacts-web';/**
+ * SPDX-FileCopyrightText: (c) 2000 Liferay, Inc. https://liferay.com
+ * SPDX-License-Identifier: LGPL-2.1-or-later OR LicenseRef-Liferay-DXP-EULA-2.0.0-2023-06
+ */
+
+(function () {
+	AUI().applyConfig({
+		groups: {
+			contactscenter: {
+				base: MODULE_PATH + '/js/legacy/',
+				combine: Liferay.AUI.getCombine(),
+				filter: Liferay.AUI.getFilterConfig(),
+				modules: {
+					'liferay-contacts-center': {
+						path: 'main.js',
+						requires: [
+							'aui-io-plugin-deprecated',
+							'aui-toolbar',
+							'autocomplete-base',
+							'datasource-io',
+							'json-parse',
+							'liferay-portlet-base',
+							'liferay-util-window',
+						],
+					},
+				},
+				root: MODULE_PATH + '/js/legacy/',
+			},
+		},
+	});
+})();
+} catch(error) {console.error(error);}try {var MODULE_MAIN='dynamic-data-mapping-web@5.0.103/index';var MODULE_PATH='/o/dynamic-data-mapping-web';/**
+ * SPDX-FileCopyrightText: (c) 2000 Liferay, Inc. https://liferay.com
+ * SPDX-License-Identifier: LGPL-2.1-or-later OR LicenseRef-Liferay-DXP-EULA-2.0.0-2023-06
+ */
+
+(function () {
+	const LiferayAUI = Liferay.AUI;
+
+	AUI().applyConfig({
+		groups: {
+			ddm: {
+				base: MODULE_PATH + '/js/legacy/',
+				combine: Liferay.AUI.getCombine(),
+				filter: LiferayAUI.getFilterConfig(),
+				modules: {
+					'liferay-ddm-form': {
+						path: 'ddm_form.js',
+						requires: [
+							'aui-base',
+							'aui-datatable',
+							'aui-datatype',
+							'aui-image-viewer',
+							'aui-parse-content',
+							'aui-set',
+							'aui-sortable-list',
+							'json',
+							'liferay-form',
+							'liferay-map-base',
+							'liferay-translation-manager',
+							'liferay-util-window',
+						],
+					},
+					'liferay-portlet-dynamic-data-mapping': {
+						condition: {
+							trigger: 'liferay-document-library',
+						},
+						path: 'main.js',
+						requires: [
+							'arraysort',
+							'aui-form-builder-deprecated',
+							'aui-form-validator',
+							'aui-map',
+							'aui-text-unicode',
+							'json',
+							'liferay-menu',
+							'liferay-translation-manager',
+							'liferay-util-window',
+							'text',
+						],
+					},
+					'liferay-portlet-dynamic-data-mapping-custom-fields': {
+						condition: {
+							trigger: 'liferay-document-library',
+						},
+						path: 'custom_fields.js',
+						requires: ['liferay-portlet-dynamic-data-mapping'],
+					},
+				},
+				root: MODULE_PATH + '/js/legacy/',
+			},
+		},
+	});
+})();
+} catch(error) {console.error(error);}try {var MODULE_MAIN='frontend-editor-alloyeditor-web@5.0.48/index';var MODULE_PATH='/o/frontend-editor-alloyeditor-web';/**
+ * SPDX-FileCopyrightText: (c) 2000 Liferay, Inc. https://liferay.com
+ * SPDX-License-Identifier: LGPL-2.1-or-later OR LicenseRef-Liferay-DXP-EULA-2.0.0-2023-06
+ */
+
+(function () {
+	AUI().applyConfig({
+		groups: {
+			alloyeditor: {
+				base: MODULE_PATH + '/js/legacy/',
+				combine: Liferay.AUI.getCombine(),
+				filter: Liferay.AUI.getFilterConfig(),
+				modules: {
+					'liferay-alloy-editor': {
+						path: 'alloyeditor.js',
+						requires: [
+							'aui-component',
+							'liferay-portlet-base',
+							'timers',
+						],
+					},
+					'liferay-alloy-editor-source': {
+						path: 'alloyeditor_source.js',
+						requires: [
+							'aui-debounce',
+							'liferay-fullscreen-source-editor',
+							'liferay-source-editor',
+							'plugin',
+						],
+					},
+				},
+				root: MODULE_PATH + '/js/legacy/',
+			},
+		},
+	});
+})();
+} catch(error) {console.error(error);}try {var MODULE_MAIN='exportimport-web@5.0.85/index';var MODULE_PATH='/o/exportimport-web';/**
+ * SPDX-FileCopyrightText: (c) 2000 Liferay, Inc. https://liferay.com
+ * SPDX-License-Identifier: LGPL-2.1-or-later OR LicenseRef-Liferay-DXP-EULA-2.0.0-2023-06
+ */
+
+(function () {
+	AUI().applyConfig({
+		groups: {
+			exportimportweb: {
+				base: MODULE_PATH + '/js/legacy/',
+				combine: Liferay.AUI.getCombine(),
+				filter: Liferay.AUI.getFilterConfig(),
+				modules: {
+					'liferay-export-import-export-import': {
+						path: 'main.js',
+						requires: [
+							'aui-datatype',
+							'aui-dialog-iframe-deprecated',
+							'aui-modal',
+							'aui-parse-content',
+							'aui-toggler',
+							'liferay-portlet-base',
+							'liferay-util-window',
+						],
+					},
+				},
+				root: MODULE_PATH + '/js/legacy/',
+			},
+		},
+	});
+})();
+} catch(error) {console.error(error);}try {var MODULE_MAIN='@liferay/frontend-js-state-web@1.0.21/index';var MODULE_PATH='/o/frontend-js-state-web';/**
+ * SPDX-FileCopyrightText: (c) 2000 Liferay, Inc. https://liferay.com
+ * SPDX-License-Identifier: LGPL-2.1-or-later OR LicenseRef-Liferay-DXP-EULA-2.0.0-2023-06
+ */
+
+(function () {
+	AUI().applyConfig({
+		groups: {
+			state: {
+				// eslint-disable-next-line
+				mainModule: MODULE_MAIN,
+			},
+		},
+	});
+})();
+} catch(error) {console.error(error);}try {var MODULE_MAIN='@liferay/document-library-web@6.0.182/index';var MODULE_PATH='/o/document-library-web';/**
+ * SPDX-FileCopyrightText: (c) 2000 Liferay, Inc. https://liferay.com
+ * SPDX-License-Identifier: LGPL-2.1-or-later OR LicenseRef-Liferay-DXP-EULA-2.0.0-2023-06
+ */
+
+(function () {
+	AUI().applyConfig({
+		groups: {
+			dl: {
+				base: MODULE_PATH + '/js/legacy/',
+				combine: Liferay.AUI.getCombine(),
+				filter: Liferay.AUI.getFilterConfig(),
+				modules: {
+					'document-library-upload-component': {
+						path: 'DocumentLibraryUpload.js',
+						requires: [
+							'aui-component',
+							'aui-data-set-deprecated',
+							'aui-overlay-manager-deprecated',
+							'aui-overlay-mask-deprecated',
+							'aui-parse-content',
+							'aui-progressbar',
+							'aui-template-deprecated',
+							'liferay-search-container',
+							'querystring-parse-simple',
+							'uploader',
+						],
+					},
+				},
+				root: MODULE_PATH + '/js/legacy/',
+			},
+		},
+	});
+})();
+} catch(error) {console.error(error);}try {var MODULE_MAIN='@liferay/frontend-js-react-web@5.0.41/index';var MODULE_PATH='/o/frontend-js-react-web';/**
+ * SPDX-FileCopyrightText: (c) 2000 Liferay, Inc. https://liferay.com
+ * SPDX-License-Identifier: LGPL-2.1-or-later OR LicenseRef-Liferay-DXP-EULA-2.0.0-2023-06
+ */
+
+(function () {
+	AUI().applyConfig({
+		groups: {
+			react: {
+				// eslint-disable-next-line
+				mainModule: MODULE_MAIN,
+			},
+		},
+	});
+})();
+} catch(error) {console.error(error);}try {var MODULE_MAIN='staging-processes-web@5.0.57/index';var MODULE_PATH='/o/staging-processes-web';/**
+ * SPDX-FileCopyrightText: (c) 2000 Liferay, Inc. https://liferay.com
+ * SPDX-License-Identifier: LGPL-2.1-or-later OR LicenseRef-Liferay-DXP-EULA-2.0.0-2023-06
+ */
+
+(function () {
+	AUI().applyConfig({
+		groups: {
+			stagingprocessesweb: {
+				base: MODULE_PATH + '/js/legacy/',
+				combine: Liferay.AUI.getCombine(),
+				filter: Liferay.AUI.getFilterConfig(),
+				modules: {
+					'liferay-staging-processes-export-import': {
+						path: 'main.js',
+						requires: [
+							'aui-datatype',
+							'aui-dialog-iframe-deprecated',
+							'aui-modal',
+							'aui-parse-content',
+							'aui-toggler',
+							'liferay-portlet-base',
+							'liferay-util-window',
+						],
+					},
+				},
+				root: MODULE_PATH + '/js/legacy/',
+			},
+		},
+	});
+})();
+} catch(error) {console.error(error);}try {var MODULE_MAIN='frontend-js-components-web@2.0.67/index';var MODULE_PATH='/o/frontend-js-components-web';/**
+ * SPDX-FileCopyrightText: (c) 2000 Liferay, Inc. https://liferay.com
+ * SPDX-License-Identifier: LGPL-2.1-or-later OR LicenseRef-Liferay-DXP-EULA-2.0.0-2023-06
+ */
+
+(function () {
+	AUI().applyConfig({
+		groups: {
+			components: {
+				// eslint-disable-next-line
+				mainModule: MODULE_MAIN,
+			},
+		},
+	});
+})();
+} catch(error) {console.error(error);}try {var MODULE_MAIN='portal-search-web@6.0.133/index';var MODULE_PATH='/o/portal-search-web';/**
+ * SPDX-FileCopyrightText: (c) 2000 Liferay, Inc. https://liferay.com
+ * SPDX-License-Identifier: LGPL-2.1-or-later OR LicenseRef-Liferay-DXP-EULA-2.0.0-2023-06
+ */
+
+(function () {
+	AUI().applyConfig({
+		groups: {
+			search: {
+				base: MODULE_PATH + '/js/',
+				combine: Liferay.AUI.getCombine(),
+				filter: Liferay.AUI.getFilterConfig(),
+				modules: {
+					'liferay-search-date-facet': {
+						path: 'date_facet.js',
+						requires: ['aui-form-validator'],
+					},
+				},
+				root: MODULE_PATH + '/js/',
+			},
+		},
+	});
+})();
+} catch(error) {console.error(error);}try {var MODULE_MAIN='calendar-web@5.0.93/index';var MODULE_PATH='/o/calendar-web';/**
+ * SPDX-FileCopyrightText: (c) 2000 Liferay, Inc. https://liferay.com
+ * SPDX-License-Identifier: LGPL-2.1-or-later OR LicenseRef-Liferay-DXP-EULA-2.0.0-2023-06
+ */
+
+(function () {
+	AUI().applyConfig({
+		groups: {
+			calendar: {
+				base: MODULE_PATH + '/js/legacy/',
+				combine: Liferay.AUI.getCombine(),
+				filter: Liferay.AUI.getFilterConfig(),
+				modules: {
+					'liferay-calendar-a11y': {
+						path: 'calendar_a11y.js',
+						requires: ['calendar'],
+					},
+					'liferay-calendar-container': {
+						path: 'calendar_container.js',
+						requires: [
+							'aui-alert',
+							'aui-base',
+							'aui-component',
+							'liferay-portlet-base',
+						],
+					},
+					'liferay-calendar-date-picker-sanitizer': {
+						path: 'date_picker_sanitizer.js',
+						requires: ['aui-base'],
+					},
+					'liferay-calendar-interval-selector': {
+						path: 'interval_selector.js',
+						requires: ['aui-base', 'liferay-portlet-base'],
+					},
+					'liferay-calendar-interval-selector-scheduler-event-link': {
+						path: 'interval_selector_scheduler_event_link.js',
+						requires: ['aui-base', 'liferay-portlet-base'],
+					},
+					'liferay-calendar-list': {
+						path: 'calendar_list.js',
+						requires: [
+							'aui-template-deprecated',
+							'liferay-scheduler',
+						],
+					},
+					'liferay-calendar-message-util': {
+						path: 'message_util.js',
+						requires: ['liferay-util-window'],
+					},
+					'liferay-calendar-recurrence-converter': {
+						path: 'recurrence_converter.js',
+						requires: [],
+					},
+					'liferay-calendar-recurrence-dialog': {
+						path: 'recurrence.js',
+						requires: [
+							'aui-base',
+							'liferay-calendar-recurrence-util',
+						],
+					},
+					'liferay-calendar-recurrence-util': {
+						path: 'recurrence_util.js',
+						requires: ['aui-base', 'liferay-util-window'],
+					},
+					'liferay-calendar-reminders': {
+						path: 'calendar_reminders.js',
+						requires: ['aui-base'],
+					},
+					'liferay-calendar-remote-services': {
+						path: 'remote_services.js',
+						requires: [
+							'aui-base',
+							'aui-component',
+							'liferay-calendar-util',
+							'liferay-portlet-base',
+						],
+					},
+					'liferay-calendar-session-listener': {
+						path: 'session_listener.js',
+						requires: ['aui-base', 'liferay-scheduler'],
+					},
+					'liferay-calendar-simple-color-picker': {
+						path: 'simple_color_picker.js',
+						requires: ['aui-base', 'aui-template-deprecated'],
+					},
+					'liferay-calendar-simple-menu': {
+						path: 'simple_menu.js',
+						requires: [
+							'aui-base',
+							'aui-template-deprecated',
+							'event-outside',
+							'event-touch',
+							'widget-modality',
+							'widget-position',
+							'widget-position-align',
+							'widget-position-constrain',
+							'widget-stack',
+							'widget-stdmod',
+						],
+					},
+					'liferay-calendar-util': {
+						path: 'calendar_util.js',
+						requires: [
+							'aui-datatype',
+							'aui-io',
+							'aui-scheduler',
+							'aui-toolbar',
+							'autocomplete',
+							'autocomplete-highlighters',
+						],
+					},
+					'liferay-scheduler': {
+						path: 'scheduler.js',
+						requires: [
+							'async-queue',
+							'aui-datatype',
+							'aui-scheduler',
+							'dd-plugin',
+							'liferay-calendar-a11y',
+							'liferay-calendar-message-util',
+							'liferay-calendar-recurrence-converter',
+							'liferay-calendar-recurrence-util',
+							'liferay-calendar-util',
+							'liferay-scheduler-event-recorder',
+							'liferay-scheduler-models',
+							'promise',
+							'resize-plugin',
+						],
+					},
+					'liferay-scheduler-event-recorder': {
+						path: 'scheduler_event_recorder.js',
+						requires: [
+							'dd-plugin',
+							'liferay-calendar-util',
+							'resize-plugin',
+						],
+					},
+					'liferay-scheduler-models': {
+						path: 'scheduler_models.js',
+						requires: [
+							'aui-datatype',
+							'dd-plugin',
+							'liferay-calendar-util',
+						],
+					},
+				},
+				root: MODULE_PATH + '/js/legacy/',
+			},
+		},
+	});
+})();
+} catch(error) {console.error(error);}</script>
+
+
+
+
+<script type="text/javascript" data-senna-track="temporary">
+	// <![CDATA[
+		
+			
+				
+		
+
+		
+	// ]]>
+</script>
+
+
+
+
+
+	
+		
+
+			
+
+			
+				<!-- Matomo -->
+<script>
+  var _paq = window._paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="https://sentinels.copernicus.eu/matomo/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '1']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Matomo Code -->
+			
+		
+	
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<link class="lfr-css-file" data-senna-track="temporary" href="https://sentinels.copernicus.eu/o/evo-theme/css/main.css?browserId=other&amp;themeId=evotheme_WAR_evotheme&amp;minifierType=css&amp;languageId=en_US&amp;t=1794554438000" id="liferayThemeCSS" rel="stylesheet" type="text/css" />
+
+
+
+
+
+
+
+
+	<style data-senna-track="temporary" type="text/css">
+
+		
+
+			
+
+		
+
+			
+
+				
+
+					
+
+#p_p_id_com_liferay_portal_search_web_search_bar_portlet_SearchBarPortlet_INSTANCE_75duzkpmeCbk_ .portlet-content {
+
+}
+
+
+
+
+				
+
+			
+
+		
+
+			
+
+		
+
+			
+
+				
+
+					
+
+#p_p_id_com_liferay_site_navigation_menu_web_portlet_SiteNavigationMenuPortlet_INSTANCE_2NTAAZqLW2j9_ .portlet-content {
+
+}
+#portlet_com_liferay_site_navigation_menu_web_portlet_SiteNavigationMenuPortlet_INSTANCE_YGjuABifazYx .portlet-header {
+	display:none;
+}
+
+
+
+				
+
+			
+
+		
+
+			
+
+				
+
+					
+
+#p_p_id_com_liferay_site_navigation_menu_web_portlet_SiteNavigationMenuPortlet_INSTANCE_csn79xN9b1Kk_ .portlet-content {
+
+}
+
+
+
+
+				
+
+			
+
+		
+
+			
+
+				
+
+					
+
+#p_p_id_com_liferay_site_navigation_menu_web_portlet_SiteNavigationMenuPortlet_INSTANCE_wCsVT4SgTe7P_ .portlet-content {
+
+}
+
+
+
+
+				
+
+			
+
+		
+
+	</style>
+
+
+<script data-senna-track="temporary">var Liferay = window.Liferay || {}; Liferay.CommerceContext = {"commerceAccountGroupIds":[],"accountEntryAllowedTypes":["person"],"commerceChannelId":"0","showUnselectableOptions":false,"currency":{"currencyId":"5028602","currencyCode":"USD"},"showSeparateOrderItems":false,"commerceSiteType":0};</script><link href="/o/commerce-frontend-js/styles/main.css" rel="stylesheet" type="text/css" />
+<style data-senna-track="temporary" type="text/css">
+	:root {
+		--container-max-sm: 540px;
+		--h4-font-size: 2.25rem;
+		--font-weight-bold: 700;
+		--rounded-pill: 50rem;
+		--display4-weight: 300;
+		--danger: #da1414;
+		--display2-size: 5.5rem;
+		--body-bg: #000;
+		--display2-weight: 300;
+		--display1-weight: 300;
+		--display3-weight: 300;
+		--box-shadow-sm: 0 .125rem .25rem rgba(0, 0, 0, .075);
+		--font-weight-lighter: lighter;
+		--h3-font-size: 2.5rem;
+		--btn-outline-primary-hover-border-color: #00FBE2;
+		--transition-collapse: height .35s ease;
+		--blockquote-small-color: #6b6c7e;
+		--gray-200: #f1f2f5;
+		--btn-secondary-hover-background-color: #006258;
+		--gray-600: #6b6c7e;
+		--secondary: #6b6c7e;
+		--btn-outline-primary-color: #FFFFFF;
+		--btn-link-hover-color: #00FBE2;
+		--hr-border-color: rgba(0, 0, 0, .1);
+		--hr-border-margin-y: 1rem;
+		--light: #f1f2f5;
+		--btn-outline-primary-hover-color: #FFFFFF;
+		--btn-secondary-background-color: #002F2A;
+		--btn-outline-secondary-hover-border-color: transparent;
+		--display3-size: 4.5rem;
+		--primary: #00AE9D;
+		--container-max-md: 720px;
+		--border-radius-sm: 0.1875rem;
+		--display-line-height: 1.2;
+		--h6-font-size: 2rem;
+		--h2-font-size: 3rem;
+		--aspect-ratio-4-to-3: 75%;
+		--spacer-10: 10rem;
+		--font-weight-semi-bold: 600;
+		--font-weight-normal: 400;
+		--dark: #272833;
+		--blockquote-small-font-size: 80%;
+		--h5-font-size: 2rem;
+		--blockquote-font-size: 1.25rem;
+		--brand-color-3: #006258;
+		--brand-color-2: #00AE9D;
+		--brand-color-1: #00FBE2;
+		--transition-fade: opacity .15s linear;
+		--display4-size: 3.5rem;
+		--border-radius-lg: 0.375rem;
+		--btn-primary-hover-color: #fff;
+		--brand-color-5: #001715;
+		--display1-size: 6rem;
+		--brand-color-4: #002F2A;
+		--black: #000;
+		--lighter: #f7f8f9;
+		--gray-300: #e7e7ed;
+		--gray-700: #495057;
+		--btn-secondary-border-color: transparent;
+		--btn-outline-secondary-hover-color: #FFFFFF;
+		--body-color: #fff;
+		--btn-outline-secondary-hover-background-color: #006258;
+		--btn-primary-color: #fff;
+		--btn-secondary-color: #FFFFFF;
+		--btn-secondary-hover-border-color: transparent;
+		--box-shadow-lg: 0 1rem 3rem rgba(0, 0, 0, .175);
+		--container-max-lg: 960px;
+		--btn-outline-primary-border-color: #00AE9D;
+		--aspect-ratio: 100%;
+		--gray-dark: #393a4a;
+		--aspect-ratio-16-to-9: 56.25%;
+		--box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .15);
+		--white: #fff;
+		--warning: #b95000;
+		--info: #2e5aac;
+		--hr-border-width: 1px;
+		--btn-link-color: #00AE9D;
+		--gray-400: #D9D9D9;
+		--gray-800: #393a4a;
+		--btn-outline-primary-hover-background-color: #000000;
+		--btn-primary-hover-background-color: #000000;
+		--btn-primary-background-color: #000000;
+		--success: #287d3c;
+		--font-size-sm: 0.875rem;
+		--btn-primary-border-color: #00AE9D;
+		--font-family-base: Montserrat, sans-serif;
+		--spacer-0: 0;
+		--font-family-monospace: ESA;
+		--lead-font-size: 1.25rem;
+		--border-radius: 0.25rem;
+		--spacer-9: 9rem;
+		--font-weight-light: 300;
+		--btn-secondary-hover-color: #FFFFFF;
+		--spacer-2: 0.5rem;
+		--spacer-1: 0.25rem;
+		--spacer-4: 1.5rem;
+		--spacer-3: 1rem;
+		--spacer-6: 4.5rem;
+		--spacer-5: 3rem;
+		--spacer-8: 7.5rem;
+		--border-radius-circle: 50%;
+		--spacer-7: 6rem;
+		--font-size-lg: 1.125rem;
+		--aspect-ratio-8-to-3: 37.5%;
+		--font-family-sans-serif: Montserrat, sans-serif;
+		--gray-100: #f7f8f9;
+		--font-weight-bolder: 900;
+		--container-max-xl: 1248px;
+		--btn-outline-secondary-color: #FFFFFF;
+		--gray-500: #a7a9bc;
+		--h1-font-size: 4rem;
+		--gray-900: #272833;
+		--text-muted: #a7a9bc;
+		--btn-primary-hover-border-color: #00FBE2;
+		--btn-outline-secondary-border-color: transparent;
+		--lead-font-weight: 300;
+		--font-size-base: 1rem;
+	}
+</style>
+<script type="module">
+import {default as init} from '/o/frontend-js-spa-web/__liferay__/index.js';
+{
+init({"navigationExceptionSelectors":":not([target=\"_blank\"]):not([data-senna-off]):not([data-resource-href]):not([data-cke-saved-href]):not([data-cke-saved-href])","cacheExpirationTime":-1,"clearScreensCache":false,"portletsBlacklist":["com_liferay_login_web_portlet_CreateAccountPortlet","com_liferay_nested_portlets_web_portlet_NestedPortletsPortlet","com_liferay_site_navigation_directory_web_portlet_SitesDirectoryPortlet","com_liferay_questions_web_internal_portlet_QuestionsPortlet","com_liferay_account_admin_web_internal_portlet_AccountUsersRegistrationPortlet","com_liferay_login_web_portlet_ForgotPasswordPortlet","com_liferay_portal_language_override_web_internal_portlet_PLOPortlet","com_liferay_login_web_portlet_LoginPortlet","com_liferay_login_web_portlet_FastLoginPortlet"],"excludedTargetPortlets":["com_liferay_users_admin_web_portlet_UsersAdminPortlet","com_liferay_server_admin_web_portlet_ServerAdminPortlet"],"validStatusCodes":[221,490,494,499,491,492,493,495,220],"debugEnabled":false,"loginRedirect":"","excludedPaths":["/c/document_library","/documents","/image"],"userNotification":{"message":"It looks like this is taking longer than expected.","title":"Oops","timeout":30000},"requestTimeout":0});
+}
+
+</script><link data-senna-track="temporary" href="/o/layout-common-styles/main.css?plid=4193360&segmentsExperienceId=0&t=17174101303471793610114269" rel="stylesheet" type="text/css">
+
+
+
+
+
+
+
+
+
+<script type="text/javascript" data-senna-track="temporary">
+	if (window.Analytics) {
+		window._com_liferay_document_library_analytics_isViewFileEntry = false;
+	}
+</script>
+
+<script type="text/javascript">
+Liferay.on(
+	'ddmFieldBlur', function(event) {
+		if (window.Analytics) {
+			Analytics.send(
+				'fieldBlurred',
+				'Form',
+				{
+					fieldName: event.fieldName,
+					focusDuration: event.focusDuration,
+					formId: event.formId,
+					formPageTitle: event.formPageTitle,
+					page: event.page,
+					title: event.title
+				}
+			);
+		}
+	}
+);
+
+Liferay.on(
+	'ddmFieldFocus', function(event) {
+		if (window.Analytics) {
+			Analytics.send(
+				'fieldFocused',
+				'Form',
+				{
+					fieldName: event.fieldName,
+					formId: event.formId,
+					formPageTitle: event.formPageTitle,
+					page: event.page,
+					title:event.title
+				}
+			);
+		}
+	}
+);
+
+Liferay.on(
+	'ddmFormPageShow', function(event) {
+		if (window.Analytics) {
+			Analytics.send(
+				'pageViewed',
+				'Form',
+				{
+					formId: event.formId,
+					formPageTitle: event.formPageTitle,
+					page: event.page,
+					title: event.title
+				}
+			);
+		}
+	}
+);
+
+Liferay.on(
+	'ddmFormSubmit', function(event) {
+		if (window.Analytics) {
+			Analytics.send(
+				'formSubmitted',
+				'Form',
+				{
+					formId: event.formId,
+					title: event.title
+				}
+			);
+		}
+	}
+);
+
+Liferay.on(
+	'ddmFormView', function(event) {
+		if (window.Analytics) {
+			Analytics.send(
+				'formViewed',
+				'Form',
+				{
+					formId: event.formId,
+					title: event.title
+				}
+			);
+		}
+	}
+);
+
+</script><script>
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</head>
+
+<body class="other controls-visible  yui3-skin-sam guest-site signed-out public-page site">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<nav aria-label="Quick Links" class="bg-dark cadmin quick-access-nav text-center text-white" id="kbkj_quickAccessNav">
+		
+			
+				<a class="d-block p-2 sr-only sr-only-focusable text-reset" href="#main-content">
+		Skip to Main Content
+	</a>
+			
+			
+	</nav>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="container-fluid position-relative" id="wrapper">
+	<section id="content">
+		<h2 class="hide-accessible sr-only" role="heading" aria-level="1">Collection 0 Level-2A</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	
+	
+		<style type="text/css">
+			.master-layout-fragment .portlet-header {
+				display: none;
+			}
+		</style>
+
+		
+
+		<div class="master-layout-fragment"><div class="lfr-layout-structure-item-header lfr-layout-structure-item-079802b3-b7c8-a85a-cf80-c1fe98232d5a " style=""><div id="fragment-d51dde17-c229-8b01-613e-b80d076de1d3" > <header class="sentinel-header active">
+  <div class="container">
+    <div class="sentinel-header__logo">
+      <a href="/" title="Sentinel Online" class="font-esa font-bold" itemprop="url">
+                <div>
+          <img src="/documents/d/sentinel/logo_white_png-03?imagePreview=1" data-fileentryid="5737178">
+        </div>
+      </a>
+    </div>
+    <div id="navigation" class="navigation">
+      <div class="navigation-header">
+        <a href="/" title="Sentinel Online" class="font-esa font-bold navigation-header-title">
+          <div>
+            <img src="/documents/d/sentinel/sentinel-online-logo-white-svg?imagePreview=1" data-fileentryid="5631150">
+          </div>
+        </a>
+        <div class="navigation-header-back">back</div>
+      </div>
+      <div id="navigation-close-button">
+        <svg width="14" height="14" viewbox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M1 13L13 1M1 1L13 13" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </div>
+      <nav class="container" itemscope itemtype="https://schema.org/SiteNavigationElement">
+        <div class="navigation-item">
+          <a class="link d-flex overflow-hidden relative linkUrl1" href="/web/sentinel/copernicus" itemprop="url">
+            <span itemprop="name"><div>
+                Copernicus
+              </div></span>
+          </a>
+        </div>
+        <div class="navigation-item">
+          <div data-content="submenu-sentinels" id="navigation-item--sentinels" class="navigation-item-target navigation-item--sentinels">
+            <span itemprop="name"><div>
+                Sentinels
+              </div></span>
+            <svg width="12" height="7" viewbox="0 0 12 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10.6199 1.7207L6.81655 5.52404C6.36738 5.9732 5.63238 5.9732 5.18322 5.52404L1.37988 1.7207" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+        </div>
+        <div class="navigation-item">
+          <div data-content="submenu-copex" id="navigation-item--copex" class="navigation-item-target navigation-item--copex">
+            <span itemprop="name"><div>EXPANSIONS</div></span>
+            <svg width="12" height="7" viewbox="0 0 12 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10.6199 1.7207L6.81655 5.52404C6.36738 5.9732 5.63238 5.9732 5.18322 5.52404L1.37988 1.7207" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+        </div>
+        <div class="navigation-item ccm-item">
+          <a class="link d-flex overflow-hidden relative linkUrlCCM" href="/web/sentinel/copernicus-contributing-missions" itemprop="url" aria-label="Copernicus Contributing Missions (CCM)">
+            <span itemprop="name"><div>CCM</div></span>
+          </a>
+        </div>
+        <div class="navigation-item">
+          <div data-content="submenu-news" id="navigation-item--news" class="navigation-item-target navigation-item--news">
+            <span itemprop="name"><div> News </div></span>
+            <svg width="12" height="7" viewbox="0 0 12 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10.6199 1.7207L6.81655 5.52404C6.36738 5.9732 5.63238 5.9732 5.18322 5.52404L1.37988 1.7207" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+        </div>
+        <div class="navigation-item calendar-item">
+          <a class="link d-flex overflow-hidden relative linkUrlCalendar" href="/web/sentinel/calendar" itemprop="url">
+            <span itemprop="name">
+              <div>Calendar</div>
+            </span>
+          </a>
+        </div>
+        <div class="navigation-item">
+          <div data-content="submenu-operations" id="navigation-item--operations" class="navigation-item-target navigation-item--operations">
+            <span itemprop="name"><div>
+                Operations
+              </div></span>
+            <svg width="12" height="7" viewbox="0 0 12 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10.6199 1.7207L6.81655 5.52404C6.36738 5.9732 5.63238 5.9732 5.18322 5.52404L1.37988 1.7207" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <div class="logos">
+      <div class="logo-first">
+        <img src="/documents/d/sentinel/swis-logo-eu-comission-svg?imagePreview=1" alt="Placeholder" data-lfr-editable-id="image1" data-lfr-editable-type="image" data-fileentryid="5415323">
+      </div>
+      <div class="logo-second">
+        <img src="/documents/d/sentinel/swis-logo-copernicus-svg?imagePreview=1" alt="Placeholder" data-lfr-editable-id="image2" data-lfr-editable-type="image" data-fileentryid="5415336">
+      </div>
+      <div class="logo-third">
+        <img src="/documents/d/sentinel/swis-logo-esa-svg?imagePreview=1" alt="Placeholder" data-lfr-editable-id="image3" data-lfr-editable-type="image" data-fileentryid="5415349">
+      </div>
+    </div>
+    <div class="hamburger"></div>
+  </div>
+</header>
+  
+<div class="sentinel-header__spacer"></div>
+</div><style>.sentinel-header {
+  padding: 0 1rem;
+  position: fixed;
+	display: flex;
+	align-items: center;
+	height: 73px;
+  top: 0;
+  width: 100%;
+  background-color: #000000;
+  z-index: 90;
+  opacity: 0;
+  transition: all 300ms linear;
+}
+@media screen and (min-width: 992px) {
+  .sentinel-header {
+    padding: 0 2rem;
+    background-color: transparent;
+    opacity: 1;
+    width: auto;
+    position: static;
+	  height: 105px;
+		display: flex;
+		align-items: center;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .sentinel-header {
+    padding: 2.5rem;
+  }
+}
+.sentinel-header.active {
+  opacity: 1;
+}
+.sentinel-header > .container {
+  display: flex;
+  max-width: 100%;
+  width: 100%;
+  background-color: #000000;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  white-space: nowrap;
+  align-items: center;
+}
+@media screen and (min-width: 992px) {
+  .sentinel-header > .container {
+    margin: 0 auto;
+    max-width: 1600px;
+    flex-direction: row;
+    align-items: center;
+    background-color: transparent;
+  }
+}
+.sentinel-header > .container .logos {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  z-index: 1000;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  gap: 1.5rem;
+}
+@media screen and (min-width: 576px) {
+  .sentinel-header > .container .logos {
+    gap: 3rem;
+    padding: 0;
+  }
+}
+@media screen and (min-width: 992px) {
+  .sentinel-header > .container .logos {
+    display: flex;
+    width: auto;
+    margin: 0;
+    gap: 0.5rem;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .sentinel-header > .container .logos {
+    gap: 2rem;
+  }
+}
+.sentinel-header > .container .logos.active {
+  display: flex;
+  position: fixed;
+  left: 50%;
+  bottom: 2rem;
+  transform: translateX(-50%);
+}
+@media screen and (min-width: 992px) {
+  .sentinel-header > .container .logos.active {
+    display: flex;
+    transform: none;
+    position: static;
+  }
+}
+.sentinel-header > .container .logos > div img {
+  height: auto;
+  width: 85px;
+  max-height: 25px;
+}
+@media screen and (min-width: 576px) {
+  .sentinel-header > .container .logos > div img {
+    max-height: 23px;
+    width: 70px;
+  }
+}
+.sentinel-header .navigation {
+  color: #ffffff;
+  display: none;
+  flex-direction: column;
+  position: fixed;
+  height: 100vh;
+  height: 100svh;
+  top: 0;
+  right: 0;
+  padding: 6rem 2.5rem 4rem;
+  background-color: #001715;
+  z-index: 1000;
+  overflow: auto;
+  width: 100%;
+}
+@media screen and (min-width: 992px) {
+  .sentinel-header .navigation {
+    display: flex;
+    flex-direction: row;
+    position: static;
+    height: auto;
+    padding: 0;
+    background-color: transparent;
+    overflow: visible;
+    margin: 0 auto;
+  }
+}
+.sentinel-header .navigation.active {
+  display: flex;
+}
+.sentinel-header .navigation .container {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  gap: 2rem;
+  flex-direction: column;
+  white-space: nowrap;
+}
+@media screen and (min-width: 992px) {
+  .sentinel-header .navigation .container {
+    gap: 1rem;
+    flex-direction: row;
+    justify-content: center;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .sentinel-header .navigation .container {
+    gap: 2.5rem;
+  }
+}
+.sentinel-header .navigation #navigation-close-button {
+  position: fixed;
+  top: 1.5rem;
+  right: 2.5rem;
+  z-index: 999;
+  display: none;
+  cursor: pointer;
+}
+@media (max-width: 992px) {
+  .sentinel-header .navigation #navigation-close-button {
+    display: block;
+  }
+}
+.sentinel-header .navigation-item {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  font-size: 16px;
+  width: 100%;
+  text-transform: none;
+  font-weight: 500;
+  height: fit-content;
+  cursor: pointer;
+  line-height: 1;
+}
+@media screen and (min-width: 992px) {
+  .sentinel-header .navigation-item {
+    font-size: 13px;
+    font-weight: 400;
+    flex-direction: row;
+    width: auto;
+    text-transform: uppercase;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .sentinel-header .navigation-item {
+    font-size: 14px;
+  }
+}
+.sentinel-header .navigation-item.inactive {
+  display: none;
+}
+@media screen and (min-width: 992px) {
+  .sentinel-header .navigation-item.inactive {
+    display: block;
+  }
+}
+.sentinel-header .navigation-item.active {
+  display: flex;
+}
+.sentinel-header .navigation-item.active svg {
+  display: none;
+}
+@media screen and (min-width: 992px) {
+  .sentinel-header .navigation-item.active svg {
+    display: block;
+  }
+}
+.sentinel-header .navigation-item.active .menu-active {
+  color: #ffffff;
+}
+.sentinel-header .navigation-item svg {
+  margin-left: 0.875rem;
+  transition: 0.5s;
+  pointer-events: none;
+}
+@media screen and (min-width: 992px) {
+  .sentinel-header .navigation-item svg {
+    margin-left: 0.5rem;
+  }
+}
+.sentinel-header .navigation-item-target {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  justify-content: space-between;
+}
+@media screen and (min-width: 992px) {
+  .sentinel-header .navigation-item-target {
+    width: auto;
+    justify-content: center;
+  }
+}
+.sentinel-header .navigation-item-target > div,
+.sentinel-header .navigation-item-target > span {
+  pointer-events: none;
+}
+.sentinel-header .navigation-item-target svg {
+  width: 21px;
+  height: 10px;
+  transform: rotate(-90deg);
+}
+@media screen and (min-width: 992px) {
+  .sentinel-header .navigation-item-target svg {
+    width: auto;
+    height: auto;
+    transform: none;
+  }
+}
+.sentinel-header .navigation-item a {
+  color: white;
+}
+.sentinel-header .navigation-item a:hover {
+  text-decoration: none;
+}
+.sentinel-header .navigation-item .menu-active {
+  color: #00fbe2;
+  text-shadow: none;
+}
+@media (min-width: 992px) {
+  .sentinel-header .navigation-item .menu-active {
+    text-shadow: 0 0 0.9px #ffffff, 0 0 0.9px #ffffff, 0 0 0.9px #ffffff;
+  }
+}
+.sentinel-header .navigation-item .menu-active svg {
+  transform: rotate(180deg);
+}
+.sentinel-header .navigation-item .menu-active svg path {
+  stroke: #00ae9d;
+}
+.sentinel-header .navigation-item:hover {
+  text-shadow: none;
+}
+@media (min-width: 992px) {
+  .sentinel-header .navigation-item:hover {
+    text-shadow: 0 0 0.9px #ffffff, 0 0 0.9px #ffffff, 0 0 0.9px #ffffff;
+  }
+}
+.sentinel-header .navigation-item .active {
+  text-shadow: none;
+}
+@media (min-width: 992px) {
+  .sentinel-header .navigation-item .active {
+    text-shadow: 0 0 0.9px #ffffff, 0 0 0.9px #ffffff, 0 0 0.9px #ffffff;
+  }
+}
+.sentinel-header .navigation .submenu-mobile-news .menu-banner h2,
+.sentinel-header .navigation .submenu-mobile-news .menu-banner p {
+  display: none;
+}
+.sentinel-header .navigation .submenu-mobile-news .menu-banner .buttons-box {
+  margin: 0;
+}
+.sentinel-header .navigation .submenu-mobile-news .menu-banner .buttons-box .button-primary {
+  border: 0;
+  padding-left: 0;
+}
+.sentinel-header .navigation .submenu-mobile-news .menu-banner .flex-column {
+  align-items: baseline;
+}
+.sentinel-header .navigation-header {
+  display: block;
+  position: absolute;
+  left: 2.5rem;
+  top: 1.6rem;
+  line-height: 1;
+}
+@media screen and (min-width: 992px) {
+  .sentinel-header .navigation-header {
+    display: none;
+  }
+}
+.sentinel-header .navigation-header a {
+  font-size: 1.5rem;
+  color: #ffffff;
+  font-weight: 700;
+}
+.sentinel-header .navigation-header a:hover {
+  color: white;
+  text-decoration: none;
+}
+.sentinel-header .navigation-header a.inactive {
+  display: none;
+}
+.sentinel-header .navigation-header a img {
+  width: 180px;
+}
+.sentinel-header .navigation-header-back {
+  position: absolute;
+  left: 0.25rem;
+  top: 0;
+  display: none;
+  padding-left: 0.75rem;
+  font-family: "ESA";
+  font-size: 1rem;
+  font-weight: 400;
+  color: #00fbe2;
+  cursor: pointer;
+}
+.sentinel-header .navigation-header-back::before {
+  content: "";
+  position: absolute;
+  top: 0.485rem;
+  left: 0;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-left: 1px solid #00fbe2;
+  border-bottom: 1px solid #00fbe2;
+  transform: rotate(45deg);
+}
+.sentinel-header .navigation-header-back.active {
+  display: block;
+}
+.sentinel-header .navigation-header__logo {
+  margin: 0;
+}
+.sentinel-header .navigation-header__logo a,
+.sentinel-header .navigation-header__logo span {
+  font-size: 1.5rem;
+  color: #ffffff;
+}
+@media screen and (min-width: 768px) and (max-width: 1200px) {
+  .sentinel-header .navigation-header__logo a,
+  .sentinel-header .navigation-header__logo span {
+    font-size: 1.25rem;
+  }
+}
+.sentinel-header .navigation-header__logo a:hover,
+.sentinel-header .navigation-header__logo span:hover {
+  color: white;
+  text-decoration: none;
+}
+.sentinel-header .calendar-item.notification-alert {
+  position: relative;
+  width: fit-content;
+}
+.sentinel-header .calendar-item.notification-alert:before {
+  content: "";
+  display: block;
+  background-color: #ed1717;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  position: absolute;
+  right: -10px;
+  top: 0;
+  pointer-events: none;
+}
+.sentinel-header__logo {
+  font-size: 1.5rem;
+  margin: 0;
+  display: block;
+  line-height: 1;
+}
+.sentinel-header__logo img {
+  width: 240px;
+	padding-bottom: 4px;
+}
+.sentinel-header__logo a,
+.sentinel-header__logo span {
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.has-edit-mode-menu.signed-in .sentinel-header {
+  padding: 4rem 2.5rem 1.5rem;
+}
+@media screen and (min-width: 992px) {
+  .has-edit-mode-menu.signed-in .sentinel-header {
+    padding: 2.5rem 2rem;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .has-edit-mode-menu.signed-in .sentinel-header {
+    padding: 2.5rem;
+  }
+}
+.has-edit-mode-menu.signed-in .sentinel-header__logo a {
+  display: block;
+  width: 100%;
+  border: 1px solid #ffffff;
+}
+.has-edit-mode-menu.signed-in .sentinel-header .navigation-header a {
+  display: block;
+  width: 100%;
+  border: 1px solid #ffffff;
+}
+
+/* ============================================================
+   STICKY HEADER - desktop + mobile
+   Desktop uses position: sticky, which stays in the flow and so
+   reserves its own space - no spacer, no load-time layout shift.
+   Mobile keeps position: fixed (set further up this file), where
+   the header overlays content by design.
+   No transform on this element: a transform (or will-change:
+   transform) would make it the containing block for its fixed
+   children (.logos.active, .navigation, #navigation-close-button).
+   ============================================================ */
+.sentinel-header {
+  transition: background-color .28s ease, height .28s ease;
+  z-index: 200;
+}
+.sentinel-header.is-stuck {
+  background-color: #000000;
+  box-shadow: 0 2px 18px rgba(0, 0, 0, 0.45);
+}
+
+/* the spacer stays in the markup but reserves nothing: sticky already does */
+.sentinel-header__spacer { height: 0; }
+
+@media screen and (min-width: 992px) {
+  .sentinel-header {
+    position: sticky;
+    top: 0;
+    left: auto;
+    right: auto;
+    width: 100%;
+  }
+  .sentinel-header.is-stuck {
+    height: 73px;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+  }
+}</style><script type="module">const configuration = {"linkUrl1":"/web/sentinel/copernicus","linkUrlCalendar":"/web/sentinel/calendar","logoImage":true,"showCalendarLink":true}; const fragmentElement = document.querySelector('#fragment-d51dde17-c229-8b01-613e-b80d076de1d3'); const fragmentEntryLinkNamespace = 'mwek'; const fragmentNamespace = 'mwek'; const layoutMode = 'view';Liferay.Loader.require("main-navigation@1.0.0/js/file.es", (module) => {
+  const carousel = new module.MainNavigation(
+    `#${fragmentElement.id} #navigation`,
+    `#${fragmentElement.id} .navigation-item-target`,
+    `.navigation-dropdown`,
+    `#${fragmentElement.id} .calendar-item`
+  );
+  carousel.buildContainer();
+  carousel.notification();
+  carousel.init();
+});
+
+/* ============================================================
+   STICKY HEADER
+   ============================================================ */
+(function () {
+  var header = fragmentElement.querySelector('.sentinel-header');
+  if (!header || header.__stickyInit) return;
+  header.__stickyInit = true;
+
+  // the spacer lives in the HTML so it has its height on the first paint
+  var spacer = fragmentElement.querySelector('.sentinel-header__spacer');
+  if (!spacer) return;
+
+  function controlMenuOffset() {
+    var cm = document.querySelector('.control-menu-container');
+    return cm ? cm.getBoundingClientRect().height : 0;
+  }
+
+  // position: sticky reserves its own space, so the spacer stays at 0.
+  // Only the control-menu offset still needs applying in edit mode.
+  function sizeSpacer() {
+    var desktop = window.matchMedia('(min-width: 992px)').matches;
+    spacer.style.height = '0px';
+    header.style.top = desktop ? controlMenuOffset() + 'px' : '';
+  }
+
+  var ticking = false;
+  function onScroll() {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(function () {
+      header.classList.add('active');
+      header.classList.toggle('is-stuck', window.pageYOffset > 40);
+      ticking = false;
+    });
+  }
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', sizeSpacer);
+  sizeSpacer();
+  onScroll();
+
+  function teardown() {
+    window.removeEventListener('scroll', onScroll);
+    window.removeEventListener('resize', sizeSpacer);
+    header.__stickyInit = false;
+  }
+  if (window.Liferay && Liferay.once) Liferay.once('beforeNavigate', teardown);
+})();;</script></div></div><div class="lfr-layout-structure-item-0e7f6073-2120-54ed-0346-e25bee3e4ca2 lfr-layout-structure-item-row submenu-copex navigation-dropdown" style=""><div class="container-fluid p-0"><div class="row align-items-lg-start align-items-sm-start align-items-start align-items-md-start flex-lg-row flex-sm-row flex-row flex-md-row"><div class="col col-lg-4 col-sm-12 col-12 col-md-4"><div class="master-layout-fragment"><div class="lfr-layout-structure-item-menu-item lfr-layout-structure-item-f5d91341-0f9a-d2a9-9e80-e03372da4afe " style=""><div id="fragment-e7505bac-6ab1-8859-5f29-59473f081b89" > <div class="menu-item">
+    <a class="link d-flex relative menu-item-left" href="/web/sentinel/copernicus/chime">
+        <div class="menu-item--image">
+            <img src="/documents/d/sentinel/sentinel_chime?imagePreview=1" alt="Placeholder" data-lfr-editable-id="image" data-lfr-editable-type="image" data-fileentryid="5153077">
+        </div>
+        <div class="menu-item--text">
+                <div>CHIME</div>
+            </div>
+        </a>
+    </div></div><style>.menu-item {
+  margin: auto;
+}
+.menu-item a {
+  align-items: center;
+  justify-content: center;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  color: white;
+}
+.menu-item a:hover {
+  text-decoration: none;
+}
+.menu-item a:hover img {
+  transform: scale(1.2) rotate(-10deg);
+}
+.menu-item img {
+  max-width: 100%;
+  transition: all 1s;
+}
+.menu-item-top {
+  flex-direction: column;
+}
+.menu-item-top .menu-item--image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 12.5rem;
+}
+.menu-item-left {
+  flex-direction: row;
+  column-gap: 2.5rem;
+}
+.menu-item-left .menu-item--image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 5rem;
+  max-width: 5.25rem;
+}
+.menu-item--text {
+  position: relative;
+  font-size: 0.875rem;
+  z-index: 3;
+}
+.menu-item--image {
+  position: relative;
+  z-index: 3;
+}
+.menu-item .no-image {
+  width: 100%;
+  min-height: 4rem;
+  text-align: center;
+}
+
+.submenu-sentinels .menu-item--image {
+  margin-bottom: 2rem;
+}
+.submenu-sentinels .menu-item a {
+  padding-top: 2rem;
+  padding-bottom: 3rem;
+}
+.submenu-sentinels .menu-item a::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -30%);
+  width: 100%;
+  height: 100%;
+  max-width: 20rem;
+  max-height: 20rem;
+  background: radial-gradient(circle, rgba(0, 251, 226, 0.2) 0%, rgba(0, 0, 0, 0.3) 72%);
+  z-index: 2;
+  transition: all 1s;
+  opacity: 0;
+}
+.submenu-sentinels .menu-item a:hover {
+  text-decoration: none;
+}
+.submenu-sentinels .menu-item a:hover::after {
+  opacity: 1;
+}
+
+.submenu-news .menu-item .no-image {
+  width: 100%;
+  text-align: left;
+}
+@media (max-width: 767px) {
+  .submenu-news .menu-item .no-image {
+    text-align: center;
+  }
+}
+
+@media (max-width: 992px) {
+  .menu-item-left {
+    column-gap: 2rem;
+  }
+  .menu-item .no-image {
+    width: 100%;
+    text-align: center;
+  }
+}
+@media (max-width: 767px) {
+  .menu-item-top {
+    flex-direction: row;
+  }
+  .menu-item-top .menu-item--image {
+    height: 5rem;
+  }
+  .menu-item-left {
+    column-gap: 0;
+  }
+  .menu-item-left .menu-item--image {
+    max-width: 60%;
+  }
+  .menu-item--image {
+    width: 60%;
+    margin-bottom: 0;
+  }
+  .menu-item--image img {
+    max-height: 4.5rem;
+    max-width: 7.5rem;
+  }
+  .menu-item--text {
+    width: 40%;
+  }
+  .menu-item .no-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 4rem;
+    text-align: center;
+  }
+  .submenu-mobile-news .menu-item-top {
+    padding: 0.5rem 0;
+  }
+  .submenu-mobile-news .menu-item--text {
+    min-height: 0.875rem;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding-left: 1rem;
+  }
+  .submenu-mobile-operations .menu-item-top {
+    padding: 0.5rem 0;
+  }
+  .submenu-mobile-operations .menu-item--text {
+    min-height: 0.875rem;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding-left: 0.25rem;
+  }
+}</style></div></div></div><div class="col col-lg-4 col-sm-12 col-12 col-md-4"><div class="master-layout-fragment"><div class="lfr-layout-structure-item-menu-item lfr-layout-structure-item-9c6f0d8c-f4f8-1425-aedd-04a536fdd64d " style=""><div id="fragment-a5718650-29d4-3c9f-58f8-87c78224e4cf" > <div class="menu-item">
+    <a class="link d-flex relative menu-item-left" href="/web/sentinel/copernicus/cimr">
+        <div class="menu-item--image">
+            <img src="/documents/d/sentinel/sentinel_cimr?imagePreview=1" alt="Placeholder" data-lfr-editable-id="image" data-lfr-editable-type="image" data-fileentryid="5153092">
+        </div>
+        <div class="menu-item--text">
+                <div>CIMR</div>
+            </div>
+        </a>
+    </div></div></div></div></div><div class="col col-lg-4 col-sm-12 col-12 col-md-4"><div class="master-layout-fragment"><div class="lfr-layout-structure-item-menu-item lfr-layout-structure-item-e0830619-67bc-d0d9-85f4-0f18457833e3 " style=""><div id="fragment-20524cb5-d6a8-10a1-9a52-6dc761cd110f" > <div class="menu-item">
+    <a class="link d-flex relative menu-item-left" href="/web/sentinel/copernicus/lstm">
+        <div class="menu-item--image">
+            <img src="/documents/d/sentinel/sentinel_lstm?imagePreview=1" alt="Placeholder" data-lfr-editable-id="image" data-lfr-editable-type="image" data-fileentryid="5153137">
+        </div>
+        <div class="menu-item--text">
+                <div>LSTM</div>
+            </div>
+        </a>
+    </div></div></div></div></div><div class="col col-lg-4 col-sm-12 col-12 col-md-4"><div class="master-layout-fragment"><div class="lfr-layout-structure-item-menu-item lfr-layout-structure-item-ba47fbd5-5f79-6859-8311-cd2e57c9f961 " style=""><div id="fragment-5ecce86d-df8b-70bb-115d-fab3def7138e" > <div class="menu-item">
+    <a class="link d-flex relative menu-item-left" href="/web/sentinel/copernicus/co2m">
+        <div class="menu-item--image">
+            <img src="/documents/d/sentinel/sentinel_co2m?imagePreview=1" alt="Placeholder" data-lfr-editable-id="image" data-lfr-editable-type="image" data-fileentryid="5153107">
+        </div>
+        <div class="menu-item--text">
+                <div>CO2M</div>
+            </div>
+        </a>
+    </div></div></div></div></div><div class="col col-lg-4 col-sm-12 col-12 col-md-4"><div class="master-layout-fragment"><div class="lfr-layout-structure-item-menu-item lfr-layout-structure-item-481d5d42-2eee-8673-3e14-b8a1b954e3f6 " style=""><div id="fragment-e9266d0f-2c0d-e604-896a-d986e0050c1b" > <div class="menu-item">
+    <a class="link d-flex relative menu-item-left" href="/web/sentinel/copernicus/cristal">
+        <div class="menu-item--image">
+            <img src="/documents/d/sentinel/sentinel_cristal?imagePreview=1" alt="Placeholder" data-lfr-editable-id="image" data-lfr-editable-type="image" data-fileentryid="5153122">
+        </div>
+        <div class="menu-item--text">
+                <div>CRISTAL</div>
+            </div>
+        </a>
+    </div></div></div></div></div><div class="col col-lg-4 col-sm-12 col-12 col-md-4"><div class="master-layout-fragment"><div class="lfr-layout-structure-item-menu-item lfr-layout-structure-item-2708c8e3-dd54-79f3-ecd0-14a3c992b725 " style=""><div id="fragment-3e66c5ae-2dd2-e347-49c7-8401d87a6370" > <div class="menu-item">
+    <a class="link d-flex relative menu-item-left" href="/web/sentinel/copernicus/rose-l">
+        <div class="menu-item--image">
+            <img src="/documents/d/sentinel/sentinel_rose-l?imagePreview=1" alt="Placeholder" data-lfr-editable-id="image" data-lfr-editable-type="image" data-fileentryid="5153152">
+        </div>
+        <div class="menu-item--text">
+                <div>ROSE-L</div>
+            </div>
+        </a>
+    </div></div></div></div></div></div></div></div><div class="lfr-layout-structure-item-f812b062-192d-20b2-1062-2db60590bbf3 lfr-layout-structure-item-row navigation-dropdown submenu-sentinels" style=""><div class="container-fluid p-0"><div class="row align-items-lg-start align-items-sm-start align-items-start align-items-md-start flex-lg-row flex-sm-row flex-row flex-md-row"><div class="col col-lg-3 col-sm-12 col-12 col-md-3"><div class="master-layout-fragment"><div class="lfr-layout-structure-item-menu-item lfr-layout-structure-item-4a1323ca-a00f-fed5-9078-63517dd6cb4f " style=""><div id="fragment-1b90dcef-3fe8-7ffa-e3b9-7849ac420812" > <div class="menu-item">
+    <a class="link d-flex relative menu-item-top" href="/web/sentinel/copernicus/sentinel-1">
+        <div class="menu-item--image">
+            <img src="/documents/d/sentinel/sentinel_1?imagePreview=1" alt="Placeholder" data-lfr-editable-id="image" data-lfr-editable-type="image" data-fileentryid="5150325">
+        </div>
+        <div class="menu-item--text">
+                <div>SENTINEL-1</div>
+            </div>
+        </a>
+    </div></div></div></div></div><div class="col col-lg-3 col-sm-12 col-12 col-md-3"><div class="master-layout-fragment"><div class="lfr-layout-structure-item-menu-item lfr-layout-structure-item-85ce9a5e-987c-8730-df1b-363618dd0ba4 " style=""><div id="fragment-04705417-9214-8183-ee7f-e67ead911768" > <div class="menu-item">
+    <a class="link d-flex relative menu-item-top" href="/web/sentinel/copernicus/sentinel-2">
+        <div class="menu-item--image">
+            <img src="/documents/d/sentinel/sentinel_2?imagePreview=1" alt="Placeholder" data-lfr-editable-id="image" data-lfr-editable-type="image" data-fileentryid="5150527">
+        </div>
+        <div class="menu-item--text">
+                <div>SENTINEL-2</div>
+            </div>
+        </a>
+    </div></div></div></div></div><div class="col col-lg-3 col-sm-12 col-12 col-md-3"><div class="master-layout-fragment"><div class="lfr-layout-structure-item-menu-item lfr-layout-structure-item-10b31ee9-4ba2-8fba-6de0-cf0d0332bb43 " style=""><div id="fragment-9c345d85-87e1-d34b-a472-0e235e2aa532" > <div class="menu-item">
+    <a class="link d-flex relative menu-item-top" href="/web/sentinel/copernicus/sentinel-3">
+        <div class="menu-item--image">
+            <img src="/documents/d/sentinel/sentinel_3?imagePreview=1" alt="Placeholder" data-lfr-editable-id="image" data-lfr-editable-type="image" data-fileentryid="5152712">
+        </div>
+        <div class="menu-item--text">
+                <div>SENTINEL-3</div>
+            </div>
+        </a>
+    </div></div></div></div></div><div class="col col-lg-3 col-sm-12 col-12 col-md-3"><div class="master-layout-fragment"><div class="lfr-layout-structure-item-menu-item lfr-layout-structure-item-573a196d-a9f5-966f-4772-eb7b91f27e1d " style=""><div id="fragment-f65ff850-3cb2-84bb-0550-c78c02358554" > <div class="menu-item">
+    <a class="link d-flex relative menu-item-top" href="/web/sentinel/copernicus/sentinel-5p">
+        <div class="menu-item--image">
+            <img src="/documents/d/sentinel/sentinel_5p?imagePreview=1" alt="Placeholder" data-lfr-editable-id="image" data-lfr-editable-type="image" data-fileentryid="5152894">
+        </div>
+        <div class="menu-item--text">
+                <div>SENTINEL-5P</div>
+            </div>
+        </a>
+    </div></div></div></div></div></div></div></div><div class="lfr-layout-structure-item-7b8b1283-f3b5-0ed8-e609-759fe0ab7752 lfr-layout-structure-item-container navigation-dropdown submenu-news" style=""><div class="lfr-layout-structure-item-9781588e-3bfa-c719-7294-f5322da467b2 lfr-layout-structure-item-container container" style=""><div class="master-layout-fragment"><div class="lfr-layout-structure-item-menu-banner lfr-layout-structure-item-7f1c3921-d230-38ea-52b4-2220f120163b " style=""><div id="fragment-f2d7dba4-1e4d-9c92-550d-bb6395f17814" > <div class="menu-banner d-flex align-items-center" style="background-image: url(/documents/d/sentinel/news-menu-small-banner)">
+  <div class="d-flex w-100 flex-column">
+    <h2 class="font-esa font-bold" data-lfr-editable-id="title" data-lfr-editable-type="rich-text">News</h2>
+         <div class="buttons-box d-flex flex-wrap">
+      <a class="link button-primary" data-lfr-editable-id="04-link" data-lfr-editable-type="link" href="/web/sentinel/news" id="fragment-pjej-04-link">EXPLORE</a>
+    </div>
+  </div>
+</div></div><style>.menu-banner {
+  position: relative;
+  background-size: cover;
+  border-radius: 1rem;
+  overflow: hidden;
+  padding: 2.5rem;
+}
+.menu-banner::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 2;
+}
+.menu-banner > div {
+  position: relative;
+  z-index: 3;
+}
+.menu-banner h2 {
+  font-size: 1.5rem;
+}
+.menu-banner .description {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+}
+.menu-banner .buttons-box {
+  margin-top: 1.5rem;
+}
+
+@media (max-width: 992px) {
+  .menu-banner > div {
+    justify-content: center;
+    align-items: center;
+  }
+}
+@media (max-width: 767px) {
+  .menu-banner {
+    padding: 1rem 1.25rem 1.375rem;
+  }
+  .menu-banner .description {
+    margin-top: 0;
+    line-height: 1.5;
+    text-align: center;
+  }
+  .menu-banner .buttons-box {
+    margin-top: 1rem;
+  }
+}</style></div></div><div class="lfr-layout-structure-item-4fef9100-0c08-ea6e-5ed1-5641f607800a lfr-layout-structure-item-row " style=""><div class="row align-items-lg-start align-items-sm-start align-items-start align-items-md-start flex-lg-row flex-sm-row flex-row flex-md-row"><div class="col col-lg-4 col-sm-12 col-12 col-md-4"><div class="master-layout-fragment"><div class="lfr-layout-structure-item-menu-item lfr-layout-structure-item-60ca2cc9-eedd-0d3c-a537-58c8ff0a2b52 " style=""><div id="fragment-a7e78939-e091-8ff4-cbe0-b36409669730" > <div class="menu-item">
+    <a class="link d-flex relative menu-item-top" href="/web/sentinel/sentinel-news">
+            <div class="menu-item--text no-image">
+                <div>Sentinel News</div>
+            </div>
+        </a>
+    </div></div></div></div></div><div class="col col-lg-4 col-sm-12 col-12 col-md-4"><div class="master-layout-fragment"><div class="lfr-layout-structure-item-menu-item lfr-layout-structure-item-92d04710-cb45-6001-6a04-c5e016d9840b " style=""><div id="fragment-7a9769b1-e59b-f99b-e8c9-af71789d3102" > <div class="menu-item">
+    <a class="link d-flex relative menu-item-top" href="/web/sentinel/maintenance-news">
+            <div class="menu-item--text no-image">
+                <div>Operational Announcements</div>
+            </div>
+        </a>
+    </div></div></div></div></div><div class="col col-lg-4 col-sm-12 col-12 col-md-4"><div class="master-layout-fragment"><div class="lfr-layout-structure-item-menu-item lfr-layout-structure-item-ba361b1e-bb74-ca5d-9e7b-0b548da9a1f4 " style=""><div id="fragment-1670200a-e757-8ad5-301d-ed9028dd7860" > <div class="menu-item">
+    <a class="link d-flex relative menu-item-top" href="/web/sentinel/videos">
+            <div class="menu-item--text no-image">
+                <div>Videos</div>
+            </div>
+        </a>
+    </div></div></div></div></div><div class="col col-lg-4 col-sm-12 col-12 col-md-4"><div class="master-layout-fragment"><div class="lfr-layout-structure-item-menu-item lfr-layout-structure-item-67b905ed-28f0-bfaf-aa7b-2e5b520a1d1c " style=""><div id="fragment-c70305f3-fa90-c212-8ecb-f3a8f2ab4142" > <div class="menu-item">
+    <a class="link d-flex relative menu-item-top" href="/web/sentinel/meet-the-team">
+            <div class="menu-item--text no-image">
+                <div>Meet the Team</div>
+            </div>
+        </a>
+    </div></div></div></div></div><div class="col col-lg-4 col-sm-12 col-12 col-md-4"><div class="master-layout-fragment"><div class="lfr-layout-structure-item-menu-item lfr-layout-structure-item-614b6c80-e9c5-527b-4488-e8e1b7b7fa21 " style=""><div id="fragment-564cb97c-cae2-448e-b659-12756ea78afc" > <div class="menu-item">
+    <a class="link d-flex relative menu-item-top" href="https://operations.dashboard.copernicus.eu/processors-viewer.html">
+            <div class="menu-item--text no-image">
+                <div>Processors</div>
+            </div>
+        </a>
+    </div></div></div></div></div><div class="col col-lg-4 col-sm-12 col-12 col-md-4"><div class="master-layout-fragment"><div class="lfr-layout-structure-item-menu-item lfr-layout-structure-item-4118a91f-6750-c797-7a35-a6dcd4f1f71d " style=""><div id="fragment-43c70b05-1591-3df8-6a9e-2f8c1d12d930" > <div class="menu-item">
+    <a class="link d-flex relative menu-item-top" href="/web/success-stories">
+            <div class="menu-item--text no-image">
+                <div>Success Stories</div>
+            </div>
+        </a>
+    </div></div></div></div></div></div></div></div></div><div class="lfr-layout-structure-item-25a3f5b2-6284-596f-9d22-1c75c8a0326f lfr-layout-structure-item-row navigation-dropdown submenu-operations submenu-data" style=""><div class="container-fluid p-0"><div class="row align-items-lg-start align-items-sm-start align-items-start align-items-md-start flex-lg-row flex-sm-row flex-row flex-md-row"><div class="col col-lg-4 col-sm-12 col-12 col-md-4"><div class="master-layout-fragment"><div class="lfr-layout-structure-item-menu-item lfr-layout-structure-item-aaec8bad-aa95-c51b-924a-2313fc8b645f " style=""><div id="fragment-5c2b1eb4-cdcd-35d0-3502-05617c594468" > <div class="menu-item">
+    <a class="link d-flex relative menu-item-top" href="/web/sentinel/copernicus-operations">
+            <div class="menu-item--text no-image">
+                <div>Copernicus Operations</div>
+            </div>
+        </a>
+    </div></div></div></div></div><div class="col col-lg-4 col-sm-12 col-12 col-md-4"><div class="master-layout-fragment"><div class="lfr-layout-structure-item-menu-item lfr-layout-structure-item-ce0be6b0-6fd8-e4dd-6a3e-f953cdb30896 " style=""><div id="fragment-fc0e53f5-a256-7d63-5e58-5a38aa80587b" > <div class="menu-item">
+    <a class="link d-flex relative menu-item-top" href="/web/sentinel/copernicus/cgs">
+            <div class="menu-item--text no-image">
+                <div>Collaborative Ground Segment</div>
+            </div>
+        </a>
+    </div></div></div></div></div><div class="col col-lg-4 col-sm-12 col-12 col-md-4"><div class="master-layout-fragment"><div class="lfr-layout-structure-item-menu-item lfr-layout-structure-item-ba57dbdf-35bc-4d37-a9bc-ef8dc4b3c317 " style=""><div id="fragment-9bb68fd2-9795-8114-225f-1a3793d39e21" > <div class="menu-item">
+    <a class="link d-flex relative menu-item-top" href="/web/sentinel/copernicus/international-cooperation">
+            <div class="menu-item--text no-image">
+                <div>International Cooperation</div>
+            </div>
+        </a>
+    </div></div></div></div></div></div></div></div><article class="lfr-layout-structure-item-75736992-9911-1600-7ce3-77851e296b44 lfr-layout-structure-item-container post mb-5 pt-lg-0 d-flex justify-content-center container pt-0 pt-md-5" style=""><div class="articlelayout" id="main-content" role="main">
+	<div class="portlet-layout row">
+		<div class="col-md-8 col-lg-12 portlet-column portlet-column-only" id="column-1">
+			<div class="empty portlet-dropzone portlet-column-content portlet-column-content-only" id="layout-column_column-1"></div>
+		</div>
+	</div>
+	<div class="portlet-layout row">
+		<div class="col-md-8 portlet-column portlet-column-first" id="column-2">
+			<div class="portlet-dropzone portlet-column-content portlet-column-content-first" id="layout-column_column-2">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+	<div class="portlet-boundary portlet-boundary_com_liferay_journal_content_web_portlet_JournalContentPortlet_  portlet-static portlet-static-end portlet-decorate portlet-journal-content " id="p_p_id_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_FugSXtpogaRw_">
+		<span id="p_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_FugSXtpogaRw"></span>
+
+
+
+
+	
+
+	
+		
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+		
+<section class="portlet" id="portlet_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_FugSXtpogaRw">
+
+
+	<div class="portlet-content">
+
+		<div class="autofit-float autofit-row portlet-header">
+				<div class="autofit-col autofit-col-expand">
+					<h2 class="portlet-title-text">Copernicus Sentinel-2 pre-Collection-1 MSI Level-2A (L2A)</h2>
+				</div>
+
+			<div class="autofit-col autofit-col-end">
+				<div class="autofit-section">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="visible-interaction">
+
+	
+
+	
+</div>				</div>
+			</div>
+		</div>
+
+		
+			<div class=" portlet-content-container">
+				
+
+
+	<div class="portlet-body">
+
+
+
+	
+		
+			
+				
+					
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+	
+
+
+
+
+
+
+
+
+	
+
+				
+
+				
+					
+						
+
+
+	
+
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	
+		
+			
+			
+				
+					
+					
+					
+					
+
+						
+
+						<div class="" data-fragments-editor-item-id="10065-4715410" data-fragments-editor-item-type="fragments-editor-mapped-item" >
+							
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	
+	
+		<div class="journal-content-article " data-analytics-asset-id="4715408" data-analytics-asset-title="Copernicus Sentinel-2 pre-Collection-1 MSI Level-2A (L2A)" data-analytics-asset-type="web-content" data-analytics-web-content-resource-pk="4715410">
+			
+
+			<style>
+.post .table-scroll, .asset-full-content .table-scroll {max-width: calc(100vw - 2rem)}
+</style>
+<div class="success-stories-article content-template">
+<article itemscope="" itemtype="http://schema.org/Article" class="asset-abstract article-details clearfix">
+  <span itemprop="headline" class="hide">Copernicus Sentinel-2 pre-Collection-1 MSI Level-2A (L2A)</span>
+        <div itemprop="articleBody"><p>The Sentinel-2 Level-2A pre-Collection-1 represents the products dataset generated up to <a href="/web/sentinel/technical-guides/sentinel-2-msi/processing-baseline" target="_blank">processing baseline</a> 03.01 included.</p>
+
+<p>The evolutions of the processing baseline (PB) are tracked and justified in the 'Processing Baseline Status' section of the Data Quality Report that is published on a monthly basis by the Mission Performance Center (MPC), available from the <a href="/web/sentinel/user-guides/sentinel-2-msi/document-library" target="_blank">Sentinel-2 Document Library</a> and described in Table 1.</p>
+<style type="text/css">td {
+padding: 5px;}
+</style>
+<div class="sentinel-table">
+<table>
+	<caption style="caption-side: top; color: black; text-align: center;"><strong>Table 1: Level-2A Processing Baseline summary up to 03.99</strong></caption>
+	<thead>
+		<tr class="tableheader">
+			<td style="text-align: center;"><strong>Processing Version</strong></td>
+			<td style="text-align: center;"><strong>Date Introduced</strong></td>
+			<td style="text-align: center;"><strong>Reason</strong></td>
+		</tr>
+		<tr>
+			<td style="text-align: center;">02.07</td>
+			<td style="text-align: center;">26 March 2018</td>
+			<td>Initial product Baseline</td>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td style="text-align: center;">02.08</td>
+			<td style="text-align: center;">23 May 2018</td>
+			<td>Update of the quality control reports embedded in the L2A products (referring to ‘OLQC' reports in the product specifications).<br />
+			<br />
+			Change in the coding of the section of the Product Level Metadata, in order to group all band image files of the same tile in the same record.</td>
+		</tr>
+		<tr>
+			<td style="text-align: center;">02.09</td>
+			<td style="text-align: center;">8 October 2018</td>
+			<td>Improvement of the accuracy of Scene Classification over water, urban and exposed bare areas thanks to the usage of the Climate Change Initiative (CCI) Land Cover data.<br />
+			<br />
+			Improvement of the spatial homogeneity of surface reflectance between adjacent tiles.</td>
+		</tr>
+		<tr>
+			<td style="text-align: center;">02.10</td>
+			<td style="text-align: center;">6 November 2018</td>
+			<td>See L1C 02.07 (above)</td>
+		</tr>
+		<tr>
+			<td style="text-align: center;">02.11</td>
+			<td style="text-align: center;">21 November 2018</td>
+			<td>Improvement of the terrain correction algorithm in mountainous areas, in order to avoid artefacts for pixels under semi-transparent clouds.</td>
+		</tr>
+		<tr>
+			<td style="text-align: center;">02.12</td>
+			<td style="text-align: center;">6 May 2019</td>
+			<td>Improvement of the terrain correction algorithm, in order to avoid adjacent tile discontinuities in terrain correction for seemingly flat areas with gentle slopes.</td>
+		</tr>
+		<tr>
+			<td style="text-align: center;">02.13</td>
+			<td style="text-align: center;">8 July 2019</td>
+			<td>Correction of the formatting to the instrument telemetry of the Datastrip metadata (FEE Temperature Value and GPS_Time date).</td>
+		</tr>
+		<tr>
+			<td style="text-align: center;">02.14</td>
+			<td style="text-align: center;">4 February 2020</td>
+			<td>See L1C 02.09</td>
+		</tr>
+		<tr>
+			<td style="text-align: center;">03.00</td>
+			<td style="text-align: center;">30 March 2021</td>
+			<td>
+			<ul>
+				<li>Correction of a light halo observed along Level-2A image boundaries, either at the edge of the swath or at the end of data-strips.</li>
+				<li>Improvement of the Level-2A cloud probability layer near the boundary of the swath</li>
+				<li>Improvement of the topographic correction thanks to the use of the Copernicus 90 m DEM</li>
+			</ul>
+			</td>
+		</tr>
+		<tr>
+			<td style="text-align: center;">03.01</td>
+			<td style="text-align: center;">30 June 2021</td>
+			<td>See L1C 03.01</td>
+		</tr>
+	</tbody>
+</table>
+</div>
+
+<p>&nbsp;</p>
+
+<figure><a href="/documents/247904/4684581/Level-2A-collection-0-toa.png"><picture data-fileentryid="4715394"><source media="(max-width:300px)" srcset="/o/adaptive-media/image/4715394/Thumbnail-300x300/tm-Sentinel-2-L2-products.png?t=1633708354159, /o/adaptive-media/image/4715394/Preview-1000x0/tm-Sentinel-2-L2-products.png?t=1633708354159 2x" /><source media="(max-width:600px) and (min-width:300px)" srcset="/o/adaptive-media/image/4715394/Preview-1000x0/tm-Sentinel-2-L2-products.png?t=1633708354159" /><img alt="TOA reflectance" src="/documents/247904/4684581/tm-Sentinel-2-L2-products.png" /></picture> </a>
+
+<figcaption><i>From left to right: (1) Sentinel-2 Level-1C TOA reflectance input image, (2) the atmospherically corrected Level-2A surface reflectance image, (3) the output scene classification of the Level-1C product</i></figcaption>
+</figure>
+
+<p style="font-size: 1.5em;">Level-2A Dataset Specification</p>
+
+<p>The Sentinel-2 Level-2A pre-Collection-1 product provides orthorectified Surface Reflectance (Bottom-Of-Atmosphere: BOA), with sub-pixel multispectral and multitemporal registration accuracy. Scene Classification (including Clouds), AOT (Aerosol Optical Thickness) and WV (Water Vapor) maps are included in the product. The main characteristics of the L2A products are listed in Table 2.</p>
+
+<div class="sentinel-table">
+<table>
+	<caption style="caption-side: top; color: black; text-align: center;"><strong>Table 2: Sentinel-2 L2A Product Characteristics</strong></caption>
+	<tbody>
+		<tr>
+			<td align="center" class="tableheader" style="text-align:center;"><strong>Name</strong></td>
+			<td style="text-align:center;">Level-2A</td>
+		</tr>
+		<tr>
+			<td align="center" class="tableheader" style="text-align:center;"><strong>High-level Description</strong></td>
+			<td>Surface reflectances in cartographic geometry for 12 spectral bands (10 m, 20 m, and 60 m depending on the wavelength; Cirrus band B10 is not included).</td>
+		</tr>
+		<tr>
+			<td align="center" class="tableheader" style="text-align:center;"><strong>Algorithm used</strong></td>
+			<td>Sen2Cor – Versions from 2.5.5 to 2.09</td>
+		</tr>
+		<tr>
+			<td align="center" class="tableheader" style="text-align:center;"><strong>Data Characteristics</strong></td>
+			<td>
+			<ul>
+				<li>UTM/WGS84 projection</li>
+				<li>JPEG2000 image format</li>
+				<li>12-bit pixel values</li>
+				<li>&lt; 12 m at 95.5% confidence of Absolute Geolocation</li>
+				<li>&lt; 5 m at 95.5% confidence of Multitemporal Registration</li>
+				<li>&lt; 0.3 px at 99.7% confidence of Multispectral Registration</li>
+			</ul>
+			</td>
+		</tr>
+		<tr>
+			<td align="center" class="tableheader" style="text-align:center;"><strong>Additional Layers</strong></td>
+			<td>
+			<ul>
+				<li>Scene Classification Map at 60 m</li>
+				<li>AOT Map</li>
+				<li>Water Vapor Map</li>
+			</ul>
+			</td>
+		</tr>
+		<tr>
+			<td align="center" class="tableheader" style="text-align:center;"><strong>DEM used</strong></td>
+			<td>
+			<ul>
+				<li>PlanetDEM at 90 m (until PB 02.14 included – 30 March 2021)</li>
+				<li>Copernicus DEM at 90 m (starting from PB 03.00 included)</li>
+			</ul>
+			</td>
+		</tr>
+		<tr>
+			<td align="center" class="tableheader" style="text-align:center;"><strong>Auxiliary Data used</strong></td>
+			<td>ECMWF</td>
+		</tr>
+		<tr>
+			<td align="center" class="tableheader" style="text-align:center;"><strong>Production &amp; Distribution</strong></td>
+			<td>Systematic generation and online distribution</td>
+		</tr>
+		<tr>
+			<td align="center" class="tableheader" style="text-align:center;"><strong>Data Volume</strong></td>
+			<td>800 MB (each 100x100 km2)</td>
+		</tr>
+		<tr>
+			<td align="center" class="tableheader" style="text-align:center;"><strong>Data Availability</strong></td>
+			<td>Global since December 2018</td>
+		</tr>
+		<tr>
+			<td align="center" class="tableheader" style="text-align:center;"><strong>Data Delivery</strong></td>
+			<td>Available within 8 hours from sensing</td>
+		</tr>
+	</tbody>
+</table>
+</div>
+
+<p>&nbsp;</p>
+
+<p>Learn more about the Sentinel-2 Level-2A algorithm used in <a href="/web/sentinel/user-guides/sentinel-2-msi/processing-levels/level-2" target="_blank">Processing Level-2 products</a>.</p>
+
+<p style="font-size: 1.5em;">Resolution</p>
+
+<p>The resolution of the Sentinel-2 Mission and its payload, the MSI instrument, are threefold:</p>
+
+<ol>
+	<li>The temporal resolution of a satellite in orbit is the revisit frequency of the satellite to a particular location. The revisit frequency of each single Sentinel-2 satellite is 10 days and the combined constellation revisit is 5 days</li>
+	<br />
+	<li>The spatial resolution of an instrument is the at-ground representation of an individual detector in a satellite sensor array. Details on the spatial resolution of the MSI instrument resolution are provided in the <a href="/web/sentinel/user-guides/sentinel-2-msi/resolutions/spatial" target="_blank">Spatial Resolution</a> section</li>
+	<br />
+	<li>The radiometric resolution of an instrument is a determination of the incremental level of intensity or reflectance that can be represented or distinguished by the system. The higher the radiometric resolution, the more capable the device will be of detecting differences in intensity or reflectance. Details on the radiometric resolution of the MSI instrument are provided in the <a href="/web/sentinel/user-guides/sentinel-2-msi/resolutions/radiometric" target="_blank">Radiometric Resolutions</a> section.</li>
+</ol>
+
+<p>Download the relevant <a href="/web/sentinel/user-guides/sentinel-2-msi/document-library/-/asset_publisher/Wk0TKajiISaR/content/sentinel-2a-spectral-responses" target="_blank">Sentinel-2 Level-2A spectral responses</a>.</p>
+
+<p style="font-size: 1.5em;"><br />
+Coverage Acquisition Maps</p>
+
+<p>The Sentinel-2 mission provides systematic L2A global coverage over land masses and coastal areas. Read more about Sentinel-2's <a href="/web/sentinel/user-guides/sentinel-2-msi/revisit-coverage" target="_blank">Revisit and Coverage</a>.</p>
+
+<p style="font-size: 1.5em;"><br />
+Quality Reports</p>
+
+<p>The Coordinating Centre of the Mission Performance Centre (MPC) provides a monthly status of the Sentinel-2 product quality via the dissemination of a Data Quality Report (DQR). The report provides information on the monitoring and measurement of product performances against the proposed specification including: radiometric and geometric accuracy. It also documents observed anomalies and known issues, the list of defective pixels, and any processing chain improvements that lead to an increment of the Processing Baseline.</p>
+
+<p>View available <a href="/web/sentinel/technical-guides/sentinel-2-msi/data-quality-reports" target="_blank">Sentinel-2 Data Product Quality Reports</a>.</p>
+
+<p style="font-size: 1.5em;"><br />
+How to access this data</p>
+
+<p>Products are freely available via the <a href="https://dataspace.copernicus.eu/" target="_blank">Copernicus Data Space Ecosystem</a>. In addition to the download services, the Sentinel Data Products are available in the Copernicus Data and Information Access Service (DIAS) cloud environments. Each DIAS provides processing resources, tools and complimentary data sources at commercial conditions to further facilitate the access to Sentinel data. Learn more about <a href="/web/sentinel/sentinel-data-access" target="_blank">how to access Sentinel data</a>.</p>
+
+<p style="font-size: 1.5em;"><br />
+Resources</p>
+
+<ul>
+	<li><a href="/web/sentinel/user-guides/sentinel-2-msi/document-library/-/asset_publisher/Wk0TKajiISaR/content/id/4363028" target="_blank">Sentinel-2 Level-2A Sen2Cor ATBD</a></li>
+	<li><a href="/web/sentinel/technical-guides/sentinel-2-msi/level-2a/product-formatting" target="_blank">Level-2A Product Formatting</a></li>
+	<li><a href="/web/sentinel/technical-guides/sentinel-2-msi/level-2a/algorithm-overview" target="_blank">Sentinel-2 Level-2A Algorithm Overview</a>&nbsp;</li>
+	<li><a href="/documents/247904/685211/Sentinel-2-Products-Specification-Document.pdf/fb1fc4dc-12ca-4674-8f78-b06efa871ab9" target="_blank">Sentinel-2-Product-Specifications-Document</a></li>
+	<li><a href="/web/sentinel/user-guides/sentinel-2-msi/naming-convention" target="_blank">Sentinel-2 Naming Convention</a></li>
+	<li><a href="/web/sentinel/user-guides/sentinel-2-msi/document-library/-/asset_publisher/Wk0TKajiISaR/content/sentinel-2a-spectral-responses" target="_blank">Sentinel-2 Spectral Response Functions (S2-SRF)</a></li>
+	<li><a href="/web/sentinel/technical-guides/sentinel-2-msi" target="_blank">Sentinel-2 MSI Technical Guide</a></li>
+	<li><a href="http://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=940" target="_blank">The MSI Instrument</a> - Entry in the CEOS Missions, Instruments, and Measurements (MIM) Database</li>
+</ul>
+
+<p style="font-size: 1.5em;"><br />
+Tools</p>
+
+<p>The <a href="/web/sentinel/toolboxes/sentinel-2" target="_blank">Sentinel-2 Toolbox</a> consists of a rich set of visualisation, analysis and processing tools for the exploitation of MSI data from the Sentinel-2 mission.</p>
+
+<p style="font-size: 1.5em;"><br />
+Data Citation Guidelines pre-Collection-1</p>
+
+<p>Users, who, in their research, use ESA Earth Observation data that have been assigned a DOI, are requested to use it when citing the data source in their publications: Copernicus Sentinel-2 (processed by ESA), 2021, MSI Level-2A BOA Reflectance Product. Collection 0. European Space Agency.<a href="https://doi.org/10.5270/S2_-6eb6imz" target="_blank"> https://doi.org/10.5270/S2_-6eb6imz</a></p></div>
+</article>
+</div>
+<script>
+	const shareList = document.querySelector('.share-buttons');
+	if (!shareList) {
+		Liferay.Loader.require("share@1.0.0/js/file.es", (module) => {
+		const share = new module.Share(['facebook', 'twitter', 'linkedin'], '.article-details');
+
+		share.build();
+	});
+	Liferay.Loader.require("article@1.0.0/js/file.es", (module) => {
+		const article = new module.Article('.article-details');
+
+		article.tablescroll();
+	});
+	}
+</script>
+
+			
+		</div>
+
+		
+
+	
+
+
+
+						</div>
+					
+				
+			
+		
+	
+
+
+
+
+	
+
+	
+
+	
+
+	
+
+	
+
+
+
+
+	
+	
+					
+				
+			
+		
+	
+	
+
+
+	</div>
+
+			</div>
+		
+	</div>
+</section>
+	
+
+		
+		
+
+
+
+
+
+
+
+	</div>
+
+
+
+
+
+
+</div>
+		</div>
+		<div class="col-lg-4 portlet-column portlet-column-last" id="column-3">
+			<div class="portlet-dropzone portlet-column-content portlet-column-content-last" id="layout-column_column-3">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+	<div class="portlet-boundary portlet-boundary_com_liferay_site_navigation_menu_web_portlet_SiteNavigationMenuPortlet_  portlet-static portlet-static-end portlet-decorate portlet-navigation " id="p_p_id_com_liferay_site_navigation_menu_web_portlet_SiteNavigationMenuPortlet_INSTANCE_2NTAAZqLW2j9_">
+		<span id="p_com_liferay_site_navigation_menu_web_portlet_SiteNavigationMenuPortlet_INSTANCE_2NTAAZqLW2j9"></span>
+
+
+
+
+	
+
+	
+		
+			
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+		
+<section class="portlet" id="portlet_com_liferay_site_navigation_menu_web_portlet_SiteNavigationMenuPortlet_INSTANCE_2NTAAZqLW2j9">
+
+
+	<div class="portlet-content">
+
+		<div class="autofit-float autofit-row portlet-header">
+				<div class="autofit-col autofit-col-expand">
+					<h2 class="portlet-title-text">Menu Display</h2>
+				</div>
+
+			<div class="autofit-col autofit-col-end">
+				<div class="autofit-section">
+				</div>
+			</div>
+		</div>
+
+		
+			<div class=" portlet-content-container">
+				
+
+
+	<div class="portlet-body">
+
+
+
+	
+		
+			
+				
+					
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+	
+
+
+
+
+
+
+
+
+	
+
+				
+
+				
+					
+						
+
+
+	
+
+		
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	
+
+		
+
+		
+
+				<button class="articlelayout__navigation--mobile__trigger" class="btn">
+			<svg width="19" height="14" viewBox="0 0 19 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+				<path d="M6.25 1.75H18.25M6.25 7H18.25M6.25 12.25H18.25M1.75 1.75H1.757V1.758H1.75V1.75ZM2.125 1.75C2.125 1.84946 2.08549 1.94484 2.01516 2.01516C1.94484 2.08549 1.84946 2.125 1.75 2.125C1.65054 2.125 1.55516 2.08549 1.48483 2.01516C1.41451 1.94484 1.375 1.84946 1.375 1.75C1.375 1.65054 1.41451 1.55516 1.48483 1.48484C1.55516 1.41451 1.65054 1.375 1.75 1.375C1.84946 1.375 1.94484 1.41451 2.01516 1.48484C2.08549 1.55516 2.125 1.65054 2.125 1.75ZM1.75 7H1.757V7.008H1.75V7ZM2.125 7C2.125 7.09946 2.08549 7.19484 2.01516 7.26517C1.94484 7.33549 1.84946 7.375 1.75 7.375C1.65054 7.375 1.55516 7.33549 1.48483 7.26517C1.41451 7.19484 1.375 7.09946 1.375 7C1.375 6.90054 1.41451 6.80516 1.48483 6.73483C1.55516 6.66451 1.65054 6.625 1.75 6.625C1.84946 6.625 1.94484 6.66451 2.01516 6.73483C2.08549 6.80516 2.125 6.90054 2.125 7ZM1.75 12.25H1.757V12.258H1.75V12.25ZM2.125 12.25C2.125 12.3495 2.08549 12.4448 2.01516 12.5152C1.94484 12.5855 1.84946 12.625 1.75 12.625C1.65054 12.625 1.55516 12.5855 1.48483 12.5152C1.41451 12.4448 1.375 12.3495 1.375 12.25C1.375 12.1505 1.41451 12.0552 1.48483 11.9848C1.55516 11.9145 1.65054 11.875 1.75 11.875C1.84946 11.875 1.94484 11.9145 2.01516 11.9848C2.08549 12.0552 2.125 12.1505 2.125 12.25Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+			</svg>
+			<span>
+				Collection&nbsp;0&nbsp;Level-2A
+			</span>
+			<svg width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+				<path d="M14.9405 6.71289L10.0505 11.6029C9.47305 12.1804 8.52805 12.1804 7.95055 11.6029L3.06055 6.71289" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" />
+			</svg>
+		</button>
+	<div aria-label=" site-pages" class="articlelayout__navigation">
+		<div class="articlelayout__navigation__header--mobile">
+			<h2>Go to</h2>
+			<i class="icon-remove close-navigation"></i>
+		</div>
+		<ul class="articlelayout__navigation__list level-1">
+
+
+
+				<li class="lfr-nav-item open">
+						<a class="lfr-nav-item open" href="https://sentinels.copernicus.eu/sentinel-data-access/sentinel-products/sentinel-2-data-products" >Sentinel-2 data products</a>
+
+		<ul class="articlelayout__navigation__list level-2">
+
+
+
+				<li class="lfr-nav-item">
+						<a class="lfr-nav-item" href="https://sentinels.copernicus.eu/sentinel-data-access/sentinel-products/sentinel-2-data-products/collection-0-level-1c" >Collection 0 Level-1C</a>
+
+				</li>
+
+
+
+				<li class="lfr-nav-item open selected active">
+						<a class="lfr-nav-item open selected active" href="https://sentinels.copernicus.eu/sentinel-data-access/sentinel-products/sentinel-2-data-products/collection-0-level-2a" >Collection 0 Level-2A</a>
+
+				</li>
+
+
+
+				<li class="lfr-nav-item">
+						<a class="lfr-nav-item" href="https://sentinels.copernicus.eu/sentinel-data-access/sentinel-products/sentinel-2-data-products/collection-1-level-1c" >Collection 1 Level-1C</a>
+
+				</li>
+
+
+
+				<li class="lfr-nav-item">
+						<a class="lfr-nav-item" href="https://sentinels.copernicus.eu/sentinel-data-access/sentinel-products/sentinel-2-data-products/collection-1-level-2a" >Collection 1 Level-2A</a>
+
+				</li>
+
+
+
+				<li class="lfr-nav-item">
+						<a class="lfr-nav-item" href="https://sentinels.copernicus.eu/sentinel-data-access/sentinel-products/copernicus-sentinel-2-msi-level-2h-and-level-2f-1" >Collection 1 Level-2H/2F</a>
+
+				</li>
+		</ul>
+				</li>
+
+
+
+				<li class="lfr-nav-item">
+						<a class="lfr-nav-item" href="https://sentinels.copernicus.eu/sentinel-3-data-products" >Sentinel-3 Data Products</a>
+
+				</li>
+
+
+
+				<li class="lfr-nav-item">
+						<a class="lfr-nav-item" href="https://sentinels.copernicus.eu/data-products" >Sentinel-5P Data Products</a>
+
+				</li>
+		</ul>
+		<button class="close-menu">
+			<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+				<path d="M6 18L18 6M6 6L18 18" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+			</svg>
+		</button>
+	</div>
+		<script>
+		$(".articlelayout__navigation--mobile__trigger").appendTo(".articlelayout #column-1");
+		$(".articlelayout__navigation--mobile__trigger").on("click", function() {
+			togglNav();
+		});
+		$(".articlelayout__navigation .close-navigation").on("click", function() {
+			togglNav();
+		});
+
+		function togglNav() {
+			$(".articlelayout__navigation").toggleClass('active');
+			// Some hacks
+			$("#column-3").toggleClass('active');
+		};
+		</script>
+
+	
+	
+	
+
+
+	
+	
+					
+				
+			
+		
+	
+	
+
+
+	</div>
+
+			</div>
+		
+	</div>
+</section>
+	
+
+		
+		
+
+
+
+
+
+
+
+	</div>
+
+
+
+
+
+
+</div>
+		</div>
+	</div>
+</div>
+<script>
+	document.querySelector('#column-2 .portlet-title-text').classList.add('first-title');
+</script></article><div class="master-layout-fragment"><div class="lfr-layout-structure-item-footer-main lfr-layout-structure-item-4524b50d-e2c3-1c9c-14e3-557a5fcae1bd " style=""><div id="fragment-3d4bf6d2-7baf-a998-a367-f5d45f632223" > <footer class="sentinel-footer">
+  <div class="container">
+    <div class="font-esa footer-title">
+      <div>
+                European Space Agency
+            </div>
+    </div>
+    <div id="footer-navigation" class="footer-navigation">
+       
+      <div class="navigation-item">
+        <a class="link d-flex overflow-hidden relative" href="/web/sentinel/terms-conditions">
+          <div>
+                        Terms &amp; Conditions
+                    </div>
+        </a>
+      </div>
+          
+      <div class="navigation-item">
+        <a class="link d-flex overflow-hidden relative" href="/web/sentinel/cookie-notice">
+          <div>
+                        Cookie Notice
+                    </div>
+        </a>
+      </div>
+       
+      <div class="navigation-item">
+        <a class="link d-flex overflow-hidden relative" href="/web/sentinel/contact-us">
+          <div>Share your stories</div>
+        </a>
+      </div>
+           </div>
+    <div class="logos">
+      <div class="logo-first">
+        <img src="/documents/d/sentinel/swis-logo-eu-comission-svg?imagePreview=1" alt="Placeholder" data-lfr-editable-id="image1" data-lfr-editable-type="image" data-fileentryid="5415323">
+      </div>
+      <div class="logo-second">
+        <img src="/documents/d/sentinel/swis-logo-copernicus-svg?imagePreview=1" alt="Placeholder" data-lfr-editable-id="image2" data-lfr-editable-type="image" data-fileentryid="5415336">
+      </div>
+      <div class="logo-third">
+        <img src="/documents/d/sentinel/swis-logo-esa-svg?imagePreview=1" alt="Placeholder" data-lfr-editable-id="image3" data-lfr-editable-type="image" data-fileentryid="5415349">
+      </div>
+    </div>
+  </div>
+</footer></div><style>.sentinel-footer {
+  padding: 2.5rem 0 4.5rem;
+}
+@media (min-width: 992px) {
+  .sentinel-footer {
+    padding: 2.5rem 0;
+  }
+}
+.sentinel-footer .container {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  flex-direction: column;
+  gap: 3rem;
+}
+@media (min-width: 992px) {
+  .sentinel-footer .container {
+    gap: 0;
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+.sentinel-footer .footer-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+.sentinel-footer .footer-navigation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 1rem;
+}
+@media screen and (min-width: 992px) {
+  .sentinel-footer .footer-navigation {
+    flex-direction: row;
+    gap: 2.5rem;
+  }
+}
+.sentinel-footer .footer-navigation .link {
+  font-weight: 500;
+  color: white;
+  font-size: 14px;
+}
+.sentinel-footer .logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  gap: 1rem;
+}
+@media screen and (min-width: 576px) {
+  .sentinel-footer .logos {
+    gap: 3rem;
+  }
+}
+@media screen and (min-width: 768px) {
+  .sentinel-footer .logos {
+    gap: 2rem;
+  }
+}
+.sentinel-footer .logos > div img {
+  height: auto;
+  width: 85px;
+  max-height: 25px;
+}
+@media screen and (min-width: 576px) {
+  .sentinel-footer .logos > div img {
+    max-height: 23px;
+    width: 70px;
+  }
+}</style></div></div>
+	
+
+
+<form action="#" aria-hidden="true" class="hide" id="hrefFm" method="post" name="hrefFm"><span></span><button hidden type="submit">Hidden</button></form>
+
+	
+	</section>
+</div>
+
+<button id="rocket-button">
+	<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+		<circle cx="24" cy="24" r="24" fill="#00FBE2"/>
+		<g clip-path="url(#clip0_1267_38163)">
+			<path id="rocket" d="M28.1848 23.1078C28.9551 23.5836 29.6077 24.2275 30.0937 24.9913C30.5798 25.7551 30.8867 26.619 30.9914 27.5183C31.0962 28.4175 30.9961 29.3288 30.6986 30.1839C30.4012 31.039 29.914 31.8157 29.2738 32.4557L25.8797 29.0616M28.1848 23.1078C28.5516 20.7736 28.3609 18.3857 27.6285 16.1392C26.8961 13.8927 25.6426 11.8514 23.9705 10.1819C22.2986 11.8514 21.0453 13.8926 20.313 16.139C19.5807 18.3853 19.3901 20.773 19.7568 23.1071M28.1848 23.1078C27.8547 25.2357 27.0688 27.2664 25.8797 29.0616M25.8797 29.0616C25.8217 29.1493 25.7623 29.237 25.7022 29.324C24.552 29.4568 23.3904 29.4568 22.2402 29.324C22.1798 29.2369 22.1197 29.1499 22.0613 29.0616M19.7568 23.1071C18.9864 23.5828 18.3336 24.2267 17.8474 24.9905C17.3612 25.7544 17.0542 26.6183 16.9494 27.5177C16.8446 28.4171 16.9446 29.3285 17.2421 30.1837C17.5396 31.0388 18.0268 31.8156 18.6672 32.4557L22.0613 29.0616M19.7568 23.1071C20.0868 25.2347 20.8725 27.2665 22.0613 29.0616M22.1681 32.3348C22.0488 33.1459 22.1537 33.9741 22.4714 34.7298C22.7891 35.4855 23.3075 36.1398 23.9705 36.622C24.6334 36.1397 25.1517 35.4852 25.4693 34.7293C25.7869 33.9735 25.8916 33.1452 25.7722 32.3341M25.0311 18.6672C25.3124 18.9485 25.4705 19.33 25.4705 19.7278C25.4705 20.1256 25.3124 20.5072 25.0311 20.7885C24.7498 21.0698 24.3683 21.2278 23.9705 21.2278C23.5726 21.2278 23.1911 21.0698 22.9098 20.7885C22.6285 20.5072 22.4705 20.1256 22.4705 19.7278C22.4705 19.33 22.6285 18.9485 22.9098 18.6672C23.1911 18.3859 23.5726 18.2278 23.9705 18.2278C24.3683 18.2278 24.7498 18.3859 25.0311 18.6672Z" stroke="black" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+		</g>
+		<path id="engines" d="M-3607.822,65.336V59.694a.662.662,0,0,1,.662-.662.662.662,0,0,1,.663.662v5.64a.661.661,0,0,1-.194.468.661.661,0,0,1-.469.194A.662.662,0,0,1-3607.822,65.336Zm3.2-1.988V57.936a.663.663,0,0,1,.663-.662.662.662,0,0,1,.662.662v5.411a.661.661,0,0,1-.194.469.659.659,0,0,1-.468.194A.663.663,0,0,1-3604.625,63.348Zm-6.4,0V57.936a.662.662,0,0,1,.662-.662.662.662,0,0,1,.662.662v5.411a.661.661,0,0,1-.194.469.661.661,0,0,1-.468.194A.662.662,0,0,1-3611.02,63.348Z" fill="#002F2A" />
+		<defs>
+			<clipPath id="clip0_1267_38163">
+				<rect width="24" height="24" fill="white" transform="translate(7 23.9705) rotate(-45)"/>
+			</clipPath>
+		</defs>
+	</svg>
+</button>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+<script type="text/javascript">
+
+	
+		
+
+			
+
+			
+		
+	
+
+
+</script><script>
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+	
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+<script type="text/javascript">
+
+	function getValueByAttribute(node, attr) {
+		return (
+			node.dataset[attr] ||
+			(node.parentElement && node.parentElement.dataset[attr])
+		);
+	}
+
+	function sendDocumentDownloadedAnalyticsEvent(anchor) {
+		var fileEntryId = getValueByAttribute(
+			anchor,
+			'analyticsFileEntryId'
+		);
+		var title = getValueByAttribute(
+			anchor,
+			'analyticsFileEntryTitle'
+		);
+		var version = getValueByAttribute(
+			anchor,
+			'analyticsFileEntryVersion'
+		);
+
+		if (fileEntryId) {
+			Analytics.send('documentDownloaded', 'Document', {
+				groupId: themeDisplay.getScopeGroupId(),
+				fileEntryId,
+				preview: !!window._com_liferay_document_library_analytics_isViewFileEntry,
+				title,
+				version,
+			});
+		}
+	}
+
+	function handleDownloadClick(event) {
+		if (window.Analytics) {
+			if (event.target.nodeName.toLowerCase() === 'a') {
+				sendDocumentDownloadedAnalyticsEvent(
+					event.target
+				);
+			}
+			else if (
+				event.target.parentNode &&
+				event.target.parentNode.nodeName.toLowerCase() === 'a'
+			) {
+				sendDocumentDownloadedAnalyticsEvent(
+					event.target.parentNode
+				);
+			}
+			else {
+				var target = event.target;
+				var matchTextContent =
+					target.textContent &&
+					target.textContent.toLowerCase() ===
+						'download';
+				var matchTitle =
+					target.title && target.title.toLowerCase() === 'download';
+				var matchAction = target.action === 'download';
+				var matchLexiconIcon = !!target.querySelector(
+					'.lexicon-icon-download'
+				);
+				var matchLexiconClassName = target.classList.contains(
+					'lexicon-icon-download'
+				);
+				var matchParentTitle =
+					target.parentNode &&
+					target.parentNode.title &&
+					target.parentNode.title.toLowerCase() === 'download';
+				var matchParentLexiconClassName =
+					target.parentNode &&
+					target.parentNode.classList.contains('lexicon-icon-download');
+
+				if (
+					matchTextContent ||
+					matchTitle ||
+					matchParentTitle ||
+					matchAction ||
+					matchLexiconIcon ||
+					matchLexiconClassName ||
+					matchParentLexiconClassName
+				) {
+					var selectedFiles = document.querySelectorAll(
+						'.form .custom-control-input:checked'
+					);
+
+					selectedFiles.forEach(({value}) => {
+						var selectedFile = document.querySelector(
+							'[data-analytics-file-entry-id="' + value + '"]'
+						);
+
+						sendDocumentDownloadedAnalyticsEvent(
+							selectedFile
+						);
+					});
+				}
+			}
+		}
+	}
+
+	Liferay.once('destroyPortlet', () => {
+		document.body.removeEventListener(
+			'click',
+			handleDownloadClick
+		);
+	});
+
+	Liferay.once('portletReady', () => {
+		document.body.addEventListener(
+			'click',
+			handleDownloadClick
+		);
+	});
+
+(function() {var $ = AUI.$;var _ = AUI._;
+	var onDestroyPortlet = function () {
+		Liferay.detach('messagePosted', onMessagePosted);
+		Liferay.detach('destroyPortlet', onDestroyPortlet);
+	};
+
+	Liferay.on('destroyPortlet', onDestroyPortlet);
+
+	var onMessagePosted = function (event) {
+		if (window.Analytics) {
+			const eventProperties = {
+				className: event.className,
+				classPK: event.classPK,
+				commentId: event.commentId,
+				text: event.text,
+			};
+
+			const blogNode = document.querySelector(
+				'[data-analytics-asset-id="' + event.classPK + '"]'
+			);
+
+			const dmNode = document.querySelector(
+				'[data-analytics-file-entry-id="' + event.classPK + '"]'
+			);
+
+			if (blogNode) {
+				eventProperties.title = blogNode.dataset.analyticsAssetTitle;
+			}
+			else if (dmNode) {
+				eventProperties.title = dmNode.dataset.analyticsFileEntryTitle;
+			}
+
+			Analytics.send('posted', 'Comment', eventProperties);
+		}
+	};
+
+	Liferay.on('messagePosted', onMessagePosted);
+})();
+(function() {var $ = AUI.$;var _ = AUI._;
+	var onVote = function (event) {
+		if (window.Analytics) {
+			let title = event.contentTitle;
+
+			if (!title) {
+				const dmNode = document.querySelector(
+					'[data-analytics-file-entry-id="' + event.classPK + '"]'
+				);
+
+				if (dmNode) {
+					title = dmNode.dataset.analyticsFileEntryTitle;
+				}
+			}
+
+			Analytics.send('VOTE', 'Ratings', {
+				className: event.className,
+				classPK: event.classPK,
+				ratingType: event.ratingType,
+				score: event.score,
+				title,
+			});
+		}
+	};
+
+	var onDestroyPortlet = function () {
+		Liferay.detach('ratings:vote', onVote);
+		Liferay.detach('destroyPortlet', onDestroyPortlet);
+	};
+
+	Liferay.on('ratings:vote', onVote);
+	Liferay.on('destroyPortlet', onDestroyPortlet);
+})();
+(function() {var $ = AUI.$;var _ = AUI._;
+	var onShare = function (data) {
+		if (window.Analytics) {
+			Analytics.send('shared', 'SocialBookmarks', {
+				className: data.className,
+				classPK: data.classPK,
+				type: data.type,
+				url: data.url,
+			});
+		}
+	};
+
+	var onDestroyPortlet = function () {
+		Liferay.detach('socialBookmarks:share', onShare);
+		Liferay.detach('destroyPortlet', onDestroyPortlet);
+	};
+
+	Liferay.on('socialBookmarks:share', onShare);
+	Liferay.on('destroyPortlet', onDestroyPortlet);
+})();
+
+	if (window.svg4everybody && Liferay.Data.ICONS_INLINE_SVG) {
+		svg4everybody(
+			{
+				polyfill: true,
+				validate: function (src, svg, use) {
+					return !src || !src.startsWith('#');
+				}
+			}
+		);
+	}
+
+(function() {var $ = AUI.$;var _ = AUI._;
+	Liferay.Util.delegate(
+		document,
+		'focusin',
+		'.portlet',
+		function(event) {
+			event.delegateTarget.closest('.portlet').classList.add('open');
+		}
+	);
+
+	Liferay.Util.delegate(
+		document,
+		'focusout',
+		'.portlet',
+		function(event) {
+			event.delegateTarget.closest('.portlet').classList.remove('open');
+		}
+	);
+})();
+
+	// <![CDATA[
+
+		
+
+		Liferay.currentURL = '\x2fweb\x2fsentinel\x2fsentinel-data-access\x2fsentinel-products\x2fsentinel-2-data-products\x2fcollection-0-level-2a';
+		Liferay.currentURLEncoded = '\x252Fweb\x252Fsentinel\x252Fsentinel-data-access\x252Fsentinel-products\x252Fsentinel-2-data-products\x252Fcollection-0-level-2a';
+
+	// ]]>
+
+
+		// <![CDATA[
+			
+				(function(){
+const script = document.createElement("script");
+script.setAttribute('type', 'application/ld+json');
+script.textContent = `{"@context": "https://schema.org","@type": "Organization","url": "https://www.copernicus.eu/","logo": "https://sentinels.copernicus.eu/o/sentinel-online-theme/images/copernicus-logo.png"}
+`;
+document.head.appendChild(script);
+})();
+
+
+(function(){
+var _mtm = window._mtm = window._mtm || [];
+_mtm.push({'mtm.startTime': (new Date().getTime()), 'event': 'mtm.Start'});
+var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+g.async=true; g.src='https://sentinels.copernicus.eu/matomo/js/container_7O2Peky6.js'; s.parentNode.insertBefore(g,s);
+})();
+
+				
+
+				
+			
+		// ]]>
+	
+(function() {var $ = AUI.$;var _ = AUI._;
+		import(Liferay.ThemeDisplay.getPathContext() + '/o/frontend-js-web/__liferay__/index.js').then(
+			({openToast}) => {
+				AUI().use(
+					'liferay-session',
+					function() {
+						Liferay.Session = new Liferay.SessionBase(
+							{
+								autoExtend: true,
+								redirectOnExpire: false,
+								redirectUrl: 'https\x3a\x2f\x2fsentinels\x2ecopernicus\x2eeu\x2fweb\x2fsentinel\x2fhome',
+								sessionLength: 900,
+								sessionTimeoutOffset: 70,
+								warningLength: 60
+							}
+						);
+
+						
+					}
+				);
+			}
+		)
+	})();
+
+	
+		Liferay.Portlet.register('com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_FugSXtpogaRw');
+	
+
+	Liferay.Portlet.onLoad(
+		{
+			canEditTitle: false,
+			columnPos: 0,
+			isStatic: 'end',
+			namespacedId: 'p_p_id_com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_FugSXtpogaRw_',
+			portletId: 'com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_FugSXtpogaRw',
+			refreshURL: '\x2fc\x2fportal\x2frender_portlet\x3fp_l_id\x3d4193360\x26p_p_id\x3dcom_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_FugSXtpogaRw\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3dcolumn-2\x26p_p_col_pos\x3d0\x26p_p_col_count\x3d1\x26p_p_isolated\x3d1\x26currentURL\x3d\x252Fweb\x252Fsentinel\x252Fsentinel-data-access\x252Fsentinel-products\x252Fsentinel-2-data-products\x252Fcollection-0-level-2a',
+			refreshURLData: {}
+		}
+	);
+
+
+	
+		Liferay.Portlet.register('com_liferay_site_navigation_menu_web_portlet_SiteNavigationMenuPortlet_INSTANCE_2NTAAZqLW2j9');
+	
+
+	Liferay.Portlet.onLoad(
+		{
+			canEditTitle: false,
+			columnPos: 0,
+			isStatic: 'end',
+			namespacedId: 'p_p_id_com_liferay_site_navigation_menu_web_portlet_SiteNavigationMenuPortlet_INSTANCE_2NTAAZqLW2j9_',
+			portletId: 'com_liferay_site_navigation_menu_web_portlet_SiteNavigationMenuPortlet_INSTANCE_2NTAAZqLW2j9',
+			refreshURL: '\x2fc\x2fportal\x2frender_portlet\x3fp_l_id\x3d4193360\x26p_p_id\x3dcom_liferay_site_navigation_menu_web_portlet_SiteNavigationMenuPortlet_INSTANCE_2NTAAZqLW2j9\x26p_p_lifecycle\x3d0\x26p_t_lifecycle\x3d0\x26p_p_state\x3dnormal\x26p_p_mode\x3dview\x26p_p_col_id\x3dcolumn-3\x26p_p_col_pos\x3d0\x26p_p_col_count\x3d1\x26p_p_isolated\x3d1\x26currentURL\x3d\x252Fweb\x252Fsentinel\x252Fsentinel-data-access\x252Fsentinel-products\x252Fsentinel-2-data-products\x252Fcollection-0-level-2a',
+			refreshURLData: {}
+		}
+	);
+
+
+</script><script type="module">
+import {InfoItemActionHandler as ComponentModule} from '/o/layout-taglib/__liferay__/index.js';
+AUI().use(
+  'liferay-menu',
+function(A) {
+{
+Liferay.component('infoItemActionComponent', new ComponentModule({"executeInfoItemActionURL":"https:\/\/sentinels.copernicus.eu\/c\/portal\/execute_info_item_action?p_l_mode=view&plid=4193360","namespace":"","spritemap":"https:\/\/sentinels.copernicus.eu\/o\/evo-theme\/images\/clay\/icons.svg"}), { destroyOnNavigate: true, portletId: ''});
+}
+(function() {
+var $ = AUI.$;var _ = AUI._;
+	new Liferay.Menu();
+
+	var liferayNotices = Liferay.Data.notices;
+
+	for (var i = 0; i < liferayNotices.length; i++) {
+		Liferay.Util.openToast(liferayNotices[i]);
+	}
+
+})();
+});
+
+</script>
+
+
+
+
+
+
+
+
+
+<script src="https://sentinels.copernicus.eu/o/evo-theme/js/main.js?browserId=other&amp;minifierType=js&amp;languageId=en_US&amp;t=1794554438000" type="text/javascript"></script>
+
+
+
+
+<script type="module">
+import {default as main} from '/o/frontend-js-collapse-support-web/__liferay__/index.js';
+{
+main();
+}
+
+</script><script type="module">
+import {default as main} from '/o/frontend-js-alert-support-web/__liferay__/index.js';
+{
+main();
+}
+
+</script><script type="module">
+import {default as main} from '/o/frontend-js-dropdown-support-web/__liferay__/index.js';
+{
+main();
+}
+
+</script><script type="module">
+import {default as main} from '/o/frontend-js-tooltip-support-web/__liferay__/index.js';
+{
+main();
+}
+
+</script><script type="module">
+import {default as main} from '/o/frontend-js-tabs-support-web/__liferay__/index.js';
+{
+main();
+}
+
+</script><script type="module">
+import {runThirdPartyCookiesInterval} from '/o/cookies-banner-web/__liferay__/index.js';
+{
+runThirdPartyCookiesInterval();
+}
+
+</script><script type="text/javascript">
+Liferay.CustomDialogs = {enabled: false};
+
+</script><script>
+
+</script>
+<!-- inject:js -->
+<script>
+function scrollToTop() {
+		rocket.classList.add("active");
+
+		setTimeout(() => {
+				window.scroll({
+						top: 0,
+						behavior: "smooth"
+				});
+		}, 300);
+
+		setTimeout(() => {
+				rocket.classList.remove("active");
+		}, 1500);
+	}
+
+	const rocket = document.getElementById('rocket-button');
+
+	if (rocket) {
+			rocket.addEventListener('click', scrollToTop);
+
+			window.addEventListener('scroll', event => {
+				const target = event.target;
+				
+					if (
+							document.body.scrollTop > window.innerHeight ||
+							document.documentElement.scrollTop > window.innerHeight
+					) {
+							rocket.classList.add('visible');
+					} else {
+							rocket.classList.remove('visible');
+					}
+			});
+	}
+</script>
+	<script data-senna-track="temporary" src="https://sentinels.copernicus.eu/o/evo-theme/js/slick.min.js"></script>
+<script src="https://sentinels.copernicus.eu/o/evo-theme/js/cookieconsent.min.js"></script>
+	<script>
+	window.addEventListener("load", function() {
+		window.cookieconsent.initialise({
+			layout: 'esa-custom',
+			layouts: {
+				'esa-custom': `<div class="esa-custom-cookie"><div class="container"><div class="esa-custom-cookie-messsage cc-message">{{message}}{{privacyPolicyLink}}{{message2}} </div> <div class="cookie-links-container"><div class="cookie-link button-secondary">{{deny}}</div> <div class="cookie-link button-primary">{{allow}}</div></div></div></div>`,
+			},
+			"content": {
+				"allow": "Accept all cookies",
+				"deny": "Accept only essential cookies",
+				"message": "We use cookies which are essential for you to access our website and to provide you with our services and allow us to measure and improve the performance of our website. Please consult our ",
+			},
+			'elements': {
+				"privacyPolicyLink": '<a class="cookie-notice-link" href="/web/sentinel/cookie-notice">\ Cookie Notice </a>',
+				"message2": "for further information or to change your preferences."
+			},
+			"palette": {
+				"popup": {
+					"background": "#001715",
+					"text": "#ffffff",
+				},
+				"button": {
+					"background": "transparent",
+					"text": "#ffffff",
+				}
+			},
+			"onPopupOpen": function() {
+				document.querySelector('.cc-allow').addEventListener("click", function() {
+					_paq.push(['rememberConsentGiven'])
+				}, {
+					once: true
+				})
+				document.querySelector('.cc-deny').addEventListener("click", function() {
+					_paq.push(['forgetConsentGiven'])
+				}, {
+					once: true
+				})
+			}
+		})
+	});
+	if (typeof window.cookieconsent !== "undefined") {
+		window.cookieconsent.utils.isMobile = function() {
+			return false
+		};
+	}
+	</script>
+<!-- endinject -->
+
+</body>
+
+</html>
+		
+	
+

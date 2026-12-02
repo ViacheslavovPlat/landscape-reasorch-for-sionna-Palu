@@ -1,0 +1,10 @@
+{
+  "rule": "AOI split by BA010-Coastline; water is component containing representative point of northern C2 split polygon.",
+  "water_seed_utm_m": [
+    816500.0,
+    9902768.88142315
+  ],
+  "aoi_split_parts": 2,
+  "status": "ГИПОТЕЗА: coastline is a line, not a labelled water polygon; not a tidal or historical water reconstruction.",
+  "B0_warning": "ГИПОТЕЗА: для прибрежной зоны B0 может быть вероятнее B1; вероятность не установлена. Причина разрушений не утверждается."
+}

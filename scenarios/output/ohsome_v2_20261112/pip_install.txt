@@ -1,0 +1,8 @@
+Collecting pyarrow==26.0.1
+  Using cached pyarrow-26.0.1-cp312-cp312-win_amd64.whl.metadata (3.0 kB)
+Using cached pyarrow-26.0.1-cp312-cp312-win_amd64.whl (29.1 MB)
+Installing collected packages: pyarrow
+Successfully installed pyarrow-26.0.1
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: D:\Drone_Sim_Sionna\.venv\Scripts\python.exe -m pip install --upgrade pip

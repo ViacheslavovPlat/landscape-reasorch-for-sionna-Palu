@@ -1,0 +1,1505 @@
+[
+  {
+    "row": 52,
+    "col": 57,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 8,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 52,
+    "col": 58,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": -0.03662597114317425,
+    "valid": true
+  },
+  {
+    "row": 52,
+    "col": 59,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": -0.05726872246696035,
+    "valid": true
+  },
+  {
+    "row": 53,
+    "col": 57,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.08089995213020584,
+    "valid": true
+  },
+  {
+    "row": 53,
+    "col": 58,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.13142337426102774,
+    "valid": true
+  },
+  {
+    "row": 53,
+    "col": 59,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.24519033974621368,
+    "valid": true
+  },
+  {
+    "row": 53,
+    "col": 60,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.14510166358595195,
+    "valid": true
+  },
+  {
+    "row": 53,
+    "col": 61,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.2521246458923513,
+    "valid": true
+  },
+  {
+    "row": 53,
+    "col": 62,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.22580645161290322,
+    "valid": true
+  },
+  {
+    "row": 53,
+    "col": 63,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.25673884224480775,
+    "valid": true
+  },
+  {
+    "row": 53,
+    "col": 64,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.23065075086638429,
+    "valid": true
+  },
+  {
+    "row": 53,
+    "col": 65,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.18443935926773455,
+    "valid": true
+  },
+  {
+    "row": 53,
+    "col": 66,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.10582010582010581,
+    "valid": true
+  },
+  {
+    "row": 53,
+    "col": 67,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.06882591093117409,
+    "valid": true
+  },
+  {
+    "row": 54,
+    "col": 59,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.18514219384793965,
+    "valid": true
+  },
+  {
+    "row": 54,
+    "col": 60,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.09238451935081149,
+    "valid": true
+  },
+  {
+    "row": 54,
+    "col": 61,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.06971294669009959,
+    "valid": true
+  },
+  {
+    "row": 54,
+    "col": 62,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.1361823361823362,
+    "valid": true
+  },
+  {
+    "row": 54,
+    "col": 63,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.14523809523809525,
+    "valid": true
+  },
+  {
+    "row": 54,
+    "col": 64,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.20271800679501698,
+    "valid": true
+  },
+  {
+    "row": 54,
+    "col": 65,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.107981220657277,
+    "valid": true
+  },
+  {
+    "row": 54,
+    "col": 66,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.13064419024683926,
+    "valid": true
+  },
+  {
+    "row": 54,
+    "col": 67,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.16356877323420074,
+    "valid": true
+  },
+  {
+    "row": 54,
+    "col": 68,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.12359550561797752,
+    "valid": true
+  },
+  {
+    "row": 54,
+    "col": 69,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.08384710234278668,
+    "valid": true
+  },
+  {
+    "row": 54,
+    "col": 70,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.0718803910293272,
+    "valid": true
+  },
+  {
+    "row": 54,
+    "col": 71,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.07252747252747253,
+    "valid": true
+  },
+  {
+    "row": 54,
+    "col": 72,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.08602685231228245,
+    "valid": true
+  },
+  {
+    "row": 54,
+    "col": 73,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.07025547445255474,
+    "valid": true
+  },
+  {
+    "row": 54,
+    "col": 74,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.07172224760164458,
+    "valid": true
+  },
+  {
+    "row": 54,
+    "col": 75,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.05257393209200438,
+    "valid": true
+  },
+  {
+    "row": 54,
+    "col": 76,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.04854368932038835,
+    "valid": true
+  },
+  {
+    "row": 54,
+    "col": 77,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.0351668169522092,
+    "valid": true
+  },
+  {
+    "row": 55,
+    "col": 75,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.20424107142857142,
+    "valid": true
+  },
+  {
+    "row": 55,
+    "col": 76,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.31364124597207305,
+    "valid": true
+  },
+  {
+    "row": 55,
+    "col": 77,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.15950920245398773,
+    "valid": true
+  },
+  {
+    "row": 55,
+    "col": 78,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.16619398752127057,
+    "valid": true
+  },
+  {
+    "row": 55,
+    "col": 79,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.13061872025383395,
+    "valid": true
+  },
+  {
+    "row": 55,
+    "col": 80,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.0665258711721225,
+    "valid": true
+  },
+  {
+    "row": 55,
+    "col": 81,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.049403747870528106,
+    "valid": true
+  },
+  {
+    "row": 55,
+    "col": 82,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.07625542467451953,
+    "valid": true
+  },
+  {
+    "row": 55,
+    "col": 83,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.041353383458646614,
+    "valid": true
+  },
+  {
+    "row": 56,
+    "col": 82,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.309255079006772,
+    "valid": true
+  },
+  {
+    "row": 56,
+    "col": 83,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.2985359643539147,
+    "valid": true
+  },
+  {
+    "row": 56,
+    "col": 84,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.24713375796178344,
+    "valid": true
+  },
+  {
+    "row": 56,
+    "col": 85,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.12030075187969924,
+    "valid": true
+  },
+  {
+    "row": 56,
+    "col": 86,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.10961667787491594,
+    "valid": true
+  },
+  {
+    "row": 56,
+    "col": 87,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.052109181141439205,
+    "valid": true
+  },
+  {
+    "row": 56,
+    "col": 88,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.021108179419525065,
+    "valid": true
+  },
+  {
+    "row": 56,
+    "col": 89,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.1342042755344418,
+    "valid": true
+  },
+  {
+    "row": 56,
+    "col": 90,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.047865459249676584,
+    "valid": true
+  },
+  {
+    "row": 57,
+    "col": 90,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.3174987881725642,
+    "valid": true
+  },
+  {
+    "row": 57,
+    "col": 91,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.21145833333333333,
+    "valid": true
+  },
+  {
+    "row": 57,
+    "col": 92,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.37631887456037516,
+    "valid": true
+  },
+  {
+    "row": 57,
+    "col": 93,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.1717902350813743,
+    "valid": true
+  },
+  {
+    "row": 57,
+    "col": 94,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.07193849533223504,
+    "valid": true
+  },
+  {
+    "row": 57,
+    "col": 95,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.022180273714016045,
+    "valid": true
+  },
+  {
+    "row": 57,
+    "col": 96,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.08595744680851064,
+    "valid": true
+  },
+  {
+    "row": 57,
+    "col": 97,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.3656804733727811,
+    "valid": true
+  },
+  {
+    "row": 57,
+    "col": 98,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.20170109356014582,
+    "valid": true
+  },
+  {
+    "row": 58,
+    "col": 100,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.36644591611479027,
+    "valid": true
+  },
+  {
+    "row": 58,
+    "col": 101,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.12008281573498965,
+    "valid": true
+  },
+  {
+    "row": 58,
+    "col": 102,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.22870418172431595,
+    "valid": true
+  },
+  {
+    "row": 58,
+    "col": 103,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.13744075829383887,
+    "valid": true
+  },
+  {
+    "row": 58,
+    "col": 104,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 60,
+    "col": 111,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 60,
+    "col": 119,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 8,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 60,
+    "col": 120,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 4,
+    "ndwi": -0.6090702947845805,
+    "valid": true
+  },
+  {
+    "row": 60,
+    "col": 121,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.18302828618968386,
+    "valid": true
+  },
+  {
+    "row": 61,
+    "col": 112,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 61,
+    "col": 113,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 61,
+    "col": 114,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 4,
+    "ndwi": -0.3513285533530156,
+    "valid": true
+  },
+  {
+    "row": 61,
+    "col": 116,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 8,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 62,
+    "col": 112,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 62,
+    "col": 113,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 62,
+    "col": 114,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 62,
+    "col": 115,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 62,
+    "col": 116,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 62,
+    "col": 117,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 62,
+    "col": 118,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 8,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 63,
+    "col": 112,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 63,
+    "col": 113,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 63,
+    "col": 114,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 63,
+    "col": 115,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 63,
+    "col": 116,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": 0.12316269640141916,
+    "valid": true
+  },
+  {
+    "row": 63,
+    "col": 117,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 63,
+    "col": 118,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 64,
+    "col": 113,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.09715796430931924,
+    "valid": true
+  },
+  {
+    "row": 64,
+    "col": 114,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 64,
+    "col": 115,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": 0.14554973821989528,
+    "valid": true
+  },
+  {
+    "row": 64,
+    "col": 116,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": 0.1540084388185654,
+    "valid": true
+  },
+  {
+    "row": 64,
+    "col": 117,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 64,
+    "col": 118,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 65,
+    "col": 113,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.018518518518518517,
+    "valid": true
+  },
+  {
+    "row": 65,
+    "col": 114,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 65,
+    "col": 115,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": 0.13870129870129871,
+    "valid": true
+  },
+  {
+    "row": 65,
+    "col": 116,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 65,
+    "col": 117,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 65,
+    "col": 118,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 66,
+    "col": 113,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 66,
+    "col": 114,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 66,
+    "col": 115,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": 0.1509433962264151,
+    "valid": true
+  },
+  {
+    "row": 66,
+    "col": 116,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 66,
+    "col": 117,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 66,
+    "col": 118,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 67,
+    "col": 113,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 67,
+    "col": 114,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 67,
+    "col": 115,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": 0.1360332294911734,
+    "valid": true
+  },
+  {
+    "row": 67,
+    "col": 116,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 67,
+    "col": 117,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 67,
+    "col": 118,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 68,
+    "col": 114,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 68,
+    "col": 115,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": 0.12988384371700107,
+    "valid": true
+  },
+  {
+    "row": 68,
+    "col": 116,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 68,
+    "col": 117,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 68,
+    "col": 118,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 69,
+    "col": 115,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": 0.11832460732984293,
+    "valid": true
+  },
+  {
+    "row": 69,
+    "col": 116,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": 0.15294117647058825,
+    "valid": true
+  },
+  {
+    "row": 69,
+    "col": 117,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 69,
+    "col": 118,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 70,
+    "col": 115,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 70,
+    "col": 116,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": 0.12667022982362372,
+    "valid": true
+  },
+  {
+    "row": 70,
+    "col": 117,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 70,
+    "col": 118,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 71,
+    "col": 115,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 71,
+    "col": 116,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": 0.12132963988919668,
+    "valid": true
+  },
+  {
+    "row": 71,
+    "col": 117,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": 0.15265486725663716,
+    "valid": true
+  },
+  {
+    "row": 71,
+    "col": 118,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": 0.12129681386249301,
+    "valid": true
+  },
+  {
+    "row": 72,
+    "col": 115,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 72,
+    "col": 116,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": 0.133630289532294,
+    "valid": true
+  },
+  {
+    "row": 72,
+    "col": 117,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": 0.12242686890574214,
+    "valid": true
+  },
+  {
+    "row": 72,
+    "col": 118,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": 0.14253265190232822,
+    "valid": true
+  },
+  {
+    "row": 73,
+    "col": 115,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 4,
+    "ndwi": -0.4083288263926447,
+    "valid": true
+  },
+  {
+    "row": 73,
+    "col": 116,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": 0.10559723023658396,
+    "valid": true
+  },
+  {
+    "row": 73,
+    "col": 117,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": 0.14205186020293123,
+    "valid": true
+  },
+  {
+    "row": 73,
+    "col": 118,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": 0.12314709236031927,
+    "valid": true
+  },
+  {
+    "row": 74,
+    "col": 116,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 74,
+    "col": 117,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": 0.14625850340136054,
+    "valid": true
+  },
+  {
+    "row": 74,
+    "col": 118,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": 0.11583659764969222,
+    "valid": true
+  },
+  {
+    "row": 75,
+    "col": 116,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 75,
+    "col": 117,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": 0.11850554582603619,
+    "valid": true
+  },
+  {
+    "row": 75,
+    "col": 118,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": 0.1259259259259259,
+    "valid": true
+  },
+  {
+    "row": 76,
+    "col": 117,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": 0.10269650028686174,
+    "valid": true
+  },
+  {
+    "row": 76,
+    "col": 118,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": 0.11927642736009045,
+    "valid": true
+  },
+  {
+    "row": 76,
+    "col": 119,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 76,
+    "col": 120,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 77,
+    "col": 118,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": 0.1148105625717566,
+    "valid": true
+  },
+  {
+    "row": 77,
+    "col": 119,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 77,
+    "col": 120,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 78,
+    "col": 118,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": 0.09427414690572586,
+    "valid": true
+  },
+  {
+    "row": 78,
+    "col": 119,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": 0.12993039443155452,
+    "valid": true
+  },
+  {
+    "row": 78,
+    "col": 120,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 7,
+    "ndwi": null,
+    "valid": false
+  },
+  {
+    "row": 78,
+    "col": 121,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.4523449319213313,
+    "valid": true
+  },
+  {
+    "row": 79,
+    "col": 119,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": 0.101994301994302,
+    "valid": true
+  },
+  {
+    "row": 79,
+    "col": 120,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": 0.10710259301014656,
+    "valid": true
+  },
+  {
+    "row": 79,
+    "col": 121,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 4,
+    "ndwi": -0.5508204751408278,
+    "valid": true
+  },
+  {
+    "row": 80,
+    "col": 119,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": 0.11339031339031339,
+    "valid": true
+  },
+  {
+    "row": 80,
+    "col": 120,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": 0.13088404133180254,
+    "valid": true
+  },
+  {
+    "row": 80,
+    "col": 121,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 4,
+    "ndwi": -0.4976402726796015,
+    "valid": true
+  },
+  {
+    "row": 81,
+    "col": 119,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.17742590336987413,
+    "valid": true
+  },
+  {
+    "row": 81,
+    "col": 120,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 6,
+    "ndwi": 0.10645526613816535,
+    "valid": true
+  },
+  {
+    "row": 81,
+    "col": 121,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.0035300050428643467,
+    "valid": true
+  },
+  {
+    "row": 82,
+    "col": 119,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 4,
+    "ndwi": -0.4565119423163587,
+    "valid": true
+  },
+  {
+    "row": 82,
+    "col": 120,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": 0.061580381471389646,
+    "valid": true
+  },
+  {
+    "row": 82,
+    "col": 121,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": 0.08747300215982722,
+    "valid": true
+  },
+  {
+    "row": 83,
+    "col": 121,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": 0.10696095076400679,
+    "valid": true
+  },
+  {
+    "row": 84,
+    "col": 121,
+    "gedtm_class": 2,
+    "coast_side_hypothesis": "land",
+    "scl": 5,
+    "ndwi": -0.19065561416729465,
+    "valid": true
+  }
+]

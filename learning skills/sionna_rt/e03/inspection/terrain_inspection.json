@@ -1,0 +1,44 @@
+{
+  "source": "D:\\Drone_Sim_Sionna\\learning skills\\sionna_rt\\e03\\assets\\source\\Montagne.blend",
+  "sha256": "2c57efdb7bf070c53da9fa22c30a10a0e8cf6099d24b5320345d1d17fbc197a7",
+  "blender": "5.2.3 LTS",
+  "units": "NONE",
+  "unit_scale": 1.0,
+  "object": "Landscape",
+  "object_scale": [
+    10.0,
+    10.0,
+    10.0
+  ],
+  "base_vertices": 30424,
+  "base_faces": 39156,
+  "modifiers": [
+    {
+      "name": "Subsurf",
+      "type": "SUBSURF",
+      "viewport": true,
+      "render": true,
+      "levels": 1,
+      "render_levels": 2
+    }
+  ],
+  "evaluated_vertices": 139158,
+  "evaluated_triangles": 276318,
+  "bounds_world_min": [
+    NaN,
+    NaN,
+    NaN
+  ],
+  "bounds_world_max": [
+    NaN,
+    NaN,
+    NaN
+  ],
+  "extent_world": [
+    NaN,
+    NaN,
+    NaN
+  ],
+  "finite_vertices": false,
+  "note": "Evaluated viewport geometry in world Blender units; physical scale not chosen. No source modifications saved."
+}

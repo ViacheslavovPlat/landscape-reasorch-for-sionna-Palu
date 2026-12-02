@@ -1,0 +1,17 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "packages": {
+    "sionna-rt": "2.2.0",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "numpy": "2.5.4",
+    "geopandas": "1.2.0",
+    "shapely": "2.2.0",
+    "pyarrow": "26.0.1",
+    "rasterio": null,
+    "pytest": "9.2.0"
+  },
+  "key_present_in_agent_process": false,
+  "decisions_exists": false,
+  "timestamp_utc": "2026-11-17T21:43:42.406521+00:00"
+}

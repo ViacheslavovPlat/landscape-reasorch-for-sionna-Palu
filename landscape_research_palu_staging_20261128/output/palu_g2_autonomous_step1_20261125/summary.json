@@ -1,0 +1,27 @@
+{
+  "G2": "FAIL",
+  "n": 167,
+  "classes": {
+    "4": "VEGETATION",
+    "5": "NOT_VEGETATED",
+    "6": "WATER",
+    "7": "UNCLASSIFIED",
+    "8": "CLOUD_MEDIUM_PROBABILITY"
+  },
+  "counts": {
+    "4": 6,
+    "5": 75,
+    "6": 31,
+    "7": 51,
+    "8": 4
+  },
+  "water_agree": 31,
+  "water_agree_fraction": 0.18562874251497005,
+  "class_disagree": 81,
+  "class_disagree_fraction": 0.48502994011976047,
+  "uncertain": 55,
+  "uncertain_fraction": 0.32934131736526945,
+  "cci_checked": "Actual product metadata references SRTM, CCI water bodies v4, CCI LC 2015, CCI snow. ESA catalogue describes ASAR, Global Forest Change and Global Inland Water in CCI water. Full dependency lineage and configuration not established; independence NOT RUN.",
+  "source": "https://step.esa.int/thirdparties/sen2cor/2.8.0/docs/S2-PDGS-MPC-L2A-SUM-V2.8.pdf",
+  "definition": "GEDTM class 2 vs Sentinel SCL 6 at pixel centres; classes 7,8 uncertain; class 5 does not establish no buildings"
+}

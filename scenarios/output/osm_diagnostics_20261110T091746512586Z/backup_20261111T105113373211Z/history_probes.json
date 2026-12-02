@@ -1,0 +1,12 @@
+[
+  {
+    "endpoint": "https://overpass.private.coffee/api/interpreter",
+    "status": "failed",
+    "error": "HTTPSConnectionPool(host='overpass.private.coffee', port=443): Read timed out. (read timeout=55)"
+  },
+  {
+    "endpoint": "https://overpass-api.de/api/interpreter",
+    "status": "failed",
+    "error": "HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A25%5D%5Bdate%3A%222018-09-27T23%3A59%3A59Z%22%5D%3Bnode%281%29%3Bout+meta%3B (Caused by ConnectTimeoutError(<HTTPSConnection(host='overpass-api.de', port=443) at 0x1d9874e6f00>, 'Connection to overpass-api.de timed out. (connect timeout=10)'))"
+  }
+]

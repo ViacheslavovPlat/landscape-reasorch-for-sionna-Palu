@@ -1,0 +1,110 @@
+{
+  "G2_status": "FAIL",
+  "independent_water_confirmation": "NOT RUN",
+  "reason": "Actual auxiliary names established; full lineage and cloud-processing configuration not established. SCL is not admitted as independent validation.",
+  "product_metadata": {
+    "PROCESSING_BASELINE": [
+      {
+        "value": "00.01",
+        "attributes": {}
+      }
+    ],
+    "GENERATION_TIME": [
+      {
+        "value": "2020-07-14T05:19:57.698Z",
+        "attributes": {}
+      }
+    ],
+    "PRODUCTION_DEM_TYPE": [
+      {
+        "value": "https://sh-srtm.s3.eu-central-1.amazonaws.com/",
+        "attributes": {}
+      }
+    ],
+    "ESACCI_WaterBodies_Map": [
+      {
+        "value": "/storage/CCI4SEN2COR/ESACCI-LC-L4-WB-Map-150m-P13Y-2000-v4.0.tif",
+        "attributes": {}
+      }
+    ],
+    "ESACCI_LandCover_Map": [
+      {
+        "value": "/storage/CCI4SEN2COR/ESACCI-LC-L4-LCCS-Map-300m-P1Y-2015-v2.0.7.tif",
+        "attributes": {}
+      }
+    ],
+    "ESACCI_SnowCondition_Map_Dir": [
+      {
+        "value": "/storage/CCI4SEN2COR/ESACCI-LC-L4-Snow-Cond-500m-P13Y7D-2000-2012-v2.0",
+        "attributes": {}
+      }
+    ],
+    "L2A_GIPP": [
+      {
+        "name": "L2A_CAL_SC_GIPP",
+        "attributes": {
+          "type": "GIP_L2ACSC",
+          "version": "0280"
+        }
+      },
+      {
+        "name": "L2A_CAL_AC_GIPP",
+        "attributes": {
+          "type": "GIP_L2ACAC",
+          "version": "0280"
+        }
+      },
+      {
+        "name": "L2A_PB_GIPP",
+        "attributes": {
+          "type": "GIP_PROBA2",
+          "version": "0001"
+        }
+      }
+    ]
+  },
+  "sensing_time_utc": "2018-09-27T02:26:52.314000Z",
+  "stac_created_time_not_processing_time": "2022-11-08T06:07:33.201Z",
+  "counts": {
+    "uncertain": 55,
+    "agreement_water": 31,
+    "class_disagreement": 81
+  },
+  "uncertain_fraction": 0.32934131736526945,
+  "class_by_nonoverlapping_distance_ranges": {
+    "8": {
+      "gt500": 1,
+      "gt100_le500": 2,
+      "gt30_le100": 1
+    },
+    "6": {
+      "gt500": 2,
+      "gt30_le100": 6,
+      "le30": 23
+    },
+    "5": {
+      "gt500": 52,
+      "gt100_le500": 10,
+      "le30": 6,
+      "gt30_le100": 7
+    },
+    "7": {
+      "gt100_le500": 5,
+      "le30": 18,
+      "gt30_le100": 28
+    },
+    "4": {
+      "gt100_le500": 1,
+      "gt30_le100": 4,
+      "le30": 1
+    }
+  },
+  "point_count": 167,
+  "distances_note": "minimum distance to clipped OSM waterway line, not coastline; source time 2018-09-27; nearest-cell SCL sampling at GEDTM centres",
+  "interpretation": "SCL class 5 is NOT_VEGETATED; does not establish bare ground, building absence or treelessness. Class 4 is vegetation, not a forest inventory.",
+  "terrain_dense_buildings": "FAIL",
+  "open_ground": "PARTIAL: forest mask not independently confirmed",
+  "GEER": "NOT RUN: only publication_metadata.json (JSON) retrieved, no geometries or CRS; PMC is not a coordinate source",
+  "shoreline_tolerance": "not established: user has not approved",
+  "no_overwrite": "output mkdir exist_ok=False runs before any requests; files use exclusive creation; no OSM calls"
+}

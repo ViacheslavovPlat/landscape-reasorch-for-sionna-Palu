@@ -1,0 +1,22 @@
+{
+  "user_comparison": "NOT RUN: no article 6a–6c verbatim user text appears in this conversation; no character-by-character comparison possible",
+  "extract_details": "PDF layout extraction preserves line breaks produced by pypdf, but original glyph ordering/spacing cannot be guaranteed typographic fidelity",
+  "pdf_6b_end_codepoints": [
+    "U+201D",
+    "U+002E"
+  ],
+  "pdf_6c_end_codepoints": [
+    "U+0022",
+    "U+002E"
+  ],
+  "block_sha256": "38b219b7732b565d5b7b7dda98f58152815c0b74c83988f7ec19fee548a827a0",
+  "status": "PARTIAL",
+  "full_notices": "Not copied into SOURCE; original PDF retained as source of truth",
+  "6b_open": "Applicability to GEDTM derivative undecided; needs review, no legal conclusion",
+  "products": {
+    "GEDTM crop": "raster file has no embedded attribution notice; filename and provenance separate",
+    "maps": "no embedded Copernicus attribution identified in existing rendered image; provenance separate",
+    "tables": "no per-file Copernicus notice identified; surrounding provenance separate",
+    "reports": "source URL/reference present in project documents; exact notices not attached to each report; audit incomplete"
+  }
+}

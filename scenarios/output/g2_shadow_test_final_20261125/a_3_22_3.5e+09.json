@@ -1,0 +1,40 @@
+[
+  {
+    "mode": "a",
+    "delta_m": 3,
+    "seed": 22,
+    "receiver": "far",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -95.41919254386082,
+    "coherent_gain_db": -95.74475024416768,
+    "coherent_minus_incoherent_db": -0.3255577003068595,
+    "LoS": false,
+    "path_count": 5,
+    "direct_gain_db": null,
+    "FSPL_gain_db": -80.28067615550567,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "a",
+    "delta_m": 3,
+    "seed": 22,
+    "receiver": "near",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -65.05661201899332,
+    "coherent_gain_db": -66.31336318986274,
+    "coherent_minus_incoherent_db": -1.2567511708694212,
+    "LoS": true,
+    "path_count": 18,
+    "direct_gain_db": -65.26734722129507,
+    "FSPL_gain_db": -65.26734436905001,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  }
+]

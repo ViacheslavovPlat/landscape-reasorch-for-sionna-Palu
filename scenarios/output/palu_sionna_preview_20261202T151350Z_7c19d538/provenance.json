@@ -1,0 +1,34 @@
+{
+  "status": "experimental visualization only; G2 FAIL; not accepted for propagation",
+  "created_utc": "2026-12-02T15:14:01.630059+00:00",
+  "source_osm": "D:\\Drone_Sim_Sionna\\scenarios\\output\\palu_C3_G1_20261117T221704875389Z_90c0d654\\features.parquet",
+  "source_osm_sha256": "66bbc3a0a61ca779ba41cd1200a366d3c95a5ea687be3883492686313c64ace8",
+  "source_terrain": "D:\\Drone_Sim_Sionna\\scenarios\\output\\palu_terrain_sources_20261117\\gedtm30_window.tif",
+  "source_terrain_sha256": "5f5f4b506f2c728eadf3df1782b0968c25ba89e45c424f5fcba6e622a06dfab6",
+  "building_objects_before_merge": 1546,
+  "missing_or_filtered": [],
+  "input_count": 1546,
+  "height_sources": {
+    "assumed_default": 1546
+  },
+  "assumptions": {
+    "height_default_m": 6,
+    "level_height_m": 3,
+    "base": "GEDTM at representative point of intersection with C3",
+    "material": "ITU concrete, unverified for Palu",
+    "material_thickness_m": 0.1,
+    "terrain_mesh": "none",
+    "water_surface": "none",
+    "footprints": "full G1 objects intersecting C3, not cropped",
+    "local_origin_UTM50S_m": [
+      817500,
+      9901500
+    ]
+  },
+  "files": {
+    "buildings.ply": "1df80ac50c04c90fd072f5fd87203787146e37052335e99b2ceaaa11f2549b10",
+    "scene.xml": "d4b5f335ceef280c9e3ae52783d5c49e71c115d5b3c2774e7f252d9413848f69"
+  },
+  "sionna_objects": 1,
+  "versions": "see environment; no packages installed"
+}

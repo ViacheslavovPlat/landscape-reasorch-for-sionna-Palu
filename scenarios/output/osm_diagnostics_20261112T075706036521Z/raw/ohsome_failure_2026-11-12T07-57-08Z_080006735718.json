@@ -1,0 +1,4 @@
+{
+  "date": "2026-11-12T07:57:08Z",
+  "error": "Network probe unavailable; ohsome: ValueError: ohsome date 2026-11-12T07:57:08Z outside available interval {'fromTimestamp': '2007-10-08T00:00:00Z', 'toTimestamp': '2026-07-27T09:00Z'}; no date substitution"
+}

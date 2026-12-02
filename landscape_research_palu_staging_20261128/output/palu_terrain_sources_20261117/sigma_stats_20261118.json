@@ -1,0 +1,28 @@
+{
+  "C3": {
+    "pixel_count": 1296,
+    "valid": 1296,
+    "missing": 0,
+    "quantiles_m": [
+      0.17,
+      0.36,
+      0.61,
+      0.74,
+      2.87
+    ],
+    "fraction_gt_5_m_valid_only": 0.0
+  },
+  "C3_plus_buffer": {
+    "pixel_count": 4224,
+    "valid": 3694,
+    "missing": 530,
+    "quantiles_m": [
+      0.09,
+      0.37,
+      0.77,
+      1.0234999999999992,
+      4.84
+    ],
+    "fraction_gt_5_m_valid_only": 0.0
+  }
+}

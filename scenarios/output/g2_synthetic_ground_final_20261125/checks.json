@@ -1,0 +1,395 @@
+{
+  "fspl_error_db": [
+    -2.5960797387369894e-06,
+    -2.4459842506985296e-06,
+    -3.097788635386678e-06
+  ],
+  "repeat_and_sample_comparisons": [
+    {
+      "mode": "a",
+      "delta_m": 0,
+      "receiver": "drone32",
+      "samples": 100000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "a",
+      "delta_m": 0,
+      "receiver": "user_near",
+      "samples": 100000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "a",
+      "delta_m": 0,
+      "receiver": "user_far",
+      "samples": 100000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "a",
+      "delta_m": -5,
+      "receiver": "drone32",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "a",
+      "delta_m": -5,
+      "receiver": "user_near",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "a",
+      "delta_m": -5,
+      "receiver": "user_far",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "a",
+      "delta_m": -3,
+      "receiver": "drone32",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "a",
+      "delta_m": -3,
+      "receiver": "user_near",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "a",
+      "delta_m": -3,
+      "receiver": "user_far",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "a",
+      "delta_m": -1,
+      "receiver": "drone32",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "a",
+      "delta_m": -1,
+      "receiver": "user_near",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "a",
+      "delta_m": -1,
+      "receiver": "user_far",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "a",
+      "delta_m": 0,
+      "receiver": "drone32",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "a",
+      "delta_m": 0,
+      "receiver": "user_near",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "a",
+      "delta_m": 0,
+      "receiver": "user_far",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "a",
+      "delta_m": 1,
+      "receiver": "drone32",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "a",
+      "delta_m": 1,
+      "receiver": "user_near",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "a",
+      "delta_m": 1,
+      "receiver": "user_far",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "a",
+      "delta_m": 3,
+      "receiver": "drone32",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "a",
+      "delta_m": 3,
+      "receiver": "user_near",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "a",
+      "delta_m": 3,
+      "receiver": "user_far",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "a",
+      "delta_m": 5,
+      "receiver": "drone32",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "a",
+      "delta_m": 5,
+      "receiver": "user_near",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "a",
+      "delta_m": 5,
+      "receiver": "user_far",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "b",
+      "delta_m": 0,
+      "receiver": "drone32",
+      "samples": 100000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "b",
+      "delta_m": 0,
+      "receiver": "user_near",
+      "samples": 100000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "b",
+      "delta_m": 0,
+      "receiver": "user_far",
+      "samples": 100000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "b",
+      "delta_m": -5,
+      "receiver": "drone32",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "b",
+      "delta_m": -5,
+      "receiver": "user_near",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "b",
+      "delta_m": -5,
+      "receiver": "user_far",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "b",
+      "delta_m": -3,
+      "receiver": "drone32",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "b",
+      "delta_m": -3,
+      "receiver": "user_near",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "b",
+      "delta_m": -3,
+      "receiver": "user_far",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "b",
+      "delta_m": -1,
+      "receiver": "drone32",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "b",
+      "delta_m": -1,
+      "receiver": "user_near",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "b",
+      "delta_m": -1,
+      "receiver": "user_far",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "b",
+      "delta_m": 0,
+      "receiver": "drone32",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "b",
+      "delta_m": 0,
+      "receiver": "user_near",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "b",
+      "delta_m": 0,
+      "receiver": "user_far",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "b",
+      "delta_m": 1,
+      "receiver": "drone32",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "b",
+      "delta_m": 1,
+      "receiver": "user_near",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "b",
+      "delta_m": 1,
+      "receiver": "user_far",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "b",
+      "delta_m": 3,
+      "receiver": "drone32",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "b",
+      "delta_m": 3,
+      "receiver": "user_near",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "b",
+      "delta_m": 3,
+      "receiver": "user_far",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "b",
+      "delta_m": 5,
+      "receiver": "drone32",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "b",
+      "delta_m": 5,
+      "receiver": "user_near",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    },
+    {
+      "mode": "b",
+      "delta_m": 5,
+      "receiver": "user_far",
+      "samples": 200000,
+      "difference_db": 0.0,
+      "los_same": true
+    }
+  ],
+  "acceptance_threshold": null,
+  "status": "DIAGNOSTIC ONLY; user threshold missing; no Palu validation"
+}

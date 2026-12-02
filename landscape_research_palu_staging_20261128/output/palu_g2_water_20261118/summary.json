@@ -1,0 +1,72 @@
+{
+  "pixels": 4224,
+  "disagreements": 170,
+  "sigma_missing": 530,
+  "sigma_missing_by_mask": {
+    "0": 0,
+    "1": 0,
+    "2": 530
+  },
+  "sigma_missing_by_coast_side": {
+    "water": 503,
+    "land": 27
+  },
+  "sigma_missing_local_window_edge": 0,
+  "height_by_mask": {
+    "0": {
+      "n": 4,
+      "min_m": 3.5,
+      "p10_m": 3.74,
+      "median_m": 5.15,
+      "p90_m": 8.590000000000002,
+      "max_m": 9.700000000000001,
+      "fraction_abs_le_5_m": 0.5
+    },
+    "1": {
+      "n": 3506,
+      "min_m": 1.1,
+      "p10_m": 4.6000000000000005,
+      "median_m": 7.6000000000000005,
+      "p90_m": 13.0,
+      "max_m": 19.8,
+      "fraction_abs_le_5_m": 0.16799771819737594
+    },
+    "2": {
+      "n": 714,
+      "min_m": 0.0,
+      "p10_m": 0.0,
+      "median_m": 0.0,
+      "p90_m": 2.9700000000000046,
+      "max_m": 7.5,
+      "fraction_abs_le_5_m": 0.9747899159663865
+    }
+  },
+  "height_by_coast_side": {
+    "land": {
+      "n": 3674,
+      "min_m": 0.0,
+      "p10_m": 4.3,
+      "median_m": 7.4,
+      "p90_m": 12.9,
+      "max_m": 19.8,
+      "fraction_abs_le_5_m": 0.20386499727817092
+    },
+    "water": {
+      "n": 550,
+      "min_m": 0.0,
+      "p10_m": 0.0,
+      "median_m": 0.0,
+      "p90_m": 0.0,
+      "max_m": 6.0,
+      "fraction_abs_le_5_m": 0.9781818181818182
+    }
+  },
+  "interpretation": "HYPOTHESIS: abs(height)<=5 m is a diagnostic interval, not a sea-level datum accuracy or validation criterion. GEDTM water predictions may be masked/filled; height alone cannot establish a coastline.",
+  "tile_boundary": "NOT CHECKED: global COG internal tiling is storage layout, no authoritative GEDTM processing-tile boundary data supplied",
+  "sources": {
+    "archive_sha256": "fed7cc6858ba011281eee7e7e1828b98ddfbb86eca97ee16b43d816328dd3452",
+    "gedtm_metadata": "D:\\Drone_Sim_Sionna\\scenarios\\output\\palu_terrain_sources_20261117\\layer_metadata_20261118.json",
+    "coast": "EMSR317 original 07 v3 hydrography_l BA010-Coastline",
+    "building_source": "OSM G1 features.parquet, full selected objects only"
+  }
+}

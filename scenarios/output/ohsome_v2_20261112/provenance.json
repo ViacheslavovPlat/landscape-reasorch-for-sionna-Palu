@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-12",
+  "sources": [
+    "https://docs.ohsome.org/ohsome-api/v2/reference/api.html",
+    "https://docs.ohsome.org/ohsome-api/v2/reference/aoi.html",
+    "https://docs.ohsome.org/ohsome-api/v2/reference/time.html",
+    "https://docs.ohsome.org/ohsome-api/v2/reference/data_model.html",
+    "https://docs.ohsome.org/ohsome-api/v2/how-to-guides/extraction-geopandas.html",
+    "https://docs.ohsome.org/ohsome-api/stable/faq.html"
+  ],
+  "files": {
+    "ohsome_v2.py": "e44de637b073466218e52f00db3c152989a82797da2eb24441ad0f1b0be1a6b4",
+    "propose_inland_window.py": "138b53b51248d1d9da2ac8d37254f04bc126717fa563456ddc1143317a019ed0",
+    "diagnose_palu_osm.py": "c6f61b23cb4023d8c67bc19c8c37471020a48465bc28445a834fbb6bbb3b98ff"
+  },
+  "new_package": "pyarrow==26.0.1",
+  "live_authenticated_requests": 0,
+  "API_key_value_recorded": false
+}

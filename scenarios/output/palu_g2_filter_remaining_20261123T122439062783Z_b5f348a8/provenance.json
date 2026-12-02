@@ -1,0 +1,99 @@
+{
+  "requests": [
+    {
+      "kind": "validate",
+      "name": "forest",
+      "started": "2026-11-23T12:24:39.063783+00:00",
+      "http_status": 200,
+      "quota": {
+        "x-ratelimit-limit": "0",
+        "x-ratelimit-remaining": "0",
+        "x-ratelimit-reset": "0"
+      },
+      "response": null,
+      "status": "ok"
+    },
+    {
+      "kind": "validate",
+      "name": "water_lines",
+      "started": "2026-11-23T12:24:44.551387+00:00",
+      "http_status": 200,
+      "quota": {
+        "x-ratelimit-limit": "0",
+        "x-ratelimit-remaining": "0",
+        "x-ratelimit-reset": "0"
+      },
+      "response": null,
+      "status": "ok"
+    },
+    {
+      "kind": "validate",
+      "name": "water_polygons",
+      "started": "2026-11-23T12:24:49.970348+00:00",
+      "http_status": 200,
+      "quota": {
+        "x-ratelimit-limit": "0",
+        "x-ratelimit-remaining": "0",
+        "x-ratelimit-reset": "0"
+      },
+      "response": null,
+      "status": "ok"
+    },
+    {
+      "kind": "count",
+      "name": "landuse",
+      "started": "2026-11-23T12:24:55.300293+00:00",
+      "http_status": 200,
+      "quota": {
+        "x-ratelimit-limit": "250",
+        "x-ratelimit-remaining": "245",
+        "x-ratelimit-reset": "1795521671"
+      },
+      "response": {
+        "apiVersion": "2.1.1",
+        "attribution": {
+          "url": "https://ohsome.org/copyrights",
+          "text": "© OpenStreetMap contributors"
+        },
+        "result": {
+          "timestamp": [
+            "2018-09-27T23:59:59Z"
+          ],
+          "value": [
+            2
+          ]
+        }
+      },
+      "status": "ok"
+    },
+    {
+      "kind": "count",
+      "name": "natural",
+      "started": "2026-11-23T12:25:00.904580+00:00",
+      "http_status": 200,
+      "quota": {
+        "x-ratelimit-limit": "250",
+        "x-ratelimit-remaining": "244",
+        "x-ratelimit-reset": "1795521671"
+      },
+      "response": {
+        "apiVersion": "2.1.1",
+        "attribution": {
+          "url": "https://ohsome.org/copyrights",
+          "text": "© OpenStreetMap contributors"
+        },
+        "result": {
+          "timestamp": [
+            "2018-09-27T23:59:59Z"
+          ],
+          "value": [
+            2
+          ]
+        }
+      },
+      "status": "ok"
+    }
+  ],
+  "status": "PASS",
+  "finished": "2026-11-23T12:25:06.364355+00:00"
+}

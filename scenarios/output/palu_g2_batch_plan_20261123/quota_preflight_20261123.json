@@ -1,0 +1,10 @@
+{
+  "endpoint": "https://api.heigit.org/ohsome-api/v2/health",
+  "key_present": true,
+  "utc": "2026-11-23T11:44:56.773343+00:00",
+  "status": "insufficient_or_unconfirmed",
+  "http_status": 200,
+  "quota_remaining": "0",
+  "quota_reset": "0",
+  "quota_limit": "0"
+}

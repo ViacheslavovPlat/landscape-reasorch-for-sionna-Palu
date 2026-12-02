@@ -1,0 +1,11 @@
+{
+  "status": "FAIL",
+  "date_utc": "2018-09-27T23:59:59Z",
+  "started_utc": "2026-11-17T22:16:29.197581+00:00",
+  "api_base": "https://api.heigit.org/ohsome-api/v2",
+  "requests": [],
+  "key_present": false,
+  "explanation": "OSM database snapshot, not proof of pre-disaster physical condition",
+  "error": "RuntimeError: OHSOME_API_KEY отсутствует; запросы не отправлены",
+  "finished_utc": "2026-11-17T22:16:29.197581+00:00"
+}

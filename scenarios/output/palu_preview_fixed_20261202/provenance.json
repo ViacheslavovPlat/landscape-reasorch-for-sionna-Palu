@@ -1,0 +1,17 @@
+{
+  "status": "DIAGNOSTIC PREVIEW; G2 FAIL; not G3; no ray tracing; no scene mesh; no water or land mask",
+  "building_count_intersecting_C3": 1546,
+  "display": "2D contours clipped only for map display; 3D panel terrain only; buildings have no displayed heights; all raw GEDTM cells including class 2, no physical ocean implied",
+  "C3_center_UTM50S_m": [
+    817500,
+    9901500
+  ],
+  "scene_width_m": 1000,
+  "height_scale": 0.1,
+  "height_offset": 0.0,
+  "source_sha256": {
+    "output\\palu_C3_G1_20261117T221704875389Z_90c0d654\\features.parquet": "66bbc3a0a61ca779ba41cd1200a366d3c95a5ea687be3883492686313c64ace8",
+    "output\\palu_terrain_sources_20261117\\gedtm30_window.tif": "5f5f4b506f2c728eadf3df1782b0968c25ba89e45c424f5fcba6e622a06dfab6"
+  },
+  "preview_sha256": "ce24fbab2ac35ccee6ebe15d5ef629803e6ffec8e0aedbb326fb91cb471aa523"
+}

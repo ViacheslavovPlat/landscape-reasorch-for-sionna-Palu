@@ -1,0 +1,496 @@
+{
+  "status": "PASS",
+  "spec_path": "D:\\Drone_Sim_Sionna\\scenarios\\output\\palu_g2_batch_plan_20261123\\osm_batch_spec.json",
+  "spec_sha256": "79dce0efa1ea7c38ed21bc87682d8bbc564bf7e7999bc4873de3464144dbf612",
+  "started_utc": "2026-11-23T12:01:03.491038+00:00",
+  "quota_before": {
+    "source": "user-provided HeiGIT dashboard 2026-11-23",
+    "extraction_remaining": 250,
+    "stats_remaining": 250,
+    "per_minute_each": 15
+  },
+  "requests": [
+    {
+      "name": "buildings_extraction",
+      "endpoint": "https://api.heigit.org/ohsome-api/v2/extraction/features.parquet",
+      "body": {
+        "aoi": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                119.86053315181486,
+                -0.8981743122799092
+              ],
+              [
+                119.86052061046922,
+                -0.881909615527664
+              ],
+              [
+                119.84436274092,
+                -0.8819220892731984
+              ],
+              [
+                119.8443752116585,
+                -0.8981870161094604
+              ],
+              [
+                119.86053315181486,
+                -0.8981743122799092
+              ]
+            ]
+          ]
+        },
+        "time": "2018-09-27T23:59:59Z",
+        "filter": "building=* and building!=no and geometry:polygon",
+        "clip": true
+      },
+      "started_utc": "2026-11-23T12:01:03.491542+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "quota_headers": {
+        "x-ratelimit-limit": "250",
+        "x-ratelimit-remaining": "249",
+        "x-ratelimit-reset": "1795521665"
+      },
+      "clipped_true": 122,
+      "sha256": "69a5768bf8d3dd67584cbc2005f684aeb8d0a9b08c1528ac7d609f9f36113073",
+      "file": "buildings_extraction.parquet",
+      "object_count": 4445,
+      "finished_utc": "2026-11-23T12:01:04.583742+00:00"
+    },
+    {
+      "name": "buildings_count",
+      "endpoint": "https://api.heigit.org/ohsome-api/v2/stats/features/count.json",
+      "body": {
+        "aoi": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                119.86053315181486,
+                -0.8981743122799092
+              ],
+              [
+                119.86052061046922,
+                -0.881909615527664
+              ],
+              [
+                119.84436274092,
+                -0.8819220892731984
+              ],
+              [
+                119.8443752116585,
+                -0.8981870161094604
+              ],
+              [
+                119.86053315181486,
+                -0.8981743122799092
+              ]
+            ]
+          ]
+        },
+        "time": "2018-09-27T23:59:59Z",
+        "filter": "building=* and building!=no and geometry:polygon"
+      },
+      "started_utc": "2026-11-23T12:01:09.584632+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "quota_headers": {
+        "x-ratelimit-limit": "250",
+        "x-ratelimit-remaining": "249",
+        "x-ratelimit-reset": "1795521671"
+      },
+      "sha256": "09310c54fc584efd408745c0a930a650af53494f6ebf854fd8a962afd9488603",
+      "file": "buildings_count.json",
+      "object_count": 4445,
+      "finished_utc": "2026-11-23T12:01:10.504666+00:00"
+    },
+    {
+      "name": "forest_extraction",
+      "endpoint": "https://api.heigit.org/ohsome-api/v2/extraction/features.parquet",
+      "body": {
+        "aoi": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                119.86053315181486,
+                -0.8981743122799092
+              ],
+              [
+                119.86052061046922,
+                -0.881909615527664
+              ],
+              [
+                119.84436274092,
+                -0.8819220892731984
+              ],
+              [
+                119.8443752116585,
+                -0.8981870161094604
+              ],
+              [
+                119.86053315181486,
+                -0.8981743122799092
+              ]
+            ]
+          ]
+        },
+        "time": "2018-09-27T23:59:59Z",
+        "filter": "(natural=wood or landuse=forest) and geometry:polygon",
+        "clip": true
+      },
+      "started_utc": "2026-11-23T12:01:15.506569+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "quota_headers": {
+        "x-ratelimit-limit": "250",
+        "x-ratelimit-remaining": "248",
+        "x-ratelimit-reset": "1795521665"
+      },
+      "clipped_true": 0,
+      "sha256": "b78d9cf7f865654fdd67dae139d553b70151186b32834834efc12125c06d3491",
+      "file": "forest_extraction.parquet",
+      "object_count": 0,
+      "finished_utc": "2026-11-23T12:01:15.950705+00:00"
+    },
+    {
+      "name": "forest_count",
+      "endpoint": "https://api.heigit.org/ohsome-api/v2/stats/features/count.json",
+      "body": {
+        "aoi": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                119.86053315181486,
+                -0.8981743122799092
+              ],
+              [
+                119.86052061046922,
+                -0.881909615527664
+              ],
+              [
+                119.84436274092,
+                -0.8819220892731984
+              ],
+              [
+                119.8443752116585,
+                -0.8981870161094604
+              ],
+              [
+                119.86053315181486,
+                -0.8981743122799092
+              ]
+            ]
+          ]
+        },
+        "time": "2018-09-27T23:59:59Z",
+        "filter": "(natural=wood or landuse=forest) and geometry:polygon"
+      },
+      "started_utc": "2026-11-23T12:01:20.951660+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "quota_headers": {
+        "x-ratelimit-limit": "250",
+        "x-ratelimit-remaining": "248",
+        "x-ratelimit-reset": "1795521671"
+      },
+      "sha256": "19415e37671e5e0c2fbc0d78be064e6431eb87781ce9b1ef1a50c5426ab55f01",
+      "file": "forest_count.json",
+      "object_count": 0,
+      "finished_utc": "2026-11-23T12:01:21.457606+00:00"
+    },
+    {
+      "name": "water_lines_extraction",
+      "endpoint": "https://api.heigit.org/ohsome-api/v2/extraction/features.parquet",
+      "body": {
+        "aoi": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                119.86053315181486,
+                -0.8981743122799092
+              ],
+              [
+                119.86052061046922,
+                -0.881909615527664
+              ],
+              [
+                119.84436274092,
+                -0.8819220892731984
+              ],
+              [
+                119.8443752116585,
+                -0.8981870161094604
+              ],
+              [
+                119.86053315181486,
+                -0.8981743122799092
+              ]
+            ]
+          ]
+        },
+        "time": "2018-09-27T23:59:59Z",
+        "filter": "waterway in (river,canal,drain) and geometry:line",
+        "clip": true
+      },
+      "started_utc": "2026-11-23T12:01:26.458394+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "quota_headers": {
+        "x-ratelimit-limit": "250",
+        "x-ratelimit-remaining": "247",
+        "x-ratelimit-reset": "1795521665"
+      },
+      "clipped_true": 1,
+      "sha256": "518ff8846301ba05af8cf02f5a597a974134dceb9882ee75c017177a0d6d8fa7",
+      "file": "water_lines_extraction.parquet",
+      "object_count": 1,
+      "finished_utc": "2026-11-23T12:01:26.919161+00:00"
+    },
+    {
+      "name": "water_lines_count",
+      "endpoint": "https://api.heigit.org/ohsome-api/v2/stats/features/count.json",
+      "body": {
+        "aoi": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                119.86053315181486,
+                -0.8981743122799092
+              ],
+              [
+                119.86052061046922,
+                -0.881909615527664
+              ],
+              [
+                119.84436274092,
+                -0.8819220892731984
+              ],
+              [
+                119.8443752116585,
+                -0.8981870161094604
+              ],
+              [
+                119.86053315181486,
+                -0.8981743122799092
+              ]
+            ]
+          ]
+        },
+        "time": "2018-09-27T23:59:59Z",
+        "filter": "waterway in (river,canal,drain) and geometry:line"
+      },
+      "started_utc": "2026-11-23T12:01:31.921081+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "quota_headers": {
+        "x-ratelimit-limit": "250",
+        "x-ratelimit-remaining": "247",
+        "x-ratelimit-reset": "1795521671"
+      },
+      "sha256": "4ee013221519698c3d944dde1cf3f48ad34747af7f9847d0eb3eb5a41ddfe3a2",
+      "file": "water_lines_count.json",
+      "object_count": 1,
+      "finished_utc": "2026-11-23T12:01:32.407686+00:00"
+    },
+    {
+      "name": "water_polygons_extraction",
+      "endpoint": "https://api.heigit.org/ohsome-api/v2/extraction/features.parquet",
+      "body": {
+        "aoi": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                119.86053315181486,
+                -0.8981743122799092
+              ],
+              [
+                119.86052061046922,
+                -0.881909615527664
+              ],
+              [
+                119.84436274092,
+                -0.8819220892731984
+              ],
+              [
+                119.8443752116585,
+                -0.8981870161094604
+              ],
+              [
+                119.86053315181486,
+                -0.8981743122799092
+              ]
+            ]
+          ]
+        },
+        "time": "2018-09-27T23:59:59Z",
+        "filter": "natural=water and geometry:polygon",
+        "clip": true
+      },
+      "started_utc": "2026-11-23T12:01:37.409119+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "quota_headers": {
+        "x-ratelimit-limit": "250",
+        "x-ratelimit-remaining": "246",
+        "x-ratelimit-reset": "1795521665"
+      },
+      "clipped_true": 0,
+      "sha256": "b78d9cf7f865654fdd67dae139d553b70151186b32834834efc12125c06d3491",
+      "file": "water_polygons_extraction.parquet",
+      "object_count": 0,
+      "finished_utc": "2026-11-23T12:01:37.882357+00:00"
+    },
+    {
+      "name": "water_polygons_count",
+      "endpoint": "https://api.heigit.org/ohsome-api/v2/stats/features/count.json",
+      "body": {
+        "aoi": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                119.86053315181486,
+                -0.8981743122799092
+              ],
+              [
+                119.86052061046922,
+                -0.881909615527664
+              ],
+              [
+                119.84436274092,
+                -0.8819220892731984
+              ],
+              [
+                119.8443752116585,
+                -0.8981870161094604
+              ],
+              [
+                119.86053315181486,
+                -0.8981743122799092
+              ]
+            ]
+          ]
+        },
+        "time": "2018-09-27T23:59:59Z",
+        "filter": "natural=water and geometry:polygon"
+      },
+      "started_utc": "2026-11-23T12:01:42.883659+00:00",
+      "status": "ok",
+      "http_status": 200,
+      "quota_headers": {
+        "x-ratelimit-limit": "250",
+        "x-ratelimit-remaining": "246",
+        "x-ratelimit-reset": "1795521671"
+      },
+      "sha256": "19415e37671e5e0c2fbc0d78be064e6431eb87781ce9b1ef1a50c5426ab55f01",
+      "file": "water_polygons_count.json",
+      "object_count": 0,
+      "finished_utc": "2026-11-23T12:01:43.377683+00:00"
+    }
+  ],
+  "pairs": [
+    {
+      "name": "buildings",
+      "extraction_count": 4445,
+      "stats_count": 4445,
+      "equal": true
+    },
+    {
+      "name": "forest",
+      "extraction_count": 0,
+      "stats_count": 0,
+      "equal": true
+    },
+    {
+      "name": "water_lines",
+      "extraction_count": 1,
+      "stats_count": 1,
+      "equal": true
+    },
+    {
+      "name": "water_polygons",
+      "extraction_count": 0,
+      "stats_count": 0,
+      "equal": true
+    }
+  ],
+  "warning": "Quota can change concurrently; no retries. Stop on any error. Internal output only.",
+  "api_version": "2.1.1",
+  "finished_utc": "2026-11-23T12:01:48.380734+00:00",
+  "quota_after": {
+    "source": "last response per endpoint; dashboard required if missing or ambiguous",
+    "headers_by_request": [
+      {
+        "name": "buildings_extraction",
+        "headers": {
+          "x-ratelimit-limit": "250",
+          "x-ratelimit-remaining": "249",
+          "x-ratelimit-reset": "1795521665"
+        }
+      },
+      {
+        "name": "buildings_count",
+        "headers": {
+          "x-ratelimit-limit": "250",
+          "x-ratelimit-remaining": "249",
+          "x-ratelimit-reset": "1795521671"
+        }
+      },
+      {
+        "name": "forest_extraction",
+        "headers": {
+          "x-ratelimit-limit": "250",
+          "x-ratelimit-remaining": "248",
+          "x-ratelimit-reset": "1795521665"
+        }
+      },
+      {
+        "name": "forest_count",
+        "headers": {
+          "x-ratelimit-limit": "250",
+          "x-ratelimit-remaining": "248",
+          "x-ratelimit-reset": "1795521671"
+        }
+      },
+      {
+        "name": "water_lines_extraction",
+        "headers": {
+          "x-ratelimit-limit": "250",
+          "x-ratelimit-remaining": "247",
+          "x-ratelimit-reset": "1795521665"
+        }
+      },
+      {
+        "name": "water_lines_count",
+        "headers": {
+          "x-ratelimit-limit": "250",
+          "x-ratelimit-remaining": "247",
+          "x-ratelimit-reset": "1795521671"
+        }
+      },
+      {
+        "name": "water_polygons_extraction",
+        "headers": {
+          "x-ratelimit-limit": "250",
+          "x-ratelimit-remaining": "246",
+          "x-ratelimit-reset": "1795521665"
+        }
+      },
+      {
+        "name": "water_polygons_count",
+        "headers": {
+          "x-ratelimit-limit": "250",
+          "x-ratelimit-remaining": "246",
+          "x-ratelimit-reset": "1795521671"
+        }
+      }
+    ]
+  }
+}

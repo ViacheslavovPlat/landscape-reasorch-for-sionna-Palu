@@ -1,0 +1,7 @@
+{
+  "source": "Copernicus 07 v3 hydrography_l BA010-Coastline",
+  "split_part_count": 2,
+  "water_fraction_hypothesis": 0.6551978202131559,
+  "hypothesis": "Northern split polygon treated as water; line is not a labelled water polygon; approximate, date-dependent coast.",
+  "B0_warning": "ГИПОТЕЗА: для прибрежной зоны B0 может быть вероятнее базового B1; сравнительная вероятность не установлена, причина разрушений не утверждается."
+}

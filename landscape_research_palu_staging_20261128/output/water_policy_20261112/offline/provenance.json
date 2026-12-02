@@ -1,0 +1,112 @@
+{
+  "dates": [
+    "2018-09-27T23:59:59Z",
+    "2018-10-10T23:59:59Z",
+    "2018-10-31T23:59:59Z",
+    "2018-12-31T23:59:59Z",
+    "2026-11-12T08:04:32Z"
+  ],
+  "created_at_utc": "2026-11-12T08:04:32.293845+00:00",
+  "candidate_sha256": "d03e2e575ce7407f00ca19156deb3abb09ceb31394d1737792d35c6e88db55aa",
+  "archive_sha256": "fed7cc6858ba011281eee7e7e1828b98ddfbb86eca97ee16b43d816328dd3452",
+  "versions": {
+    "osmnx": "2.1.1",
+    "geopandas": "1.2.0",
+    "shapely": "2.2.0",
+    "requests": "2.34.2"
+  },
+  "osmnx_parser_signature": "(response_jsons: 'Iterable[dict[str, Any]]', polygon: 'Polygon | MultiPolygon', tags: 'dict[str, bool | str | list[str]]') -> 'gpd.GeoDataFrame'",
+  "count_contract": "Count independent OSM way/relation building polygons with positive area intersection, excluding building=no. No undocumented member suppression for either provider. OSM objects are not guaranteed one-to-one physical buildings. Points: original v3 Destroyed and or_src_id=994; boundary included.",
+  "date_contract": "date-only end of day UTC; current instant frozen once; database snapshot is not physical pre-disaster state",
+  "docs": [
+    "https://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_QL",
+    "https://overpass.private.coffee/",
+    "https://docs.ohsome.org/ohsome-api/development/endpoints.html",
+    "https://api.ohsome.org/v1/metadata",
+    "https://docs.ohsome.org/ohsome-api/stable/migration_guide.html"
+  ],
+  "network_policy": {
+    "source_mode": "auto",
+    "timeout_seconds": [
+      30,
+      240
+    ],
+    "pause_seconds": 5,
+    "parallel_requests": false,
+    "ohsome_version": 1,
+    "ohsome_endpoint": "https://api.ohsome.org/v1/elements/geometry"
+  },
+  "script_sha256": {
+    "diagnose_palu_osm.py": "f9923ab5ded3347b635377f9a20b7212cb522eb7372e8a51a614b1fae8bd9a87",
+    "osm_history_http.py": "4f731923a104636b4ba210a188a7e27e09c147e8d4c82429f59dd8f0228e193a",
+    "palu_land_mask.py": "bcd2d5c1154866603bf8e993faea3fea428345349382fbb17a4d333bffdfcbfc"
+  },
+  "land_mask": {
+    "source": "generated BA010-Coastline",
+    "accepted_for_W0": true
+  },
+  "water_policy": {
+    "baseline": "W0",
+    "decision_date": "2026-11-12",
+    "W0": {
+      "status": "ПРИНЯТО",
+      "report_label": "контрольный вариант без водного отражения, не физическое описание моря, не граница покрытия",
+      "water_mesh": false,
+      "ground_over_water": false,
+      "receiver_domain": "land mask only",
+      "coverage_domain": "land mask only, land area reported separately",
+      "ground_domain": "land mask including scene buffer",
+      "implementation_status": "mask available; real scene and radio coverage not yet implemented"
+    },
+    "W1": {
+      "status": "НЕ ВЫПОЛНЕНО",
+      "purpose": "отложенный анализ чувствительности, не реальное покрытие",
+      "source": {
+        "document": "ITU-R P.527-6 (09/2021)",
+        "section": "Annex 1, 5.1.2 Sea water",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.527-6-202109-I%21%21PDF-E.pdf",
+        "verification": "Official indexed section text confirms frequency GHz, temperature degC, salinity g/kg (ppt). Full PDF fetch timed out; full equations/domain to verify before implementation."
+      },
+      "frequency": {
+        "value_Hz": null,
+        "source": "experiment; convert Hz to GHz for method"
+      },
+      "temperature": {
+        "value_degC": null,
+        "range_degC": [
+          20,
+          30
+        ],
+        "status": "ПРЕДПОЛОЖЕНИЕ",
+        "basis": "engineering sensitivity proposal, not Palu measurement or ITU range",
+        "range_accepted": false
+      },
+      "salinity": {
+        "value_g_per_kg": null,
+        "range_g_per_kg": [
+          0,
+          40
+        ],
+        "status": "ПРЕДПОЛОЖЕНИЕ",
+        "basis": "engineering broad sensitivity proposal including freshwater endpoint, not Palu measurement or ITU range",
+        "range_accepted": false,
+        "method_input": "independent S input in g/kg (ppt), not fixed implicitly"
+      },
+      "eps_r": null,
+      "sigma_S_per_m": null,
+      "thickness_m": null,
+      "required_before_implementation": [
+        "Verify full P.527 equations and applicability; calculate and show complex permittivity and eps_r/sigma conversion",
+        "Inspect installed RadioMaterial signature and documentation, eps_r >= 1, sigma constraints and recalculation with changed frequency",
+        "Verify shoreline clipping, surface/slab semantics, electromagnetic versus geometric thickness, normals and overlaps before choosing thickness"
+      ],
+      "limitations": [
+        "гладкая плоскость не описывает волны",
+        "не описывает шероховатость",
+        "не описывает прилив",
+        "не описывает временное затопление",
+        "W1 — чувствительность, не реальное покрытие"
+      ]
+    }
+  }
+}

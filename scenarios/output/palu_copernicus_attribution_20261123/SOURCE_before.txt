@@ -1,0 +1,76 @@
+SOURCE.txt: происхождение данных повреждений, Палу 2018
+Заполнил: <ваше имя>
+Дата заполнения: 2026-11-09
+
+=== Файл 1 ===
+Имя файла: <точное имя архива>
+Название набора: Sulawesi Earthquake 2018, Copernicus Building Damage Classification
+Автор / издатель: Copernicus (через Humanitarian Data Exchange, HDX)
+Страница набора: https://data.humdata.org/dataset/a9455df0-e068-4ef9-8464-90a19586a80d
+Прямая ссылка на файл: <ссылка, по которой скачали, или "кнопка Download на странице набора">
+Дата скачивания: 2026-11-09
+Дата обновления данных (со страницы набора): <скопируйте; по каталогу ожидается 19.10.2018>
+Лицензия (скопировать дословно со страницы набора): <...>
+SHA-256: <результат команды ниже>
+Размер файла: <в МБ>
+Изменения после скачивания: нет (архив не распаковывался и не редактировался)
+Оговорки: оценка по спутниковым снимкам после события, в поле не проверена (подтвердите по странице набора)
+
+=== Файл 2 === (повторите блок для каждого файла: контуры зон анализа, гекс-сетка, UNOSAT и т. д.)
+
+=== Проверенные локально сведения инспекции 2026-11-09 ===
+Исходный шаблон выше сохранён; его незаполненные поля не являются фактами.
+
+Архив: C:\Users\platv\Downloads\sulaffdbldgpys1copernicusdamageddestroyedhexgrid.zip
+Размер: 8359 байт
+SHA-256: 644bc75eaebcd4572457988146e5b887b0fa545d25cdfffb1f0ac1e3d7dba6a1
+Распаковано: D:\Drone_Sim_Sionna\scenarios\data\palu\damage\sulaffdbldgpys1copernicusdamageddestroyedhexgrid
+
+Архив: C:\Users\platv\Downloads\sulaffdbldgpts1copernicusdamagedbuilding.zip
+Размер: 2377766 байт
+SHA-256: 5c7af0731effba92542772250e87b18a745437aaf76869850db74eaf876d09a9
+Распаковано: D:\Drone_Sim_Sionna\scenarios\data\palu\damage\sulaffdbldgpts1copernicusdamagedbuilding
+
+Архивы в Downloads не изменены. Распакованные компоненты побайтово сверены с архивами.
+Фактический URL скачивания, лицензия и дата обновления каталога не установлены этой локальной инспекцией.
+Отдельный слой зон анализа в двух архивах отсутствует.
+
+
+PALU 07 source policy 2026-11-10: primary original v3; HDX v1 cross-check only and separate or_src_id=994 OSM test pool. No version merging. Original 9457 versus HDX 47175 records; 1 original point without exact coordinate match, 7 coordinate pairs with different damage_gra. image_footprint code 3 absent from v3 SOURCE; unresolved. User removed None-presence filter. Candidate ranking is a review proposal, not final site selection.
+
+
+PALU 07 source policy 2026-11-10: primary original v3; HDX v1 cross-check only and separate or_src_id=994 OSM test pool. No version merging. Original 9457 versus HDX 47175 records; 1 original point without exact coordinate match, 7 coordinate pairs with different damage_gra. image_footprint code 3 absent from v3 SOURCE; unresolved. User removed None-presence filter. Candidate ranking is a review proposal, not final site selection.
+
+Accepted damage-data stage. B0/B1/B2 replace only matched Destroyed from original v3. Other buildings remain as A; absent mark = status not established. B is a lower-destruction modelling estimate, not a proven radio-loss bound. Coastal B0 preference is HYPOTHESIS, not an established cause/probability.
+
+Accepted damage-data stage. B0/B1/B2 replace only matched Destroyed from original v3. Other buildings remain as A; absent mark = status not established. B is a lower-destruction modelling estimate, not a proven radio-loss bound. Coastal B0 preference is HYPOTHESIS, not an established cause/probability.
+
+2026-11-11 Coast/land-mask extension: original EMSR317 07 PALU v3 hydrography_l, BA010-Coastline. AOI is split by coastline; component containing a point in the northern C2 part is treated as water: HYPOTHESIS, not measured water extent. C1/C2/C3 land km2 = 0.9918890792 / 0.3448021798 / 1.0. Destroyed marks on assumed land = 65 / 237 / 86. Mask not automatically accepted for radio metrics; no water material chosen. See output/osm_diagnostics_20261111T105657405028Z/coast.json and land_mask_proposed.geojson. OSM fallback uses ohsome v1; date coverage checked against live metadata; original raw attribution retained.
+
+Accepted damage-data stage. B0/B1/B2 replace only matched Destroyed from original v3. Other buildings remain as A; absent mark = status not established. B is a lower-destruction modelling estimate, not a proven radio-loss bound. Coastal B0 preference is HYPOTHESIS, not an established cause/probability.
+Coast/land mask: original 07 PALU v3 hydrography_l, BA010-Coastline. Northern C2-connected AOI component = water is HYPOTHESIS, not a labelled water polygon; see D:\Drone_Sim_Sionna\scenarios\output\osm_diagnostics_20261112T075706036521Z\coast.json. Mask not accepted automatically. No water material selected. OSM fallback: ohsome v1 elements/geometry, OSM/ODbL attribution retained in raw responses; dataset coverage is checked via metadata, not a completeness guarantee.
+
+2026-11-12 USER DECISION: W0. контрольный вариант без водного отражения, не физическое описание моря, не граница покрытия. No water mesh or ground replacing water. Land mask BA010-Coastline accepted for receiver/coverage domain; side remains HYPOTHESIS. W1 NOT IMPLEMENTED: P.527-6 Annex 1 section 5.1.2 inputs frequency GHz, T degC, salinity S g/kg (ppt). Proposed sensitivity ranges T 20..30 degC and S 0..40 g/kg are ASSUMPTIONS, not measurements; eps_r, sigma, thickness unset.
+
+Accepted damage-data stage. B0/B1/B2 replace only matched Destroyed from original v3. Other buildings remain as A; absent mark = status not established. B is a lower-destruction modelling estimate, not a proven radio-loss bound. Coastal B0 preference is HYPOTHESIS, not an established cause/probability.
+Coast/land mask: original 07 PALU v3 hydrography_l, BA010-Coastline. Northern C2-connected AOI component = water is HYPOTHESIS, not a labelled water polygon; see scenarios\output\water_policy_20261112\offline\coast.json. Mask acceptance follows water_policy in provenance; W1 not implemented. OSM fallback: ohsome v1 elements/geometry, OSM/ODbL attribution retained in raw responses; dataset coverage is checked via metadata, not a completeness guarantee.
+
+Accepted damage-data stage. B0/B1/B2 replace only matched Destroyed from original v3. Other buildings remain as A; absent mark = status not established. B is a lower-destruction modelling estimate, not a proven radio-loss bound. Coastal B0 preference is HYPOTHESIS, not an established cause/probability.
+Coast/land mask: original 07 PALU v3 hydrography_l, BA010-Coastline. Northern C2-connected AOI component = water is HYPOTHESIS, not a labelled water polygon; see scenarios\output\ohsome_v2_20261112\offline\coast.json. Mask acceptance follows water_policy in provenance; W1 not implemented. OSM fallback: ohsome v1 elements/geometry, OSM/ODbL attribution retained in raw responses; dataset coverage is checked via metadata, not a completeness guarantee.
+
+2026-11-12: ohsome v2 adapter prepared from official v2 extraction/AOI/time/model documentation. API key environment-only OHSOME_API_KEY, no key logs. No live authenticated extraction tested yet. C2 south translation 575 m is PROPOSAL only; land 90.4995% (HYPOTHESIS), 195 Destroyed original v3, no OSM matching. Current OSM authorised for debugging only: не довоенное состояние; excluded from conclusions.
+
+Accepted damage-data stage. B0/B1/B2 replace only matched Destroyed from original v3. Other buildings remain as A; absent mark = status not established. B is a lower-destruction modelling estimate, not a proven radio-loss bound. Coastal B0 preference is HYPOTHESIS, not an established cause/probability.
+Coast/land mask: original 07 PALU v3 hydrography_l, BA010-Coastline. Northern C2-connected AOI component = water is HYPOTHESIS, not a labelled water polygon; see D:\Drone_Sim_Sionna\scenarios\output\osm_diagnostics_20261112T082608346531Z\coast.json. Mask acceptance follows water_policy in provenance; W1 not implemented. OSM fallback: ohsome v1 elements/geometry, OSM/ODbL attribution retained in raw responses; dataset coverage is checked via metadata, not a completeness guarantee.
+
+Accepted damage-data stage. B0/B1/B2 replace only matched Destroyed from original v3. Other buildings remain as A; absent mark = status not established. B is a lower-destruction modelling estimate, not a proven radio-loss bound. Coastal B0 preference is HYPOTHESIS, not an established cause/probability.
+Coast/land mask: original 07 PALU v3 hydrography_l, BA010-Coastline. Northern C2-connected AOI component = water is HYPOTHESIS, not a labelled water polygon; see D:\Drone_Sim_Sionna\scenarios\output\osm_diagnostics_20261112T082715472481Z\coast.json. Mask acceptance follows water_policy in provenance; W1 not implemented. OSM fallback: ohsome v1 elements/geometry, OSM/ODbL attribution retained in raw responses; dataset coverage is checked via metadata, not a completeness guarantee.
+
+G2 stage A — checked 2026-11-23 UTC.
+GEDTM30 v1.1: association to Zenodo record from filenames, not TIFF version tag. Ho et al. (2025), PeerJ 13:e19673, https://doi.org/10.7717/peerj.19673; data citation CC BY 4.0: https://zenodo.org/records/15689805 and https://creativecommons.org/licenses/by/4.0/ ; output windows are modified. Record warns Use for testing purposes only.
+Copernicus DEM GLO-30 source: exact clauses 6(a), 6(b), 6(c) are in the already preserved local original license.pdf pages 2, at scenarios/output/palu_C3_G2_20261117/license.pdf, SHA-256 9cd37d37ea654bbcaf0a2e059e6a3a5b5f76072824d8dd860ccf274ada8951bd; official URL https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf ; distinguish original and modified attribution and no-liability statement.
+JAXA official generic example: Credit: XXXX (JAXA), https://earth.jaxa.jp/policy/ ; product-specific AW3D30 exact credit requirement for this particular input not yet verified; do not substitute other JAXA product licence.
+OSM: © OpenStreetMap contributors; https://ohsome.org/copyrights ; ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/ ; database vs produced-work obligations need review for actual distribution.
+EMSR317 v3 vector package: official citation guidance https://mapping.emergency.copernicus.eu/about/citation-guidelines/ and package SOURCE source issue code 3 remains unresolved; precise redistribution and constituent imagery rights for this vector package NOT VERIFIED, do not infer solely from availability or generic map citation.
+JRC Global Surface Water occurrence v1.4 1984–2021: https://global-surface-water.appspot.com/download ; downloaded window is a modified crop; official page flags v1.4 deprecated and occurrence consistency issues; v1.5 corrected. Describes observation frequency, not water state on 2018-09-28. Dataset free under Copernicus, attribution per source page.
+GEDTM30 v1.1 mask class 2: release authors report JRC GSW used to construct reference water mask https://github.com/openlandmap/GEDTM30/releases/tag/v1.1 ; specific JRC version/year used for this layer NOT VERIFIED. Consequently JRC is not an independent validation of GEDTM water class.

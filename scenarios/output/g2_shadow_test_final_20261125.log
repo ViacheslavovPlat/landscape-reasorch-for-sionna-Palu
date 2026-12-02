@@ -1,0 +1,12 @@
+jitc_llvm_init(): LLVM API initialization failed ..
+Traceback (most recent call last):
+  File "D:\Drone_Sim_Sionna\scenarios\scripts\g2_shadow_test.py", line 17, in <module>
+    save('api.json',{'solver':str(inspect.signature(rt.PathSolver.__call__)),'cir':str(inspect.signature(rt.Paths.cir)),'cir_documentation':inspect.getdoc(rt.Paths.cir),'backend':mi.variant(),'versions':{x:md.version(x) for x in ['sionna-rt','mitsuba','drjit']}});rows=[]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Drone_Sim_Sionna\scenarios\scripts\g2_shadow_test.py", line 8, in save
+    with (O/n).open('x',encoding='utf8') as f:json.dump(x,f,indent=2)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileExistsError: [Errno 17] File exists: 'D:\\Drone_Sim_Sionna\\scenarios\\output\\g2_shadow_test_20261125\\api.json'

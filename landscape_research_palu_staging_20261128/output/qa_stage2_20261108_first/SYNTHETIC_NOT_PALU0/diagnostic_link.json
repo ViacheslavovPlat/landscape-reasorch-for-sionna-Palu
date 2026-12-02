@@ -1,0 +1,14 @@
+{
+  "tx_m": [
+    -125,
+    0,
+    17.0
+  ],
+  "rx_m": [
+    125,
+    0,
+    17.0
+  ],
+  "valid_paths": 1,
+  "note": "Diagnostic link only; zero paths is reported honestly, not silently replaced"
+}

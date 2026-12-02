@@ -1,0 +1,1 @@
+{"apiVersion":"2.1.1","attribution":{"url":"https://ohsome.org/copyrights","text":"© OpenStreetMap contributors"},"temporalExtent":{"start":"2007-10-08T00:00:00Z","end":"2026-11-17T22:10:48Z"}}

@@ -1,0 +1,18 @@
+{
+  "osmnx": {
+    "version": "2.1.1",
+    "location": "D:\\Drone_Sim_Sionna\\.venv\\Lib\\site-packages\\osmnx\\__init__.py"
+  },
+  "geopandas": {
+    "version": "1.2.0",
+    "location": "D:\\Drone_Sim_Sionna\\.venv\\Lib\\site-packages\\geopandas\\__init__.py"
+  },
+  "shapely": {
+    "version": "2.2.0",
+    "location": "D:\\Drone_Sim_Sionna\\.venv\\Lib\\site-packages\\shapely\\__init__.py"
+  },
+  "trimesh": {
+    "version": "5.2.0",
+    "location": "D:\\Drone_Sim_Sionna\\.venv\\Lib\\site-packages\\trimesh\\__init__.py"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "domain_pixels": 4224,
+  "raster_excluded": 2451,
+  "exact_distance_le_10": 2451,
+  "mismatches": 0,
+  "mismatch_details": [],
+  "sensitive_pixels_9_5_to_10_5_m": 99,
+  "sensitive_other_masks_eligible": 66,
+  "candidate_count_by_buffer_m": {
+    "9.5": 674,
+    "10": 645,
+    "10.5": 608
+  },
+  "distance_boundary": "UTM distance to complete footprint; raster buffer is polygonal approximation and is reprojected",
+  "slope_tests": [
+    {
+      "angle_deg": 0,
+      "median_deg": 0.0,
+      "max_error_deg": 0.0
+    },
+    {
+      "angle_deg": 10,
+      "median_deg": 9.999999999999998,
+      "max_error_deg": 4.618527782440651e-14
+    },
+    {
+      "angle_deg": 20,
+      "median_deg": 20.0,
+      "max_error_deg": 1.3855583347321954e-13
+    }
+  ],
+  "slope_expression": "np.degrees(np.arctan(np.hypot(gx, gy)))",
+  "ring_total": 167,
+  "ring_incomplete_window": 0,
+  "median_all": -3.3000000000000003,
+  "median_complete": -3.3000000000000003,
+  "distances_nonoverlap": {
+    "le_30": 48,
+    "gt30_le100": 46,
+    "gt100_le500": 18,
+    "gt500": 55,
+    "within500": 112
+  }
+}

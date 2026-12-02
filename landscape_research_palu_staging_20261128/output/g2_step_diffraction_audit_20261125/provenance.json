@@ -1,0 +1,22 @@
+{
+  "input_sha256": {
+    "D:\\Drone_Sim_Sionna\\scenarios\\output\\g2_shadow_test_final_20261125\\b_-5_11_3.5e+09_ground.ply": "4bfedc705640c27d9beedda7c56f3d76ff406e596960b8feecfc0d0bfb72e556",
+    "D:\\Drone_Sim_Sionna\\scenarios\\output\\g2_shadow_test_final_20261125\\b_-5_11_3.5e+09_building.ply": "ebc7ea5ae2c37044a07df2c67a223e835ae1c2894baaec4adde69fa795ed3e48",
+    "D:\\Drone_Sim_Sionna\\scenarios\\output\\g2_shadow_test_final_20261125\\b_-3_11_3.5e+09_ground.ply": "32d2d0de6bbc174ccd1478c12c81bd62a8f6efa21c6c5a178cd30128f5b89694",
+    "D:\\Drone_Sim_Sionna\\scenarios\\output\\g2_shadow_test_final_20261125\\b_-3_11_3.5e+09_building.ply": "ebc7ea5ae2c37044a07df2c67a223e835ae1c2894baaec4adde69fa795ed3e48",
+    "D:\\Drone_Sim_Sionna\\scenarios\\output\\g2_shadow_test_final_20261125\\b_-1_11_3.5e+09_ground.ply": "20e29bd16ab6a47750f2dd58dd1e7ae6b3c7600dc94151f49d65fe3af70cf997",
+    "D:\\Drone_Sim_Sionna\\scenarios\\output\\g2_shadow_test_final_20261125\\b_-1_11_3.5e+09_building.ply": "ebc7ea5ae2c37044a07df2c67a223e835ae1c2894baaec4adde69fa795ed3e48",
+    "D:\\Drone_Sim_Sionna\\scenarios\\output\\g2_shadow_test_final_20261125\\b_0_11_3.5e+09_ground.ply": "5891b9d74b87a16f53c1f2f8e5ef4a8dd4dd19d65e03ce947b51fb9539cfab57",
+    "D:\\Drone_Sim_Sionna\\scenarios\\output\\g2_shadow_test_final_20261125\\b_0_11_3.5e+09_building.ply": "ebc7ea5ae2c37044a07df2c67a223e835ae1c2894baaec4adde69fa795ed3e48",
+    "D:\\Drone_Sim_Sionna\\scenarios\\output\\g2_shadow_test_final_20261125\\b_1_11_3.5e+09_ground.ply": "8909f55ec0a8a1f9bf979308ee444352ef273db77018194aef98f548c5f39884",
+    "D:\\Drone_Sim_Sionna\\scenarios\\output\\g2_shadow_test_final_20261125\\b_1_11_3.5e+09_building.ply": "ebc7ea5ae2c37044a07df2c67a223e835ae1c2894baaec4adde69fa795ed3e48",
+    "D:\\Drone_Sim_Sionna\\scenarios\\output\\g2_shadow_test_final_20261125\\b_3_11_3.5e+09_ground.ply": "67971b6ca8d8ea50c3a89b316e2c7fe9538f6f1962c1d7ac973bc639700cd6d3",
+    "D:\\Drone_Sim_Sionna\\scenarios\\output\\g2_shadow_test_final_20261125\\b_3_11_3.5e+09_building.ply": "ebc7ea5ae2c37044a07df2c67a223e835ae1c2894baaec4adde69fa795ed3e48",
+    "D:\\Drone_Sim_Sionna\\scenarios\\output\\g2_shadow_test_final_20261125\\b_5_11_3.5e+09_ground.ply": "35cb20565d9be36ff9256492af37ecb0d5086a2d44a6e5ef6234964fc173789a",
+    "D:\\Drone_Sim_Sionna\\scenarios\\output\\g2_shadow_test_final_20261125\\b_5_11_3.5e+09_building.ply": "ebc7ea5ae2c37044a07df2c67a223e835ae1c2894baaec4adde69fa795ed3e48"
+  },
+  "script_sha256": "7c83e0a8d069c215b290cf1f6d07791c80cf94cc975f6a2d4513de0399a823b0",
+  "no_overwrite": "mkdir exist_ok=False; exclusive JSON writes",
+  "seed": 11,
+  "samples_per_src": 100000
+}

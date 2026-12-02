@@ -1,0 +1,15 @@
+{
+  "endpoint": "https://overpass.private.coffee/api/interpreter",
+  "probe_node_id": 1,
+  "date": "2018-09-27T23:59:59Z",
+  "docs": {
+    "date_and_metadata": "https://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_QL",
+    "main_server_attic": "https://wiki.openstreetmap.org/wiki/Overpass_API",
+    "alternate_server_attic": "https://overpass.private.coffee/",
+    "changesets": "https://wiki.openstreetmap.org/wiki/API_v0.6"
+  },
+  "note": "Node 1 is only a protocol probe, not a scene coordinate or Palu observation",
+  "status": "not_verified",
+  "error": "ReadTimeout: HTTPSConnectionPool(host='overpass.private.coffee', port=443): Read timed out. (read timeout=45)",
+  "alternative": "https://overpass.private.coffee/api/interpreter"
+}

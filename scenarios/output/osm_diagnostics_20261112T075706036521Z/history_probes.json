@@ -1,0 +1,15 @@
+{
+  "overpass": [
+    {
+      "endpoint": "https://overpass.private.coffee/api/interpreter",
+      "status": "failed",
+      "error": "504 Server Error: Gateway Timeout for url: https://overpass.private.coffee/api/interpreter"
+    },
+    {
+      "endpoint": "https://overpass-api.de/api/interpreter",
+      "status": "failed",
+      "error": "HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by ConnectTimeoutError(<HTTPSConnection(host='overpass-api.de', port=443) at 0x18a6f5a6ff0>, 'Connection to overpass-api.de timed out. (connect timeout=30)'))"
+    }
+  ],
+  "ohsome_metadata_error": null
+}

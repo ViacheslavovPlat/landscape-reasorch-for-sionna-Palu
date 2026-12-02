@@ -1,0 +1,9 @@
+{
+  "scenarios\\output\\palu_g2_sentinel_20180927\\stac.json": "d1b5b4547836da65e0ca7d71e240d08025de4074ade8b09654a857a19b9221ae",
+  "scenarios\\output\\palu_g2_sentinel_20180927\\provenance.json": "30033d71511028c623264c8ea1e619ea06bd4790a414d01ae781be8a491511f7",
+  "scenarios\\output\\palu_g2_sentinel_20180927\\sample_summary.json": "2a44669f49db1752290b9c62797cbfd3b4b3ffe458f13ea77cb55fb432f1a0b4",
+  "scenarios\\output\\palu_g2_sentinel_20180927\\green.tif": "da0c32ddf73d1c06ba00911361b322dab97b1b3b19fb562fe4a6afa95b01711e",
+  "scenarios\\output\\palu_g2_sentinel_20180927\\nir.tif": "1379609e1da6659fa84ec7712509cff68696165229ce893c5a7fedcc3945b0f0",
+  "scenarios\\output\\palu_g2_sentinel_20180927\\scl.tif": "f6ac4ab5863ca8bb3690ccb7b6abea9c76b6395176c06e65e2115a46db67166b",
+  "scenarios\\scripts\\g2_sentinel_candidate.py": "99ac851aa581d116e2d6bf76be79b4215696cff134013c5bd7b6c38a5ee59d98"
+}

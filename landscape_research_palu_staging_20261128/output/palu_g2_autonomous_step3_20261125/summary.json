@@ -1,0 +1,50 @@
+{
+  "status": "PARTIAL, forest absence unverified; buildings FAIL",
+  "mask_pre_sigma": 645,
+  "sigma_missing": 0,
+  "sigma_valid": 645,
+  "sigma_gt5_count": 0,
+  "sigma_gt5_fraction": 0.0,
+  "sigma_limit": 0.2,
+  "overall": {
+    "n": 645,
+    "abs_median_m": 0.6159679412841799,
+    "abs_iqr_m": 0.7894140243530288,
+    "abs_p10_m": 0.0871834945678714,
+    "abs_p90_m": 1.5052198982238767,
+    "signed_median_m": 0.547984313964843,
+    "positive": 502,
+    "negative": 143,
+    "zero": 0
+  },
+  "slope_0_5": {
+    "n": 638,
+    "abs_median_m": 0.6147179126739495,
+    "abs_iqr_m": 0.7907905220985414,
+    "abs_p10_m": 0.08827463150024464,
+    "abs_p90_m": 1.5047930049896237,
+    "signed_median_m": 0.5526972770690914,
+    "positive": 500,
+    "negative": 138,
+    "zero": 0
+  },
+  "slope_5_15": {
+    "n": 7,
+    "abs_median_m": 0.782662582397462,
+    "abs_iqr_m": 0.46490265130996744,
+    "abs_p10_m": 0.28064739227294955,
+    "abs_p90_m": 2.034117393493654,
+    "signed_median_m": -0.6505258560180671,
+    "positive": 2,
+    "negative": 5,
+    "zero": 0
+  },
+  "slope_over15": {
+    "n": 0
+  },
+  "median_limit_m": 2,
+  "mask": "all EMSR land use excluded including unknown, 10m full G1 buffer, GEDTM class2 excluded only for diagnostics, not accepted land map",
+  "caveat": "sigma is ensemble variability, missing excluded; candidate open ground not independently verified",
+  "unit": "metres",
+  "method": "DSM bilinear to GEDTM, median slope approximate gradient"
+}

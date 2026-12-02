@@ -1,0 +1,59 @@
+{
+  "status": "PARTIAL - candidate open, not proved treeless",
+  "domain_pixels": 4224,
+  "steps": [
+    {
+      "name": "OSM buildings + 10m",
+      "before": 4224,
+      "excluded": 2451,
+      "after": 1773
+    },
+    {
+      "name": "GEDTM water class 2 or unknown",
+      "before": 1773,
+      "excluded": 690,
+      "after": 1083
+    },
+    {
+      "name": "EMSR forest 31-Forests",
+      "before": 1083,
+      "excluded": 0,
+      "after": 1083
+    },
+    {
+      "name": "missing GEDTM or sigma",
+      "before": 1083,
+      "excluded": 0,
+      "after": 1083
+    },
+    {
+      "name": "EMSR agricultural",
+      "before": 1083,
+      "excluded": 431,
+      "after": 652
+    },
+    {
+      "name": "EMSR grassland",
+      "before": 652,
+      "excluded": 7,
+      "after": 645
+    },
+    {
+      "name": "EMSR wetland",
+      "before": 645,
+      "excluded": 0,
+      "after": 645
+    },
+    {
+      "name": "EMSR unknown",
+      "before": 645,
+      "excluded": 0,
+      "after": 645
+    }
+  ],
+  "result_candidate_pixels": 645,
+  "prior_645": "full G1 building geometries",
+  "prior_646": "clipped batch building polygons; one pixel differs because 10m buffer beyond scene boundary was lost",
+  "definitions": "C3+B pixel centre; full G1 polygons buffered 10m, water class2 or nodata, EMSR 31-Forests, no height or sigma; separate exclusions agriculture/grass/wetland/unknown; OSM forest count=0 does not prove treeless",
+  "sigma_no_data": "excluded, not zero"
+}

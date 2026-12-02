@@ -1,0 +1,10 @@
+{
+"type": "FeatureCollection",
+"name": "candidates",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "grid_id": "818_9901", "total_records": 1641, "Destroyed": 65, "Damaged": 758, "Possibly damaged": 818, "Destroyed_994": 64, "fraction_994_Destroyed": 0.98461538461538467, "Destroyed_not994": 1, "AOI_fraction": 1.0, "Not_Analysed_fraction": 0.0, "candidate": "C1", "center_lon": 119.86142450714408, "center_lat": -0.89004126264487904 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 119.865916268934072, -0.894555701923106 ], [ 119.865909288445124, -0.885519802051018 ], [ 119.856932756249805, -0.885526782139806 ], [ 119.856939714947274, -0.894562753248216 ], [ 119.865916268934072, -0.894555701923106 ] ] ] } },
+{ "type": "Feature", "properties": { "grid_id": "815_9903", "total_records": 931, "Destroyed": 34, "Damaged": 378, "Possibly damaged": 519, "Destroyed_994": 34, "fraction_994_Destroyed": 1.0, "Destroyed_not994": 0, "AOI_fraction": 1.0, "Not_Analysed_fraction": 0.0, "candidate": "C2", "center_lon": 119.83448089219957, "center_lat": -0.87198991361202138 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 119.838972635177257, -0.876504563433769 ], [ 119.83896586052775, -0.867468449534564 ], [ 119.829989159897536, -0.867475223011379 ], [ 119.829995913195702, -0.876511407478024 ], [ 119.838972635177257, -0.876504563433769 ] ] ] } },
+{ "type": "Feature", "properties": { "grid_id": "816_9901", "total_records": 571, "Destroyed": 0, "Damaged": 145, "Possibly damaged": 426, "Destroyed_994": 0, "fraction_994_Destroyed": null, "Destroyed_not994": 0, "AOI_fraction": 1.0, "Not_Analysed_fraction": 0.0, "candidate": "C3", "center_lon": 119.84347127972315, "center_lat": -0.89005525018627152 }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 119.847963090285319, -0.894569782525854 ], [ 119.847956153380167, -0.885533740403858 ], [ 119.83897948005756, -0.885540676842319 ], [ 119.838986395169528, -0.894576789755156 ], [ 119.847963090285319, -0.894569782525854 ] ] ] } }
+]
+}

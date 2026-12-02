@@ -1,0 +1,15 @@
+.............                                                            [100%]
+============================== warnings summary ===============================
+scenarios/tests/test_fetch_osm.py::test_metric_square_and_axis_order
+scenarios/tests/test_fetch_osm.py::test_offline_pipeline_preserves_tags_reuses_source_and_backs_up
+scenarios/tests/test_fetch_osm.py::test_offline_pipeline_preserves_tags_reuses_source_and_backs_up
+scenarios/tests/test_fetch_osm.py::test_offline_pipeline_preserves_tags_reuses_source_and_backs_up
+scenarios/tests/test_fetch_osm.py::test_offline_pipeline_preserves_tags_reuses_source_and_backs_up
+scenarios/tests/test_fetch_osm.py::test_offline_pipeline_preserves_tags_reuses_source_and_backs_up
+scenarios/tests/test_fetch_osm.py::test_offline_pipeline_preserves_tags_reuses_source_and_backs_up
+scenarios/tests/test_fetch_osm.py::test_offline_pipeline_preserves_tags_reuses_source_and_backs_up
+  D:\Drone_Sim_Sionna\scenarios\scripts\fetch_osm.py:70: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+    geographic = transform(reverse.transform, metric)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+13 passed, 8 warnings in 3.82s

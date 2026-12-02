@@ -1,0 +1,5 @@
+{
+  "endpoint": "https://overpass.private.coffee/api/interpreter",
+  "time": "2026-11-08T15:52:42.349515+00:00",
+  "error": "HTTPSConnectionPool(host='overpass.private.coffee', port=443): Read timed out. (read timeout=25)"
+}

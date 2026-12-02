@@ -1,0 +1,71 @@
+{
+  "status": "PARTIAL; internal only",
+  "distance_ranges_m": {
+    "0_to_30": 48,
+    "30_to_100": 46,
+    "100_to_500": 18,
+    "over_500": 55
+  },
+  "n": 167,
+  "ring_complete_geometric": 167,
+  "ring_incomplete_geometric": 0,
+  "ring_completeness_caveat": "300m outer circle inside local raster window only; data availability and land status are distinct",
+  "slope": {
+    "method": "same np.gradient and degree-to-metre constants as block code",
+    "dx_m": 27.829999999999604,
+    "dy_m": 27.643499999999605,
+    "real_window_pixel_p50_deg": 1.2603234069661695,
+    "real_window_pixel_p90_deg": 4.957085384998785,
+    "real_window_pixel_max_deg": 32.04012493867145,
+    "synthetic": [
+      {
+        "input_degrees": 0,
+        "median_degrees": 0.0,
+        "max_abs_error_deg": 0.0
+      },
+      {
+        "input_degrees": 5,
+        "median_degrees": 5.000000000000001,
+        "max_abs_error_deg": 4.440892098500626e-15
+      },
+      {
+        "input_degrees": 15,
+        "median_degrees": 14.999999999999998,
+        "max_abs_error_deg": 1.7763568394002505e-14
+      },
+      {
+        "input_degrees": 30,
+        "median_degrees": 29.999999999999996,
+        "max_abs_error_deg": 2.842170943040401e-14
+      }
+    ],
+    "real_known_slope": "NOT RUN: no independently measured reference slope supplied"
+  },
+  "natural_land_use_all_package": [
+    {
+      "layer": "EMSR317_07PALU_GRA_v3_natural_land_use_a.shp",
+      "records": 40,
+      "fields": [
+        "obj_type",
+        "name",
+        "info",
+        "damage_gra",
+        "det_method",
+        "notation",
+        "or_src_id",
+        "dmg_src_id",
+        "cd_value",
+        "geometry"
+      ],
+      "info_values": {
+        "None": 19,
+        "24-Heterogeneous agricultural areas": 8,
+        "31-Forests": 7,
+        "321-Natural grassland": 4,
+        "41-Inland wetlands": 2
+      }
+    }
+  ],
+  "one_sided_binomial_test_05": 0.976574960406772,
+  "one_sided_binomial_test_06_exploratory": 0.9999885086899587
+}

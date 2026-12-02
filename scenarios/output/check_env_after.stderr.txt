@@ -1,0 +1,8 @@
+jitc_llvm_init(): LLVM API initialization failed ..
+Traceback (most recent call last):
+  File "D:\Drone_Sim_Sionna\scenarios\scripts\check_env.py", line 213, in main
+    street = street_check(config)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "D:\Drone_Sim_Sionna\scenarios\scripts\check_env.py", line 47, in street_check
+    from sionna.rt.constants import SPEED_OF_LIGHT
+ImportError: cannot import name 'SPEED_OF_LIGHT' from 'sionna.rt.constants' (D:\Drone_Sim_Sionna\.venv\Lib\site-packages\sionna\rt\constants.py)

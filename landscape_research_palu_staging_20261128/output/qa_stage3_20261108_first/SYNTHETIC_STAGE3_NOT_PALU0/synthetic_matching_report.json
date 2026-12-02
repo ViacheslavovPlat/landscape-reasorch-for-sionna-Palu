@@ -1,0 +1,31 @@
+{
+  "building_count": 4,
+  "matched": 3,
+  "unmatched": 1,
+  "damage_counts": {
+    "destroyed": 2,
+    "damaged": 1,
+    "no_damage": 0,
+    "unknown": 1
+  },
+  "B1_height_distribution_m": {
+    "min": 2.97,
+    "p25": 2.9775,
+    "median": 2.9850000000000003,
+    "p75": 2.9925,
+    "max": 3.0,
+    "mean": 2.9850000000000003,
+    "values_m": [
+      3.0,
+      2.97
+    ]
+  },
+  "destroyed_height_origin_counts": {
+    "assumed_default": 1,
+    "height": 1
+  },
+  "destroyed_using_default_height": 1,
+  "fraction_destroyed_using_default_height": 0.5,
+  "fraction_denominator": "matched destroyed buildings in B1, not all OSM buildings",
+  "status": "DEMONSTRATION ASSUMPTIONS; no realistic rubble geometry claim"
+}

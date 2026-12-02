@@ -1,0 +1,956 @@
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Dataset Record: ESA Land Cover Climate Change Initiative (Land_Cover_cci):  Water Bodies Map, v4.0</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        
+        
+
+        
+    
+        <!-- Bootstrap Core
+        CSS -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/cedadev/orgtheme-ceda-serv@bootstrap533/orgtheme_ceda_serv/static/orgtheme/theme/css/main.css" media="screen">
+        <!-- Custom CSS -->
+        <link rel="stylesheet" href="https://artefacts.ceda.ac.uk/themes/orgtheme_ceda_serv/0.2/_assets/css/custom.min.css">
+        <link rel="stylesheet" href="https://artefacts.ceda.ac.uk/themes/orgtheme_ceda_serv/0.2/_assets/css/org-custom.css">
+
+        
+        
+
+        <link href="/static/fwtheme_django/css/fw-custom.css" rel="stylesheet">
+
+        <!-- Custom Fonts -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css" integrity="sha512-SzlrxWUlpfuzQ+pcUCosxcglQRNAq/DZjVsC0lE40xsADsfeQoEypE+enwcOiGjk/bSuGGKHEyjSoQ1zVisanQ==" crossorigin="anonymous" referrerpolicy="no-referrer">        
+        
+    <link rel="stylesheet" type="text/css" href="/static/css/ceda_moles.css" />
+
+
+        <!-- per-page stylesheet block -->
+        
+
+        <link rel="shortcut icon" href="/static/common/img/favicon.ico">
+
+    
+    <link rel="stylesheet" type="text/css" href="/static/css/toggle_text.css" />
+    <link rel="stylesheet" type="text/css" href="/static/css/record_view.css" />
+
+
+        
+            <script src="/static/cookielaw/js/cookielaw.js"></script>
+            <!-- Google Tag Manager -->
+            <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+                new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+                                                          j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+                    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+            })(window,document,'script','dataLayer','GTM-NDG2XX7');</script>
+            <!-- End Google Tag Manager -->
+        
+
+        
+
+        
+
+    </head>
+    <body id="body" class="d-flex flex-column min-vh-100">
+        <!-- Google Tag Manager (noscript) -->
+        <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NDG2XX7"
+                          height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+        <!-- End Google Tag Manager (noscript) -->
+        
+            
+                <div class="alert alert-info text-center" id="CookielawBanner">
+                    This website uses cookies.
+                    By continuing to use this website you are agreeing to our use of cookies.&nbsp;
+                    <div class="btn-group">
+                        <button type="button" class="btn btn-secondary"
+                                onclick="javascript:Cookielaw.accept();">OK</a>
+
+                        <button type="button" class="btn btn-secondary"
+                                onclick="javascript:window.open('http://www.ceda.ac.uk/privacy-and-cookies/')">Find out more</button>
+                    </div>
+                </div>
+            
+        
+
+        
+
+
+
+            <div class="navbar navbar-expand-lg fixed-top navbar-dark bg-primary">
+                <div class="container">
+                    
+    <a href="https://archive.ceda.ac.uk/" class="navbar-brand">
+        <img src="https://cdn.jsdelivr.net/gh/cedadev/orgtheme-ceda-serv@bootstrap533/orgtheme_ceda_serv/static/orgtheme/assets/img/ceda_archive_logo_transp_white_3_h80.png" alt="CEDA logo">
+    </a>
+    
+                    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    
+                        
+      <div class="collapse navbar-collapse" id="navbarResponsive">
+        <ul class="navbar-nav">
+          
+          <li class="nav-item">
+            <a class="nav-link" href="https://archive.ceda.ac.uk/about/">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="https://www.ceda.ac.uk/news/">News</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="https://catalogue.ceda.ac.uk">Search Catalogue</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="https://data.ceda.ac.uk">Get Data</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="https://arrivals.ceda.ac.uk">Deposit</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="https://archive.ceda.ac.uk/tools">Tools</a>
+          </li>
+          
+        </ul>
+      </div>
+
+    
+                    
+
+                    
+    
+
+    <ul class="navbar-nav ms-auto">
+      <li class="nav-item dropdown">
+      
+      
+        
+        <a class="nav-link dropdown-toggle ms-auto" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+          <i class="far fa-fw fa-user"></i> Sign in <span class="caret"></span>
+        </a>
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="/oidc/authenticate/?next=/uuid/7e139108035142a9a1ddd96abcdfff36/"><i class="fa fa-fw fa-sign-in-alt"></i> Sign in</a></li>
+          <li><a class="dropdown-item" href="https://services.ceda.ac.uk/cedasite/register/info/"><i class="fa fa-fw fa-user"></i> Register</a></li>
+        </ul>
+      
+      </li>
+    </ul>
+
+    
+    
+
+                </div>
+            </div>
+        
+
+
+        
+    
+
+        
+        
+
+        <main class="flex-fill">
+            
+
+                <div class="container-fluid" id="content-main">
+
+                    
+      
+    <div class="container">
+        <noscript><div class="alert alert-warning" role="alert"><b>JavaScript seems to be disabled in your browser. Please enable JavaScript to access full functionality of this site.</b></div></noscript>
+        
+    <div class="pb-1 v-centre justify-content-between" style="border-bottom: 10px solid #4f81bd" id="content_header">
+        <span>
+            <span id="record_type_icon" class="me-2">
+                <span class="fa-3x fa fa-database" style="color: #4f81bd"></span>
+
+            </span>
+            <h3 class="d-inline">
+                 Dataset 
+            </h3>
+        </span>
+
+        
+        &nbsp;
+        
+
+    </div>
+
+    </div>
+
+
+      
+      <div class="row">
+        <div class="col-md-12">
+          
+    <!-- C.1 CONTENT -->
+    <div class="container mt-3" id="full_content_area">
+    <!-- CONTENT CELL -->
+    <a id="anchor-heading-1"></a>
+
+    
+        <div class="row mb-4" id="top_bar">
+            <div class="d-flex flex-column col-md-7 col-lg-8 pb-3 pb-md-0" id="top_bar_left_panel">
+                <div class="row flex-grow-1" id="record_title">
+                    <div class="col-2 pr-1" id="logo_col">
+                    
+                        <img class="img-responsive mw-100" src="http://artefacts.ceda.ac.uk/graphics/logos/esa.png" alt="Old European Space Agency (ESA) Logo" style="float: left">
+                    
+               
+                    <a href="/export/xml/gemini2.3/7e139108035142a9a1ddd96abcdfff36.xml" title="View as Gemini 2.3. XML" style="float: right; colour: grey" target="_blank">View XML <i class="fas fa-file-code text-dark"></i></a>
+                    </div>
+
+                    <div class="col-10" id="title_col">
+                    
+                        <h3>ESA Land Cover Climate Change Initiative (Land_Cover_cci):  Water Bodies Map, v4.0</h3>
+                    
+                    </div>
+                </div>
+                <div class="row" id="action_buttons">
+                    <div class="col-12 offset-0">
+                    
+    <div class="d-flex flex-column">
+    
+
+        <div class="d-flex btn-group">
+            <div class="btn text-nowrap offset-0" style="border-color: #4f81bd">
+                <div class="">
+                    <b>Permitted Use:</b>
+                    <span class="flex-grow-1">Any</span>
+                    
+                        <i title="Any: any use is permitted" class="fa fa-lg fa-globe"></i>
+                    
+                </div>
+            </div>
+        
+        
+
+
+    <a class="btn btn-success btn-fixed v-centre text-nowrap">
+        <i class="fas fa-check fa-lg me-1"></i><span class="flex-grow-1">Open Access</span>
+    </a>
+
+        
+            
+
+
+    <a class="btn btn-primary btn-fixed v-centre text-nowrap" href="http://data.ceda.ac.uk/neodc/esacci/land_cover/data/water_bodies/v4.0" title="Download via web" role="button">
+        <i class="fas fa-download fa-lg me-1"></i><span class="flex-grow-1">Download</span>
+    </a>
+
+        
+        
+
+<a class="btn btn-outline-primary btn-fixed v-centre text-nowrap" href="?jump=related-docs-anchor" title="View documents related to this record" role="button">
+    <i class="fas fa-file-alt fa-lg me-1"></i><span class="flex-grow-1"><span class="d-none d-lg-inline-block">&nbsp;See&nbsp;</span>Related Documents</span>
+</a>
+
+        </div>
+
+    </div>
+
+                    </div>
+                </div>
+            </div>
+
+        
+    <div class="col-md-5 col-lg-4" id="top_bar_right_panel">
+        <div class="card" style="border-color: #4f81bd">
+            <div class="card-body">
+            
+
+            
+                <div><b>Latest Data Update:</b> <span style="float: right">2020-10-15</span></div>
+            
+
+            
+                <div class="d-flex justify-content-between"><b>Status:</b> <span>Completed</span></div>
+            
+
+            
+                <div class="d-flex justify-content-between"><b>Online Status:</b> <span>ONLINE</span></div>
+            
+
+                <div class="d-flex justify-content-between"><b>Publication State:</b> <span>Published</span></div>
+                <div class="d-flex justify-content-between"><b>Publication Date:</b> <span>2016-03-31</span></div>
+            
+            
+                <div class="d-flex justify-content-between">
+                    <b>Download Stats:</b> <span><a href="https://public-stats.ceda.ac.uk/?start=2025/11/25&end=2026/11/25&dataset=/neodc/esacci/land_cover/data/water_bodies/v4.0&method=&anon=all">last 12 months </a></span>
+                </div>
+                <div class="d-flex justify-content-between">
+                    <b>Dataset Size:</b> <span>4  Files | 521MB </span>
+                </div>
+            
+
+            
+                
+                            
+                            
+                            
+
+                            
+                        
+            
+
+            </div>
+        </div>
+    </div>
+
+
+        </div>
+        <hr>
+    
+
+
+    
+        
+       
+       
+
+       
+
+        
+    
+
+
+    
+        <div class="row" id="main_content_area" >
+            <div class="col-md-7 col-lg-8" id="content_primary_panel">
+
+            
+                
+                <div class="mb-4" id="content_summary">
+                    <div class="mb-3">
+                        <h5><b>Abstract</b></h5>
+                        <div class="break-text" style="max-height: 250px; overflow: auto"><p>As part of the ESA Land Cover Climate Change Initiative (CCI) project a static map of open water bodies at 150 m spatial resolution at the equator has been produced.  </p>
+
+<p>The CCI WB v4.0 is composed of two layers:</p>
+
+<p>1. A static map of open water bodies at 150 m spatial resolution resulting from a compilation and editions of land/water classifications: the Envisat ASAR water bodies indicator, a sub-dataset from the Global Forest Change 2000 - 2012 and the Global Inland Water product.</p>
+
+<p>This product is delivered at 150 m as a stand-alone product but it is consistent with class &quot;Water Bodies&quot; of the annual MRLC (Medium Resolution Land Cover) Maps. The product was resampled to 300 m using an average algorithm. Legend : 1-Land, 2-Water</p>
+
+<p>2. A static map with the distinction between ocean and inland water is now available at 150 m spatial resolution. It is fully consistent with the CCI WB-Map v4.0. Legend: 0-Ocean, 1-Land.</p>
+
+<p>To cite the CCI WB-Map v4.0, please refer to : Lamarche, C.; Santoro, M.; Bontemps, S.; D’Andrimont, R.; Radoux, J.; Giustarini, L.; Brockmann, C.; Wevers, J.; Defourny, P.; Arino, O. Compilation and Validation of SAR and Optical Data Products for a Complete and Global Map of Inland/Ocean Water Tailored to the Climate Modeling Community. Remote Sens. 2017, 9, 36. https://doi.org/10.3390/rs9010036</p></div>
+                    </div>
+                    
+                    
+    
+        <div class="mb-3" style="max-height: 80px; overflow: auto">
+            <b>Citable as:</b>&nbsp;&nbsp;ESA Land Cover CCI project team; Defourny, P. (2016): ESA Land Cover Climate Change Initiative (Land_Cover_cci):  Water Bodies Map, v4.0. Centre for Environmental Data Analysis, <i>date of citation</i>. <a style="color: blue;" href="https://catalogue.ceda.ac.uk/uuid/7e139108035142a9a1ddd96abcdfff36">https://catalogue.ceda.ac.uk/uuid/7e139108035142a9a1ddd96abcdfff36</a>
+        </div>
+    
+<div class="d-flex btn-group">
+  
+    <div class="mb-3"  style="max-height: 80px; overflow: auto">
+        <a href="#" 
+            class="btn btn-outline-primary" 
+            data-bs-toggle="modal" 
+            data-bs-target="#citationModal">
+            <i class="fa-solid fa-quote-left"></i> Cite this dataset
+        </a>
+    </div>
+
+    <div class="modal fade" id="citationModal" tabindex="-1" aria-labelledby="citationModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+        <div class="modal-header">
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+
+        <div class="modal-body">
+            <p><strong>Cite this dataset as:</strong></p>
+            <div class="ms-3 mb-3">
+            ESA Land Cover CCI project team; Defourny, P. (2016): ESA Land Cover Climate Change Initiative (Land_Cover_cci):  Water Bodies Map, v4.0. Centre for Environmental Data Analysis, <i>date of citation</i>. <a style="color: blue;" href="https://catalogue.ceda.ac.uk/uuid/7e139108035142a9a1ddd96abcdfff36">https://catalogue.ceda.ac.uk/uuid/7e139108035142a9a1ddd96abcdfff36</a>
+            
+            </div>
+
+            <!-- Citation export options -->
+            <div class="btn-group btn-group-sm" role="group" aria-label="Export citation">
+            <button 
+                class="btn btn-outline-secondary" 
+                onclick="downloadCitation(`@misc{ESA_Land_Cover_CCI_project_team_2016,\u000A  title\u003D{ESA Land Cover Climate Change Initiative (Land_Cover_cci):  Water Bodies Map, v4.0},\u000A  url\u003D{https://catalogue.ceda.ac.uk/uuid/7e139108035142a9a1ddd96abcdfff36/},\u000A  author\u003D{ESA Land Cover CCI project team AND Defourny, P.},\u000A  year\u003D{2016},\u000A  month\u003D{Mar}\u000A}`, '7e139108035142a9a1ddd96abcdfff36.bib')">
+                BibTeX
+            </button>
+            <button 
+                class="btn btn-outline-secondary" 
+                onclick="downloadCitation(`TY  \u002D DATA\u000ATI  \u002D ESA Land Cover Climate Change Initiative (Land_Cover_cci):  Water Bodies Map, v4.0\u000AAU  \u002D ESA Land Cover CCI project team\u000AAU  \u002D Defourny, P.\u000APY  \u002D 2016\u000ADA  \u002D 2016\u002D03\u002D31\u000AUR  \u002D https://catalogue.ceda.ac.uk/uuid/7e139108035142a9a1ddd96abcdfff36/\u000AER  \u002D`, '7e139108035142a9a1ddd96abcdfff36.ris')">
+                RIS
+            </button>
+            </div>
+        </div>
+        </div>
+    </div>
+    </div>
+
+    <script>
+    function downloadCitation(content, filename) {
+    // Create a Blob with the citation text
+    const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
+
+    // Create a temporary link and trigger download
+    const link = document.createElement('a');
+    link.href = URL.createObjectURL(blob);
+    link.download = filename;
+    document.body.appendChild(link);
+    link.click();
+
+    // Cleanup
+    document.body.removeChild(link);
+    URL.revokeObjectURL(link.href);
+    }
+    </script>
+
+
+
+</div>
+<p id="citation" style="max-height: 80px; overflow: auto; background-color: #E7E9EB;"></p>
+
+                    <div class="mb-3">
+                        <b class="card-title">Abbreviation:</b>&nbsp;Not defined
+                    </div>
+                    <div class="mb-3">
+                        <b>Keywords:</b>&nbsp;CCI, Water Bodies
+                    </div>
+                </div>
+                <hr>
+                
+                
+                <div id="tabs">
+                    <ul class="nav nav-tabs nav-fill" role="tablist">
+                        <li class="nav-item">
+                            <button class="nav-link active" data-bs-toggle="tab" role="tab" data-bs-target="#tab_related">
+                                Related<br />Records<br />
+                            </button>
+                        </li>
+                        
+    <li class="nav-item">
+        <button class="nav-link" data-bs-toggle="tab" role="tab" data-bs-target="#tab_details">
+            Details /<br />Docs (5)
+        </button>
+    </li>
+    <li class="nav-item">
+        <button class="nav-link" data-bs-toggle="tab" role="tab" data-bs-target="#tab_process">
+            Process<br />&nbsp;
+        </button>
+    </li>
+    <li class="nav-item">
+        <button class="nav-link" data-bs-toggle="tab" role="tab" data-bs-target="#tab_variables">
+            Variables<br />(4)
+        </button>
+    </li>
+    <li class="nav-item">
+        <button class="nav-link" data-bs-toggle="tab" role="tab" data-bs-target="#tab_data_tools">
+            Tools<br />(3)
+        </button>
+    </li>
+
+                    </ul>
+                    <div class="tab-content" id="tab_content">
+                        <div class="tab-pane show active" role="tabpanel" id="tab_related">
+                    <div id="related-anchor" class="offset-anchor"></div>
+                    
+                    <script src="/static/js/contextual_search.js"></script>
+
+                    </div>
+                        
+
+    <div class="tab-pane" role="tabpanel" id="tab_details">
+        <h4>Details</h4>
+        <table class="table table-striped break-text">
+            <tbody>
+                <tr>
+                    <th class="w-25" scope="col" >Previous Info:</th>
+                    <td class="w-75">
+                            <div>
+                              <div id="news_items" class="offset-anchor"></div>
+
+ 
+  <span>No news update for this record</span>
+
+
+
+                            </div>
+                    </td>
+                </tr>
+                <tr>
+                    <th class="w-25" scope="col">Previously used record identifiers:</th>
+                    <td class="w-75">
+                        <div>
+                            
+                                <div>
+                                    No related previous identifiers.
+                                </div>
+                            
+                        </div>
+                    </td>
+                </tr>
+            
+            
+                <tr>
+                    <th class="w-25" scope="col">Access rules:</th>
+                    <td class="w-75">
+                        <div>Public data: access to these data is available to both registered and non-registered users.<br />Use of these data is covered by the following licence(s): <br /><a href="https://artefacts.ceda.ac.uk/licences/specific_licences/esacci_landcover_terms_and_conditions.pdf">https://artefacts.ceda.ac.uk/licences/specific_licences/esacci_landcover_terms_and_conditions.pdf</a><br /> When using these data you must cite them correctly using the citation given on the CEDA Data Catalogue record.<br /></div>
+                    </td>
+                </tr>
+            
+            
+                <tr>
+                    <th class="w-25" scope="col">Data lineage:</th>
+                    <td class="w-75">
+                        <div><p>Data were processed by the ESA CCI Land Cover project and supplied to CEDA in the context of the ESA CCI Open Data Portal Project</p></div>
+                    </td>
+                </tr>
+            
+            
+            
+                <tr>
+                    <th class="w-25" scope="col">File Format:</th>
+                    <td class="w-75">
+                        <div>Data is in GTiff and NetCDF format.   It has a LAT/LON WGS84 projection.</div>
+                    </td>
+                </tr>
+            
+            </tbody>
+        </table>
+    
+
+    
+
+    <div id="related-docs-anchor" class="offset-anchor"></div>
+    <div class="pt-3">
+        <h4><i class="fas fa-file-alt"></i> Related Documents</h4>
+        
+        <table class="table table-striped">
+            <tbody>
+                
+                <tr>
+                    <td>
+                        <a class="nav-link px-0" href="http://maps.elie.ucl.ac.be/CCI/viewer/index.php" title="Land Cover CCI Product viewer and access"><i class="fas fa-external-link-square-alt"></i><span class="text-dark">&nbsp;Land Cover CCI Product viewer and access</span></a>
+                
+                <tr>
+                    <td>
+                        <a class="nav-link px-0" href="https://climate.esa.int/" title="ESA Climate Change Initiative website"><i class="fas fa-external-link-square-alt"></i><span class="text-dark">&nbsp;ESA Climate Change Initiative website</span></a>
+                
+                <tr>
+                    <td>
+                        <a class="nav-link px-0" href="https://climate.esa.int/projects/land-cover/" title="ESA CCI Land Cover project website"><i class="fas fa-external-link-square-alt"></i><span class="text-dark">&nbsp;ESA CCI Land Cover project website</span></a>
+                
+                <tr>
+                    <td>
+                        <a class="nav-link px-0" href="https://doi.org/10.3390/rs9010036" title="Lamarche, C.; Santoro, M.; Bontemps, S.; D’Andrimont, R.; Radoux, J.; Giustarini, L.; Brockmann, C.; Wevers, J.; Defourny, P.; Arino, O. Compilation and Validation of SAR and Optical Data Products for a Complete and Global Map of Inland/Ocean Water Tailored to the Climate Modeling Community. Remote Sens. 2017, 9, 36. https://doi.org/10.3390/rs9010036"><i class="fas fa-external-link-square-alt"></i><span class="text-dark">&nbsp;Lamarche, C.; Santoro, M.; Bontemps, S.; D’Andrimont, R.; Radoux, J.; Giustarini, L.; Brockmann, C.; Wevers, J.; Defourny, P.; Arino, O. Compilation and Validation of SAR and Optical Data Products for a Complete and Global Map of Inland/Ocean Water Tailored to the Climate Modeling Community. Remote Sens. 2017, 9, 36. https://doi.org/10.3390/rs9010036</span></a>
+                
+                <tr>
+                    <td>
+                        <a class="nav-link px-0" href="https://climate.esa.int/media/documents/CCI_Land_Cover_PUG_v2.0.pdf" title="Product User Guide"><i class="fas fa-external-link-square-alt"></i><span class="text-dark">&nbsp;Product User Guide</span></a>
+                
+            </tbody>
+        </table>
+        
+
+    </div>
+
+
+
+    
+    
+
+
+    
+
+
+    </div>
+    <div class="tab-pane" role="tabpanel" id="tab_process">
+        <h4>Process overview</h4>
+        <div></div>
+    
+        <div class="mt-5" id="proc_other">
+            <table class="table table-striped">
+                <tbody>
+                
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div class="tab-pane" role="tabpanel" id="tab_variables" >
+    
+    
+        <div class="mb-2">
+            
+                
+                        <div id="accordion-phenom-1">
+            <div class="card">
+                <div class="card-header p-0">
+                    <button class="btn nav-link w-100 p-2" data-bs-toggle="collapse" data-bs-target="#collapse-phenom-1-phenom">
+                        <span class="v-centre justify-content-between">
+                            <b>crs</b>
+
+                            <span>
+                            
+                                (crs)
+                            
+
+                            
+                            <i class="fas fa-plus"></i>
+                            </span>
+                        </span>
+                    </button>
+                </div>
+
+                <div id="collapse-phenom-1-phenom" class="collapse" data-parent="#accordion-phenom-1">
+                    <div class="card-body">
+                        <ul>
+                        
+                            <li><i>var_id</i>: crs</li>
+                        
+                        
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+            
+                
+                        <div id="accordion-phenom-2">
+            <div class="card">
+                <div class="card-header p-0">
+                    <button class="btn nav-link w-100 p-2" data-bs-toggle="collapse" data-bs-target="#collapse-phenom-2-phenom">
+                        <span class="v-centre justify-content-between">
+                            <b>terrestrial or water pixel classification</b>
+
+                            <span>
+                            
+                                (wb_class)
+                            
+
+                            
+                            <i class="fas fa-plus"></i>
+                            </span>
+                        </span>
+                    </button>
+                </div>
+
+                <div id="collapse-phenom-2-phenom" class="collapse" data-parent="#accordion-phenom-2">
+                    <div class="card-body">
+                        <ul>
+                        
+                            <li><i>long_name</i>: terrestrial or water pixel classification</li>
+                        
+                            <li><i>standard_name</i>: land_cover_lccs</li>
+                        
+                            <li><i>var_id</i>: wb_class</li>
+                        
+                        
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+            
+        </div>
+        <div>
+            <h4>Co-ordinate Variables</h4>
+            
+            
+                        <div id="accordion-phenom-1">
+            <div class="card">
+                <div class="card-header p-0">
+                    <button class="btn nav-link w-100 p-2" data-bs-toggle="collapse" data-bs-target="#collapse-phenom-1-coord">
+                        <span class="v-centre justify-content-between">
+                            <b>latitude</b>
+
+                            <span>
+                            
+                                (lat)
+                            
+
+                            
+                                [degrees_n…]
+                            
+                            <i class="fas fa-plus"></i>
+                            </span>
+                        </span>
+                    </button>
+                </div>
+
+                <div id="collapse-phenom-1-coord" class="collapse" data-parent="#accordion-phenom-1">
+                    <div class="card-body">
+                        <ul>
+                        
+                            <li><i>units</i>: degrees_north</li>
+                        
+                            <li><i>standard_name</i>: latitude</li>
+                        
+                            <li><i>long_name</i>: latitude</li>
+                        
+                            <li><i>var_id</i>: lat</li>
+                        
+                        
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+            
+            
+                        <div id="accordion-phenom-2">
+            <div class="card">
+                <div class="card-header p-0">
+                    <button class="btn nav-link w-100 p-2" data-bs-toggle="collapse" data-bs-target="#collapse-phenom-2-coord">
+                        <span class="v-centre justify-content-between">
+                            <b>longitude</b>
+
+                            <span>
+                            
+                                (lon)
+                            
+
+                            
+                                [degrees_e…]
+                            
+                            <i class="fas fa-plus"></i>
+                            </span>
+                        </span>
+                    </button>
+                </div>
+
+                <div id="collapse-phenom-2-coord" class="collapse" data-parent="#accordion-phenom-2">
+                    <div class="card-body">
+                        <ul>
+                        
+                            <li><i>units</i>: degrees_east</li>
+                        
+                            <li><i>standard_name</i>: longitude</li>
+                        
+                            <li><i>long_name</i>: longitude</li>
+                        
+                            <li><i>var_id</i>: lon</li>
+                        
+                        
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+            
+        </div>
+    
+    
+
+        
+    </div>
+    <div class="tab-pane" role="tabpanel" id="tab_data_tools">
+
+        
+        <table class="table table-striped">
+            
+            <tr><td>
+                <span class="v-centre justify-content-between">
+                    <a class="nav-link px-0" href="http://data.ceda.ac.uk/neodc/esacci/land_cover/data/water_bodies/v4.0" title="CEDA Archive Web Download Service"><i class="fas fa-external-link-square-alt"></i><span class="text-dark">&nbsp;CEDA Archive Web Download Service&nbsp;</span></a>
+                 
+                    <a href="http://help.ceda.ac.uk/article/4431-ceda-archive-web-download-and-services"><i class="far fa-question-circle fa-lg" title="CEDA Archive Web Download Service - instructions and help" alt="CEDA Archive Web Download Service - instructions and help"></i></a>
+                 
+                </span>
+            
+            <tr><td>
+                <span class="v-centre justify-content-between">
+                    <a class="nav-link px-0" href="http://data.ceda.ac.uk/neodc/esacci/land_cover/data/water_bodies/v4.0" title="CEDA OPeNDAP service"><i class="fas fa-external-link-square-alt"></i><span class="text-dark">&nbsp;CEDA OPeNDAP service&nbsp;</span></a>
+                 
+                    <a href="http://help.ceda.ac.uk/article/846-ceda-opendap-service"><i class="far fa-question-circle fa-lg" title="CEDA OPeNDAP service - instructions and help" alt="CEDA OPeNDAP service - instructions and help"></i></a>
+                 
+                </span>
+            
+            <tr><td>
+                <span class="v-centre justify-content-between">
+                    <a class="nav-link px-0" href="ftp://anon-ftp.ceda.ac.uk/neodc/esacci/land_cover/data/water_bodies/v4.0" title="Anonymous FTP download service for ESA CCI data"><i class="fas fa-external-link-square-alt"></i><span class="text-dark">&nbsp;Anonymous FTP download service for ESA CCI data&nbsp;</span></a>
+                 
+                </span>
+            
+        
+        </table>
+
+    </div>
+
+
+                    </div>
+                </div>
+            
+            
+
+
+            
+            </div>
+
+
+            <div class="col-md-5 col-lg-4" id="content_sidebar">
+            
+                
+                <div class="card mb-3" style="border-color: #4f81bd">
+                    <div class="card-header" style="color: white; background-color: #4f81bd">Coverage</div>
+                    <div class="card-body">
+                        <h5 class="card-title"><b>Temporal Range</b></h5>
+                        
+                            <div class="container">
+                                <div class="row justify-content-between"><div class="col-4"><b>Start time:</b></div><div class="col-8"><h5><span class="badge bg-secondary float-end my-1" id="start_time">2000-01-01T00:00:00</span></h5></div></div>
+
+                            
+                                <div class="row justify-content-between"><div class="col-4"><b>End time:</b></div><div class="col-8"><h5><span class="badge bg-secondary float-end my-1" id="end_time">2012-12-31T00:00:00</span></h5></div></div>
+                            
+                            </div>
+                        
+                    </div>
+                    <div class="card-body">
+                        
+                        
+                            <h5 class="card-title"><b>Geographic Extent</b></h5>
+                            
+                                
+
+    <img class="w-100 border border-dark" src="/extent-map/?west=-180.0&amp;south=-90.0&amp;east=180.0&amp;north=90.0">
+    <br />
+    <table class="table borderless table-sm mb-0" id="geog_extent_table">
+        <tr>
+            <td>&nbsp;</td>
+            <td class="text-center"><h5 class="mb-0"><span class="badge bg-secondary w-100">90.0000&deg;</span></h5></td>
+            <td>&nbsp;</td>
+        </tr>
+        <tr>
+            <td class="text-center"><h5 class="mb-0"><span class="badge bg-secondary w-100">-180.0000&deg;</span></h5></td>
+            <td>&nbsp;</td>
+            <td class="text-center"><h5 class="mb-0"><span class="badge bg-secondary w-100">180.0000&deg;</span></h5></td>
+        </tr>
+        <tr>
+            <td>&nbsp;</td>
+            <td class="text-center"><h5 class="mb-0"><span class="badge bg-secondary w-100">-90.0000&deg;</span></h5></td>
+            <td>&nbsp;</td>
+        </tr>
+    </table>
+
+                            
+                        
+                    </div>
+                </div>
+                
+                
+                <div class="card pb-3" style="border-color: #4f81bd">
+                    <div class="card-header" style="color: white; background-color: #4f81bd">Related parties</div>
+                
+                    
+<div class="card-body pb-0" id="Author_container">
+    <h5 class="card-title">Authors (2)</h5>
+    <nav class="nav flex-column">
+    
+        <a class="nav-link px-2" href="/record/party/1774/" title=" ESA Land Cover CCI project team">&nbsp;<i class="fas fa-external-link-square-alt"></i><span class="text-dark">&nbsp; ESA Land Cover CCI project team</span></a>
+    
+        <a class="nav-link px-2" href="/record/party/1775/" title="Pierre Defourny">&nbsp;<i class="fas fa-external-link-square-alt"></i><span class="text-dark">&nbsp;Pierre Defourny</span></a>
+    
+    </nav>
+</div>
+
+                
+                    
+<div class="card-body pb-0" id="Publisher_container">
+    <h5 class="card-title">Publishers (1)</h5>
+    <nav class="nav flex-column">
+    
+        <a class="nav-link px-2" href="/record/party/1483/" title=" Centre for Environmental Data Analysis (CEDA)">&nbsp;<i class="fas fa-external-link-square-alt"></i><span class="text-dark">&nbsp; Centre for Environmental Data Analysis (CEDA)</span></a>
+    
+    </nav>
+</div>
+
+                
+                </div>
+                
+            
+            
+
+            </div>
+            
+        </div>
+        
+    
+
+    </div>
+
+        </div>
+      </div>
+      
+
+      
+
+
+                </div>
+            
+        </main>
+        
+    
+    <footer>
+      <div class="container">
+          <div class="row d-flex justify-content-around border border-light border-bottom-0 border-left-0 border-right-0 pt-5 pb-2 mt-5">
+            <div class="col col-md-4 text-center ">
+                <a href="https://www.ncas.ac.uk" title="NCAS"><img src="https://artefacts.ceda.ac.uk/themes/orgtheme_ceda_serv/0.2/_assets/img/ncas_logo_transparent_blacktext.png" title="NCAS logo" alt="NCAS logo" ></a>
+            </div>
+            <div class="col-md-4">
+                <p class="text-center small">
+                    Copyright © 2018 <a href="https://www.stfc.ac.uk">STFC</a>
+                    All Rights Reserved<br>
+                    <a href="https://help.ceda.ac.uk/article/4641-accessibility" target="_blank">Accessibility</a> |
+                    <a href="https://help.ceda.ac.uk/article/4642-disclaimer" target="_blank">Disclaimer</a> |
+                    <a href="https://help.ceda.ac.uk/article/4639-privacy-and-cookies" target="_blank">Privacy and Cookies</a><br/>
+                    <a href="https://www.ceda.ac.uk" target="_blank">CEDA</a>
+                </p>
+            </div>
+            <div class="col col-md-4 text-center">
+                <a href="https://www.nceo.ac.uk" title="STFC"><img src="https://artefacts.ceda.ac.uk/themes/orgtheme_ceda_serv/0.2/_assets/img/nceologo200.png" title="NCEO logo" alt="NCEO logo"></a>
+            </div>
+          </div>
+        </div>
+      </footer>
+      
+    <script type="text/javascript">!function(e,t,n){function a(){var e=t.getElementsByTagName("script")[0],n=t.createElement("script");n.type="text/javascript",n.async=!0,n.src="https://beacon-v2.helpscout.net",e.parentNode.insertBefore(n,e)}if(e.Beacon=n=function(t,n,a){e.Beacon.readyQueue.push({method:t,options:n,data:a})},n.readyQueue=[],"complete"===t.readyState)return a();e.attachEvent?e.attachEvent("onload",a):e.addEventListener("load",a,!1)}(window,document,window.Beacon||function(){});</script>
+    <script type="text/javascript">window.Beacon('init', '0151e3db-1a06-48d6-a030-d1c605683be9')</script>
+
+
+
+        
+            <script
+                src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.bundle.min.js"
+                integrity="sha384-/bQdsTh/da6pkI1MST/rWKFNjaCP5gBSY4sEBT38Q/9RBh9AH40zEOg7Hlq2THRZ"
+                crossorigin="anonymous">
+            </script>
+            <script
+                src="https://code.jquery.com/jquery-3.6.0.min.js"
+                integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4="
+                crossorigin="anonymous">
+            </script>
+        
+
+        
+    
+    <script type="application/ld+json">
+    {"@type": "Dataset", "name": "ESA Land Cover Climate Change Initiative (Land_Cover_cci):  Water Bodies Map, v4.0", "description": "As part of the ESA Land Cover Climate Change Initiative (CCI) project a static map of open water bodies at 150 m spatial resolution at the equator has been produced.  \r\n\r\nThe CCI WB v4.0 is composed of two layers:\r\n\r\n1. A static map of open water bodies at 150 m spatial resolution resulting from a compilation and editions of land/water classifications: the Envisat ASAR water bodies indicator, a sub-dataset from the Global Forest Change 2000 - 2012 and the Global Inland Water product.\r\n\r\nThis product is delivered at 150 m as a stand-alone product but it is consistent with class \"Water Bodies\" of the annual MRLC (Medium Resolution Land Cover) Maps. The product was resampled to 300 m using an average algorithm. Legend : 1-Land, 2-Water\r\n\r\n2. A static map with the distinction between ocean and inland water is now available at 150 m spatial resolution. It is fully consistent with the CCI WB-Map v4.0. Legend: 0-Ocean, 1-Land.\r\n\r\nTo cite the CCI WB-Map v4.0, please refer to : Lamarche, C.; Santoro, M.; Bontemps, S.; D’Andrimont, R.; Radoux, J.; Giustarini, L.; Brockmann, C.; Wevers, J.; Defourny, P.; Arino, O. Compilation and Validation of SAR and Optical Data Products for a Complete and Global Map of Inland/Ocean Water Tailored to the Climate Modeling Community. Remote Sens. 2017, 9, 36. https://doi.org/10.3390/rs9010036", "url": "https://catalogue.ceda.ac.uk/uuid/7e139108035142a9a1ddd96abcdfff36", "image": "http://artefacts.ceda.ac.uk/graphics/logos/esa.png", "keywords": "CCI, Water Bodies", "datePublished": "2016-03-31T14:54:47", "author": [{"@type": "Person", "image": "https://catalogue.ceda.ac.uk/static/images/ceda_globe_watermark.png", "name": "Pierre Defourny", "address": {"@type": "PostalAddress", "image": "https://catalogue.ceda.ac.uk/static/images/ceda_globe_watermark.png"}}, {"@type": "Organization", "image": "https://catalogue.ceda.ac.uk/static/images/ceda_globe_watermark.png", "name": "ESA Land Cover CCI project team", "address": {"@type": "PostalAddress", "image": "https://catalogue.ceda.ac.uk/static/images/ceda_globe_watermark.png"}}], "publisher": [{"@type": "Organization", "image": "https://catalogue.ceda.ac.uk/static/images/ceda_globe_watermark.png", "name": "Centre for Environmental Data Analysis (CEDA)", "email": "support@ceda.ac.uk", "telephone": "01235446432", "address": {"@type": "PostalAddress", "image": "https://catalogue.ceda.ac.uk/static/images/ceda_globe_watermark.png", "addressCountry": "United Kingdom", "postalCode": "OX11 0QX", "addressLocality": "Oxon", "streetAddress": "Rutherford Appleton Laboratory, Harwell"}}], "temporalCoverage": "2000-01-01T00:00:00/2012-12-31T00:00:00", "spatialCoverage": {"@type": "Place", "geo": {"@type": "GeoShape", "box": "-90.0 -180.0 90.0 180.0"}}, "dateModified": "2020-10-15T16:20:09", "includedInDataCatalog": [{"@type": "DataCatalog", "name": "ESA Land Cover Climate Change Initiative (Land Cover CCI) Dataset Collection", "description": "The Land Cover CCI has generated a number of data products as part of its Climate Data Research Package.  These consist of: \r\n\r\n- A new time series of consistent global LC maps at 300 m spatial resolution on an annual basis from 1992 to 2015;\r\n- 1 user tool for sub-setting, re-projecting and re-sampling the products in a way which is suitable to each climate model.\r\n- The full archive of AVHRR HRPT 1 km surface reflectance 7-day composites from 1992 to 1999;\r\n- The full archive of MERIS surface reflectance 7-day composites from 2003 to 2011 (300 m and 1 km resolution);\r\n- A PROBA-V 1 km time series of surface reflectance 7-day composites from mid March 2014 to end 2015;\r\n- 1 static map of open water bodies including ENVISAT ASAR data;\r\n-  3 global land surface seasonality products characterizing the vegetation greenness, the snow and the burned areas dynamics.\r\n\r\nIn the context of the CCI Open Data portal, a subset of these data products are held within the CEDA archive.   \r\n\r\nThe complete set of data products are available from the CCI Landcover team via their portal at: http://maps.elie.ucl.ac.be/CCI/viewer/", "url": "https://catalogue.ceda.ac.uk/uuid/c19b0914521144ab8c18c91d586c6847", "image": "http://artefacts.ceda.ac.uk/graphics/logos/esa.png"}], "variableMeasured": ["latitude", "longitude", "land_cover_lccs"], "license": ["https://artefacts.ceda.ac.uk/licences/specific_licences/esacci_landcover_terms_and_conditions.pdf"], "@context": "https://schema.org"}
+    </script>
+    <script type="text/javascript" src="/static/js/toggle_text.js"></script>
+    <script type="text/javascript" src="/static/js/record_view.js"></script>
+
+    
+    <script type="text/javascript" src="/static/js/copy_to_clipboard.js"></script>
+
+        
+    </body>
+</html>

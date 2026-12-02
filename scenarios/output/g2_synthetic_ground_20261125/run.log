@@ -1,0 +1,9 @@
+jitc_llvm_init(): LLVM API initialization failed ..
+Traceback (most recent call last):
+  File "D:\Drone_Sim_Sionna\scenarios\scripts\g2_synthetic_ground.py", line 39, in <module>
+    tag=f'{mode}_{delta}';data=solve(mode,delta,100000,tag);dump(tag+'.json',data);rows+=data;print(tag,[(x['receiver'],x['path_gain_db'],x['LoS']) for x in data],flush=True)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Drone_Sim_Sionna\scenarios\scripts\g2_synthetic_ground.py", line 32, in solve
+    coeff=ar[i,0,0,0]+1j*ai[i,0,0,0];v=valid[i,0,0,0];ints=inter[:,i,0,:] if inter.ndim==4 else inter[:,i,0,0,0,:];direct=np.all(ints==0,axis=0)&v;power=float(np.sum(np.abs(coeff[v])**2));distance=float(np.linalg.norm(np.array(pos[i])-np.array([-60,0,150+delta])));fspl=-20*np.log10(4*np.pi*distance*scene.frequency/299792458);los_power=float(np.sum(np.abs(coeff[direct])**2));rows.append({'mode':mode,'delta_m':delta,'receiver':label,'AGL_m':32 if i==0 else 1.5,'samples_per_src':n,'path_gain_db':10*np.log10(power) if power>0 else None,'LoS':bool(direct.any()),'paths':int(v.sum()),'direct_gain_db':10*np.log10(los_power) if los_power>0 else None,'FSPL_gain_db':float(fspl)})
+                                       ~~~~~^^^^^^^^^
+IndexError: too many indices for array: array is 3-dimensional, but 4 were indexed

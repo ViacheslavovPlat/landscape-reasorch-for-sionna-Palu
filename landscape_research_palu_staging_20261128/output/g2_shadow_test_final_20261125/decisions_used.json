@@ -1,0 +1,68 @@
+{
+  "buffer_B_m": 400,
+  "default_height_H0_m": 6,
+  "default_height_sensitivity_m": [
+    3,
+    9
+  ],
+  "wall_material_itu": "concrete",
+  "carrier_frequency_GHz": 3.5,
+  "tx_position_xy_utm_m": [
+    817500,
+    9901500
+  ],
+  "tx_height_above_local_ground_m": 32.5,
+  "drone_heights_above_local_ground_m": [
+    32
+  ],
+  "user_height_m": 1.5,
+  "coverage_threshold_dB": -100,
+  "rss_metrics_enabled": false,
+  "ohsome_base_url": "https://api.heigit.org/ohsome-api/v2/",
+  "notes": {
+    "status": "assumptions confirmed by user 2026-11-17",
+    "tx": "C3 center, user confirmed; building footprint check pending",
+    "threshold": "-100 dB path gain, model comparison assumption, not measured service threshold",
+    "H0_sensitivity": "3 and 9 m, not measured",
+    "drone_height": "32 m AGL, user decision 2026-11-25"
+  },
+  "g2_median_dsm_diff_m": 2,
+  "g2_sigma_threshold_m": 5,
+  "g2_sigma_fraction_max": 0.2,
+  "g2_user_R1_R3": {
+    "date": "2026-11-23",
+    "R1": {
+      "occupancy_fraction_gt": 0.1,
+      "positive_fraction_ge": 0.6,
+      "one_sided_exact_binomial_null_p": 0.5,
+      "alpha": 0.05,
+      "footprints": "full G1 only",
+      "no_significance": "not established"
+    },
+    "R2": {
+      "primary_added_water_points": 167,
+      "diagnostic_group_points": 102
+    },
+    "R3": {
+      "spatial_blocks_m": 500,
+      "small_sample_guide": 20,
+      "fallback": "binomial interval labelled optimistic if reliable spatial method unavailable"
+    }
+  },
+  "fallback_rule": "DSM с масками принимается только если измеренное влияние неопределённости грунта на покрытие дроном находится в пределах порога пользователя; иначе искать другой DTM. Один синтетический тест не переносится на Палу.",
+  "ground_sensitivity_threshold": null,
+  "ground_sensitivity_proposal_not_applied": {
+    "path_gain_change_db": 1,
+    "los_changes_allowed": false,
+    "drone_agl_min_m": 30,
+    "ground_delta_m": [
+      -3,
+      3
+    ]
+  },
+  "tx_height_rule": {
+    "rule": "drone AGL + 0.5 m",
+    "date": "2026-11-25",
+    "scope": "future experiments; synthetic shadow geometry separately specified"
+  }
+}

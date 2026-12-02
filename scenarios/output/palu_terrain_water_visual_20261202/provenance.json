@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-12-02T15:21:31.813288+00:00",
+  "status": "visualization only; no Sionna scene or radio material; G2 FAIL",
+  "source_sha256": {
+    "palu_terrain_water_view.ipynb": "7b654513f37e33451ac28fa995c991952faba0b061d3fd1d8ad060132a8e6cf8",
+    "output/palu_terrain_sources_20261117/gedtm30_window.tif": "5f5f4b506f2c728eadf3df1782b0968c25ba89e45c424f5fcba6e622a06dfab6",
+    "output/palu_g2_water_union_20261123/water_hypothesis.tif": "7623c1b7c9b5873b6f38080ba7f7b17ef4bd7e81528f8f2ab484a419c6a6ce1d",
+    "output/palu_sionna_preview_20261202T150937Z_8a7538f5/buildings.ply": "1df80ac50c04c90fd072f5fd87203787146e37052335e99b2ceaaa11f2549b10"
+  },
+  "mask": "coastal hypothesis OR GEDTM class2; water in buffer only; unvalidated",
+  "land_pixels": 3507,
+  "water_pixels": 717,
+  "unknown_pixels": 0,
+  "buildings": "C3 only; 1546; height assumption 6 m; no buffer buildings",
+  "vertical_exaggeration": 5,
+  "water_surface": "display colored GEDTM cell heights, not water level",
+  "crs": "UTM 50S local meters; approximate cell width from degree conversions",
+  "checks": "all code cells executed; Renderer object created; interactive browser rendering not verified"
+}

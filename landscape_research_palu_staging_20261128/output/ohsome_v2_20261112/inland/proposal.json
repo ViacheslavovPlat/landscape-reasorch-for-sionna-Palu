@@ -1,0 +1,775 @@
+{
+  "provenance": {
+    "status": "PROPOSAL ONLY; user selects",
+    "source_sha256": "fed7cc6858ba011281eee7e7e1828b98ddfbb86eca97ee16b43d816328dd3452",
+    "source": "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\ESMR317\\EMSR317_07PALU_02GRADING_MAP_v3_vector.zip",
+    "epsg": 32750,
+    "S_m": 1000,
+    "criterion": "first south-only translation with land>=90% and AOI fully contains square",
+    "step_m_assumption": 25,
+    "max_shift_m_assumption": 2000,
+    "minimum_land_fraction_user_requirement": 0.9,
+    "coast_side": "HYPOTHESIS: northern C2-connected AOI component is water",
+    "no_optimization_claim": "No search of lateral shifts or all orientations; not a global optimum"
+  },
+  "candidates": [
+    {
+      "candidate": "C3",
+      "south_shift_m": null,
+      "bounds_utm_m": [
+        817000.0,
+        9901000.0,
+        818000.0,
+        9902000.0
+      ],
+      "fully_inside_AOI": true,
+      "land_fraction_hypothesis": 1.0,
+      "land_km2_hypothesis": 1.0,
+      "all_records": 1188,
+      "Destroyed": 86,
+      "Damaged": 910,
+      "Possibly damaged": 192,
+      "Destroyed_994": 86,
+      "Destroyed_on_land": 86,
+      "Destroyed_per_land_km2_hypothesis": 86.0,
+      "Not_Analysed_fraction_recorded_coverage_layer": 0.0,
+      "Not_Analysed_limitation": "No such coverage polygons in original image_footprint; not proof of complete assessment",
+      "buffer_outside_AOI_fraction": {
+        "0": 0.0,
+        "200": 0.0,
+        "400": 0.0
+      }
+    },
+    {
+      "candidate": "C1",
+      "south_shift_m": null,
+      "bounds_utm_m": [
+        818000.0,
+        9901000.0,
+        819000.0,
+        9902000.0
+      ],
+      "fully_inside_AOI": true,
+      "land_fraction_hypothesis": 0.9918890791856463,
+      "land_km2_hypothesis": 0.9918890791856463,
+      "all_records": 1641,
+      "Destroyed": 65,
+      "Damaged": 758,
+      "Possibly damaged": 818,
+      "Destroyed_994": 64,
+      "Destroyed_on_land": 65,
+      "Destroyed_per_land_km2_hypothesis": 65.5315209774926,
+      "Not_Analysed_fraction_recorded_coverage_layer": 0.0,
+      "Not_Analysed_limitation": "No such coverage polygons in original image_footprint; not proof of complete assessment",
+      "buffer_outside_AOI_fraction": {
+        "0": 0.0,
+        "200": 0.0,
+        "400": 0.0
+      }
+    },
+    {
+      "candidate": "C2",
+      "south_shift_m": null,
+      "bounds_utm_m": [
+        816000.0,
+        9902000.0,
+        817000.0,
+        9903000.0
+      ],
+      "fully_inside_AOI": true,
+      "land_fraction_hypothesis": 0.3448021797868441,
+      "land_km2_hypothesis": 0.3448021797868441,
+      "all_records": 407,
+      "Destroyed": 237,
+      "Damaged": 153,
+      "Possibly damaged": 17,
+      "Destroyed_994": 232,
+      "Destroyed_on_land": 237,
+      "Destroyed_per_land_km2_hypothesis": 687.3506430455656,
+      "Not_Analysed_fraction_recorded_coverage_layer": 0.0,
+      "Not_Analysed_limitation": "No such coverage polygons in original image_footprint; not proof of complete assessment",
+      "buffer_outside_AOI_fraction": {
+        "0": 0.0,
+        "200": 0.0,
+        "400": 0.0
+      }
+    },
+    {
+      "candidate": "C2_inland_proposal",
+      "south_shift_m": 575,
+      "bounds_utm_m": [
+        816000.0,
+        9901425.0,
+        817000.0,
+        9902425.0
+      ],
+      "fully_inside_AOI": true,
+      "land_fraction_hypothesis": 0.904994775465462,
+      "land_km2_hypothesis": 0.904994775465462,
+      "all_records": 936,
+      "Destroyed": 195,
+      "Damaged": 298,
+      "Possibly damaged": 443,
+      "Destroyed_994": 190,
+      "Destroyed_on_land": 195,
+      "Destroyed_per_land_km2_hypothesis": 215.47085716567423,
+      "Not_Analysed_fraction_recorded_coverage_layer": 0.0,
+      "Not_Analysed_limitation": "No such coverage polygons in original image_footprint; not proof of complete assessment",
+      "buffer_outside_AOI_fraction": {
+        "0": 0.0,
+        "200": 0.0,
+        "400": 0.0
+      }
+    }
+  ],
+  "trials": [
+    {
+      "candidate": "C2_inland_proposal",
+      "south_shift_m": 0,
+      "bounds_utm_m": [
+        816000.0,
+        9902000.0,
+        817000.0,
+        9903000.0
+      ],
+      "fully_inside_AOI": true,
+      "land_fraction_hypothesis": 0.3448021797868441,
+      "land_km2_hypothesis": 0.3448021797868441,
+      "all_records": 407,
+      "Destroyed": 237,
+      "Damaged": 153,
+      "Possibly damaged": 17,
+      "Destroyed_994": 232,
+      "Destroyed_on_land": 237,
+      "Destroyed_per_land_km2_hypothesis": 687.3506430455656,
+      "Not_Analysed_fraction_recorded_coverage_layer": 0.0,
+      "Not_Analysed_limitation": "No such coverage polygons in original image_footprint; not proof of complete assessment",
+      "buffer_outside_AOI_fraction": {
+        "0": 0.0,
+        "200": 0.0,
+        "400": 0.0
+      }
+    },
+    {
+      "candidate": "C2_inland_proposal",
+      "south_shift_m": 25,
+      "bounds_utm_m": [
+        816000.0,
+        9901975.0,
+        817000.0,
+        9902975.0
+      ],
+      "fully_inside_AOI": true,
+      "land_fraction_hypothesis": 0.36980217978684393,
+      "land_km2_hypothesis": 0.36980217978684393,
+      "all_records": 451,
+      "Destroyed": 237,
+      "Damaged": 175,
+      "Possibly damaged": 39,
+      "Destroyed_994": 232,
+      "Destroyed_on_land": 237,
+      "Destroyed_per_land_km2_hypothesis": 640.883188240286,
+      "Not_Analysed_fraction_recorded_coverage_layer": 0.0,
+      "Not_Analysed_limitation": "No such coverage polygons in original image_footprint; not proof of complete assessment",
+      "buffer_outside_AOI_fraction": {
+        "0": 0.0,
+        "200": 0.0,
+        "400": 0.0
+      }
+    },
+    {
+      "candidate": "C2_inland_proposal",
+      "south_shift_m": 50,
+      "bounds_utm_m": [
+        816000.0,
+        9901950.0,
+        817000.0,
+        9902950.0
+      ],
+      "fully_inside_AOI": true,
+      "land_fraction_hypothesis": 0.39480217978684407,
+      "land_km2_hypothesis": 0.39480217978684407,
+      "all_records": 489,
+      "Destroyed": 237,
+      "Damaged": 197,
+      "Possibly damaged": 55,
+      "Destroyed_994": 232,
+      "Destroyed_on_land": 237,
+      "Destroyed_per_land_km2_hypothesis": 600.3006369619277,
+      "Not_Analysed_fraction_recorded_coverage_layer": 0.0,
+      "Not_Analysed_limitation": "No such coverage polygons in original image_footprint; not proof of complete assessment",
+      "buffer_outside_AOI_fraction": {
+        "0": 0.0,
+        "200": 0.0,
+        "400": 0.0
+      }
+    },
+    {
+      "candidate": "C2_inland_proposal",
+      "south_shift_m": 75,
+      "bounds_utm_m": [
+        816000.0,
+        9901925.0,
+        817000.0,
+        9902925.0
+      ],
+      "fully_inside_AOI": true,
+      "land_fraction_hypothesis": 0.4198021797868441,
+      "land_km2_hypothesis": 0.4198021797868441,
+      "all_records": 541,
+      "Destroyed": 237,
+      "Damaged": 220,
+      "Possibly damaged": 84,
+      "Destroyed_994": 232,
+      "Destroyed_on_land": 237,
+      "Destroyed_per_land_km2_hypothesis": 564.5516183844912,
+      "Not_Analysed_fraction_recorded_coverage_layer": 0.0,
+      "Not_Analysed_limitation": "No such coverage polygons in original image_footprint; not proof of complete assessment",
+      "buffer_outside_AOI_fraction": {
+        "0": 0.0,
+        "200": 0.0,
+        "400": 0.0
+      }
+    },
+    {
+      "candidate": "C2_inland_proposal",
+      "south_shift_m": 100,
+      "bounds_utm_m": [
+        816000.0,
+        9901900.0,
+        817000.0,
+        9902900.0
+      ],
+      "fully_inside_AOI": true,
+      "land_fraction_hypothesis": 0.44480217978684405,
+      "land_km2_hypothesis": 0.44480217978684405,
+      "all_records": 586,
+      "Destroyed": 237,
+      "Damaged": 232,
+      "Possibly damaged": 117,
+      "Destroyed_994": 232,
+      "Destroyed_on_land": 237,
+      "Destroyed_per_land_km2_hypothesis": 532.8211298640083,
+      "Not_Analysed_fraction_recorded_coverage_layer": 0.0,
+      "Not_Analysed_limitation": "No such coverage polygons in original image_footprint; not proof of complete assessment",
+      "buffer_outside_AOI_fraction": {
+        "0": 0.0,
+        "200": 0.0,
+        "400": 0.0
+      }
+    },
+    {
+      "candidate": "C2_inland_proposal",
+      "south_shift_m": 125,
+      "bounds_utm_m": [
+        816000.0,
+        9901875.0,
+        817000.0,
+        9902875.0
+      ],
+      "fully_inside_AOI": true,
+      "land_fraction_hypothesis": 0.4698021797868439,
+      "land_km2_hypothesis": 0.4698021797868439,
+      "all_records": 634,
+      "Destroyed": 237,
+      "Damaged": 245,
+      "Possibly damaged": 152,
+      "Destroyed_994": 232,
+      "Destroyed_on_land": 237,
+      "Destroyed_per_land_km2_hypothesis": 504.4676465901677,
+      "Not_Analysed_fraction_recorded_coverage_layer": 0.0,
+      "Not_Analysed_limitation": "No such coverage polygons in original image_footprint; not proof of complete assessment",
+      "buffer_outside_AOI_fraction": {
+        "0": 0.0,
+        "200": 0.0,
+        "400": 0.0
+      }
+    },
+    {
+      "candidate": "C2_inland_proposal",
+      "south_shift_m": 150,
+      "bounds_utm_m": [
+        816000.0,
+        9901850.0,
+        817000.0,
+        9902850.0
+      ],
+      "fully_inside_AOI": true,
+      "land_fraction_hypothesis": 0.494802179786844,
+      "land_km2_hypothesis": 0.494802179786844,
+      "all_records": 692,
+      "Destroyed": 237,
+      "Damaged": 261,
+      "Possibly damaged": 194,
+      "Destroyed_994": 232,
+      "Destroyed_on_land": 237,
+      "Destroyed_per_land_km2_hypothesis": 478.9792965384617,
+      "Not_Analysed_fraction_recorded_coverage_layer": 0.0,
+      "Not_Analysed_limitation": "No such coverage polygons in original image_footprint; not proof of complete assessment",
+      "buffer_outside_AOI_fraction": {
+        "0": 0.0,
+        "200": 0.0,
+        "400": 0.0
+      }
+    },
+    {
+      "candidate": "C2_inland_proposal",
+      "south_shift_m": 175,
+      "bounds_utm_m": [
+        816000.0,
+        9901825.0,
+        817000.0,
+        9902825.0
+      ],
+      "fully_inside_AOI": true,
+      "land_fraction_hypothesis": 0.519802179786844,
+      "land_km2_hypothesis": 0.519802179786844,
+      "all_records": 735,
+      "Destroyed": 237,
+      "Damaged": 275,
+      "Possibly damaged": 223,
+      "Destroyed_994": 232,
+      "Destroyed_on_land": 237,
+      "Destroyed_per_land_km2_hypothesis": 455.94268207414393,
+      "Not_Analysed_fraction_recorded_coverage_layer": 0.0,
+      "Not_Analysed_limitation": "No such coverage polygons in original image_footprint; not proof of complete assessment",
+      "buffer_outside_AOI_fraction": {
+        "0": 0.0,
+        "200": 0.0,
+        "400": 0.0
+      }
+    },
+    {
+      "candidate": "C2_inland_proposal",
+      "south_shift_m": 200,
+      "bounds_utm_m": [
+        816000.0,
+        9901800.0,
+        817000.0,
+        9902800.0
+      ],
+      "fully_inside_AOI": true,
+      "land_fraction_hypothesis": 0.5448021797868442,
+      "land_km2_hypothesis": 0.5448021797868442,
+      "all_records": 775,
+      "Destroyed": 237,
+      "Damaged": 282,
+      "Possibly damaged": 256,
+      "Destroyed_994": 232,
+      "Destroyed_on_land": 237,
+      "Destroyed_per_land_km2_hypothesis": 435.02028588198215,
+      "Not_Analysed_fraction_recorded_coverage_layer": 0.0,
+      "Not_Analysed_limitation": "No such coverage polygons in original image_footprint; not proof of complete assessment",
+      "buffer_outside_AOI_fraction": {
+        "0": 0.0,
+        "200": 0.0,
+        "400": 0.0
+      }
+    },
+    {
+      "candidate": "C2_inland_proposal",
+      "south_shift_m": 225,
+      "bounds_utm_m": [
+        816000.0,
+        9901775.0,
+        817000.0,
+        9902775.0
+      ],
+      "fully_inside_AOI": true,
+      "land_fraction_hypothesis": 0.5698021797868442,
+      "land_km2_hypothesis": 0.5698021797868442,
+      "all_records": 804,
+      "Destroyed": 237,
+      "Damaged": 283,
+      "Possibly damaged": 284,
+      "Destroyed_994": 232,
+      "Destroyed_on_land": 237,
+      "Destroyed_per_land_km2_hypothesis": 415.9338247682006,
+      "Not_Analysed_fraction_recorded_coverage_layer": 0.0,
+      "Not_Analysed_limitation": "No such coverage polygons in original image_footprint; not proof of complete assessment",
+      "buffer_outside_AOI_fraction": {
+        "0": 0.0,
+        "200": 0.0,
+        "400": 0.0
+      }
+    },
+    {
+      "candidate": "C2_inland_proposal",
+      "south_shift_m": 250,
+      "bounds_utm_m": [
+        816000.0,
+        9901750.0,
+        817000.0,
+        9902750.0
+      ],
+      "fully_inside_AOI": true,
+      "land_fraction_hypothesis": 0.5948021797868441,
+      "land_km2_hypothesis": 0.5948021797868441,
+      "all_records": 826,
+      "Destroyed": 237,
+      "Damaged": 290,
+      "Possibly damaged": 299,
+      "Destroyed_994": 232,
+      "Destroyed_on_land": 237,
+      "Destroyed_per_land_km2_hypothesis": 398.45180137862366,
+      "Not_Analysed_fraction_recorded_coverage_layer": 0.0,
+      "Not_Analysed_limitation": "No such coverage polygons in original image_footprint; not proof of complete assessment",
+      "buffer_outside_AOI_fraction": {
+        "0": 0.0,
+        "200": 0.0,
+        "400": 0.0
+      }
+    },
+    {
+      "candidate": "C2_inland_proposal",
+      "south_shift_m": 275,
+      "bounds_utm_m": [
+        816000.0,
+        9901725.0,
+        817000.0,
+        9902725.0
+      ],
+      "fully_inside_AOI": true,
+      "land_fraction_hypothesis": 0.6198021797868442,
+      "land_km2_hypothesis": 0.6198021797868442,
+      "all_records": 845,
+      "Destroyed": 237,
+      "Damaged": 291,
+      "Possibly damaged": 317,
+      "Destroyed_994": 232,
+      "Destroyed_on_land": 237,
+      "Destroyed_per_land_km2_hypothesis": 382.3800685591434,
+      "Not_Analysed_fraction_recorded_coverage_layer": 0.0,
+      "Not_Analysed_limitation": "No such coverage polygons in original image_footprint; not proof of complete assessment",
+      "buffer_outside_AOI_fraction": {
+        "0": 0.0,
+        "200": 0.0,
+        "400": 0.0
+      }
+    },
+    {
+      "candidate": "C2_inland_proposal",
+      "south_shift_m": 300,
+      "bounds_utm_m": [
+        816000.0,
+        9901700.0,
+        817000.0,
+        9902700.0
+      ],
+      "fully_inside_AOI": true,
+      "land_fraction_hypothesis": 0.6448021797868442,
+      "land_km2_hypothesis": 0.6448021797868442,
+      "all_records": 867,
+      "Destroyed": 237,
+      "Damaged": 292,
+      "Possibly damaged": 338,
+      "Destroyed_994": 232,
+      "Destroyed_on_land": 237,
+      "Destroyed_per_land_km2_hypothesis": 367.55458872416716,
+      "Not_Analysed_fraction_recorded_coverage_layer": 0.0,
+      "Not_Analysed_limitation": "No such coverage polygons in original image_footprint; not proof of complete assessment",
+      "buffer_outside_AOI_fraction": {
+        "0": 0.0,
+        "200": 0.0,
+        "400": 0.0
+      }
+    },
+    {
+      "candidate": "C2_inland_proposal",
+      "south_shift_m": 325,
+      "bounds_utm_m": [
+        816000.0,
+        9901675.0,
+        817000.0,
+        9902675.0
+      ],
+      "fully_inside_AOI": true,
+      "land_fraction_hypothesis": 0.6698021797868442,
+      "land_km2_hypothesis": 0.6698021797868442,
+      "all_records": 886,
+      "Destroyed": 237,
+      "Damaged": 293,
+      "Possibly damaged": 356,
+      "Destroyed_994": 232,
+      "Destroyed_on_land": 237,
+      "Destroyed_per_land_km2_hypothesis": 353.8358147407376,
+      "Not_Analysed_fraction_recorded_coverage_layer": 0.0,
+      "Not_Analysed_limitation": "No such coverage polygons in original image_footprint; not proof of complete assessment",
+      "buffer_outside_AOI_fraction": {
+        "0": 0.0,
+        "200": 0.0,
+        "400": 0.0
+      }
+    },
+    {
+      "candidate": "C2_inland_proposal",
+      "south_shift_m": 350,
+      "bounds_utm_m": [
+        816000.0,
+        9901650.0,
+        817000.0,
+        9902650.0
+      ],
+      "fully_inside_AOI": true,
+      "land_fraction_hypothesis": 0.6948021797868442,
+      "land_km2_hypothesis": 0.6948021797868442,
+      "all_records": 911,
+      "Destroyed": 237,
+      "Damaged": 293,
+      "Possibly damaged": 381,
+      "Destroyed_994": 232,
+      "Destroyed_on_land": 237,
+      "Destroyed_per_land_km2_hypothesis": 341.1042839167666,
+      "Not_Analysed_fraction_recorded_coverage_layer": 0.0,
+      "Not_Analysed_limitation": "No such coverage polygons in original image_footprint; not proof of complete assessment",
+      "buffer_outside_AOI_fraction": {
+        "0": 0.0,
+        "200": 0.0,
+        "400": 0.0
+      }
+    },
+    {
+      "candidate": "C2_inland_proposal",
+      "south_shift_m": 375,
+      "bounds_utm_m": [
+        816000.0,
+        9901625.0,
+        817000.0,
+        9902625.0
+      ],
+      "fully_inside_AOI": true,
+      "land_fraction_hypothesis": 0.7198021797868441,
+      "land_km2_hypothesis": 0.7198021797868441,
+      "all_records": 928,
+      "Destroyed": 237,
+      "Damaged": 293,
+      "Possibly damaged": 398,
+      "Destroyed_994": 232,
+      "Destroyed_on_land": 237,
+      "Destroyed_per_land_km2_hypothesis": 329.2571301606548,
+      "Not_Analysed_fraction_recorded_coverage_layer": 0.0,
+      "Not_Analysed_limitation": "No such coverage polygons in original image_footprint; not proof of complete assessment",
+      "buffer_outside_AOI_fraction": {
+        "0": 0.0,
+        "200": 0.0,
+        "400": 0.0
+      }
+    },
+    {
+      "candidate": "C2_inland_proposal",
+      "south_shift_m": 400,
+      "bounds_utm_m": [
+        816000.0,
+        9901600.0,
+        817000.0,
+        9902600.0
+      ],
+      "fully_inside_AOI": true,
+      "land_fraction_hypothesis": 0.7448021797868442,
+      "land_km2_hypothesis": 0.7448021797868442,
+      "all_records": 942,
+      "Destroyed": 237,
+      "Damaged": 293,
+      "Possibly damaged": 412,
+      "Destroyed_994": 232,
+      "Destroyed_on_land": 237,
+      "Destroyed_per_land_km2_hypothesis": 318.20529857717025,
+      "Not_Analysed_fraction_recorded_coverage_layer": 0.0,
+      "Not_Analysed_limitation": "No such coverage polygons in original image_footprint; not proof of complete assessment",
+      "buffer_outside_AOI_fraction": {
+        "0": 0.0,
+        "200": 0.0,
+        "400": 0.0
+      }
+    },
+    {
+      "candidate": "C2_inland_proposal",
+      "south_shift_m": 425,
+      "bounds_utm_m": [
+        816000.0,
+        9901575.0,
+        817000.0,
+        9902575.0
+      ],
+      "fully_inside_AOI": true,
+      "land_fraction_hypothesis": 0.7698021797868442,
+      "land_km2_hypothesis": 0.7698021797868442,
+      "all_records": 956,
+      "Destroyed": 237,
+      "Damaged": 293,
+      "Possibly damaged": 426,
+      "Destroyed_994": 232,
+      "Destroyed_on_land": 237,
+      "Destroyed_per_land_km2_hypothesis": 307.8713028139574,
+      "Not_Analysed_fraction_recorded_coverage_layer": 0.0,
+      "Not_Analysed_limitation": "No such coverage polygons in original image_footprint; not proof of complete assessment",
+      "buffer_outside_AOI_fraction": {
+        "0": 0.0,
+        "200": 0.0,
+        "400": 0.0
+      }
+    },
+    {
+      "candidate": "C2_inland_proposal",
+      "south_shift_m": 450,
+      "bounds_utm_m": [
+        816000.0,
+        9901550.0,
+        817000.0,
+        9902550.0
+      ],
+      "fully_inside_AOI": true,
+      "land_fraction_hypothesis": 0.7948021797868442,
+      "land_km2_hypothesis": 0.7948021797868442,
+      "all_records": 963,
+      "Destroyed": 237,
+      "Damaged": 293,
+      "Possibly damaged": 433,
+      "Destroyed_994": 232,
+      "Destroyed_on_land": 237,
+      "Destroyed_per_land_km2_hypothesis": 298.187405655531,
+      "Not_Analysed_fraction_recorded_coverage_layer": 0.0,
+      "Not_Analysed_limitation": "No such coverage polygons in original image_footprint; not proof of complete assessment",
+      "buffer_outside_AOI_fraction": {
+        "0": 0.0,
+        "200": 0.0,
+        "400": 0.0
+      }
+    },
+    {
+      "candidate": "C2_inland_proposal",
+      "south_shift_m": 475,
+      "bounds_utm_m": [
+        816000.0,
+        9901525.0,
+        817000.0,
+        9902525.0
+      ],
+      "fully_inside_AOI": true,
+      "land_fraction_hypothesis": 0.8196551251967652,
+      "land_km2_hypothesis": 0.8196551251967652,
+      "all_records": 971,
+      "Destroyed": 237,
+      "Damaged": 296,
+      "Possibly damaged": 438,
+      "Destroyed_994": 232,
+      "Destroyed_on_land": 237,
+      "Destroyed_per_land_km2_hypothesis": 289.1459989872035,
+      "Not_Analysed_fraction_recorded_coverage_layer": 0.0,
+      "Not_Analysed_limitation": "No such coverage polygons in original image_footprint; not proof of complete assessment",
+      "buffer_outside_AOI_fraction": {
+        "0": 0.0,
+        "200": 0.0,
+        "400": 0.0
+      }
+    },
+    {
+      "candidate": "C2_inland_proposal",
+      "south_shift_m": 500,
+      "bounds_utm_m": [
+        816000.0,
+        9901500.0,
+        817000.0,
+        9902500.0
+      ],
+      "fully_inside_AOI": true,
+      "land_fraction_hypothesis": 0.8436437554117051,
+      "land_km2_hypothesis": 0.8436437554117051,
+      "all_records": 973,
+      "Destroyed": 235,
+      "Damaged": 297,
+      "Possibly damaged": 441,
+      "Destroyed_994": 230,
+      "Destroyed_on_land": 235,
+      "Destroyed_per_land_km2_hypothesis": 278.5535938511369,
+      "Not_Analysed_fraction_recorded_coverage_layer": 0.0,
+      "Not_Analysed_limitation": "No such coverage polygons in original image_footprint; not proof of complete assessment",
+      "buffer_outside_AOI_fraction": {
+        "0": 0.0,
+        "200": 0.0,
+        "400": 0.0
+      }
+    },
+    {
+      "candidate": "C2_inland_proposal",
+      "south_shift_m": 525,
+      "bounds_utm_m": [
+        816000.0,
+        9901475.0,
+        817000.0,
+        9902475.0
+      ],
+      "fully_inside_AOI": true,
+      "land_fraction_hypothesis": 0.8652130100180713,
+      "land_km2_hypothesis": 0.8652130100180713,
+      "all_records": 963,
+      "Destroyed": 223,
+      "Damaged": 298,
+      "Possibly damaged": 442,
+      "Destroyed_994": 218,
+      "Destroyed_on_land": 223,
+      "Destroyed_per_land_km2_hypothesis": 257.73999861068006,
+      "Not_Analysed_fraction_recorded_coverage_layer": 0.0,
+      "Not_Analysed_limitation": "No such coverage polygons in original image_footprint; not proof of complete assessment",
+      "buffer_outside_AOI_fraction": {
+        "0": 0.0,
+        "200": 0.0,
+        "400": 0.0
+      }
+    },
+    {
+      "candidate": "C2_inland_proposal",
+      "south_shift_m": 550,
+      "bounds_utm_m": [
+        816000.0,
+        9901450.0,
+        817000.0,
+        9902450.0
+      ],
+      "fully_inside_AOI": true,
+      "land_fraction_hypothesis": 0.8855863323672469,
+      "land_km2_hypothesis": 0.8855863323672469,
+      "all_records": 945,
+      "Destroyed": 204,
+      "Damaged": 298,
+      "Possibly damaged": 443,
+      "Destroyed_994": 199,
+      "Destroyed_on_land": 204,
+      "Destroyed_per_land_km2_hypothesis": 230.3558586486885,
+      "Not_Analysed_fraction_recorded_coverage_layer": 0.0,
+      "Not_Analysed_limitation": "No such coverage polygons in original image_footprint; not proof of complete assessment",
+      "buffer_outside_AOI_fraction": {
+        "0": 0.0,
+        "200": 0.0,
+        "400": 0.0
+      }
+    },
+    {
+      "candidate": "C2_inland_proposal",
+      "south_shift_m": 575,
+      "bounds_utm_m": [
+        816000.0,
+        9901425.0,
+        817000.0,
+        9902425.0
+      ],
+      "fully_inside_AOI": true,
+      "land_fraction_hypothesis": 0.904994775465462,
+      "land_km2_hypothesis": 0.904994775465462,
+      "all_records": 936,
+      "Destroyed": 195,
+      "Damaged": 298,
+      "Possibly damaged": 443,
+      "Destroyed_994": 190,
+      "Destroyed_on_land": 195,
+      "Destroyed_per_land_km2_hypothesis": 215.47085716567423,
+      "Not_Analysed_fraction_recorded_coverage_layer": 0.0,
+      "Not_Analysed_limitation": "No such coverage polygons in original image_footprint; not proof of complete assessment",
+      "buffer_outside_AOI_fraction": {
+        "0": 0.0,
+        "200": 0.0,
+        "400": 0.0
+      }
+    }
+  ]
+}

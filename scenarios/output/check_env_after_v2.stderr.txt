@@ -1,0 +1,8 @@
+jitc_llvm_init(): LLVM API initialization failed ..
+Traceback (most recent call last):
+  File "D:\Drone_Sim_Sionna\scenarios\scripts\check_env.py", line 213, in main
+    street = street_check(config)
+             ^^^^^^^^^^^^^^^^^^^^
+  File "D:\Drone_Sim_Sionna\scenarios\scripts\check_env.py", line 88, in street_check
+    raise ValueError("Expected one TX/RX with one antenna each")
+ValueError: Expected one TX/RX with one antenna each

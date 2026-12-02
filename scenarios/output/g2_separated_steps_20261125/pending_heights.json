@@ -1,0 +1,20 @@
+{
+  "drone_agl_m": {
+    "proposal": 32,
+    "status": "ожидает ответа"
+  },
+  "tower_antenna_agl_m": {
+    "proposal": 32.5,
+    "status": "ожидает ответа"
+  },
+  "user_rx_agl_m": {
+    "proposal": 1.5,
+    "status": "ожидает ответа"
+  },
+  "vertical_order": "ожидает ответа: антенна на 0.5 м выше дрона или дрон выше антенны",
+  "future_links": [
+    "drone-user access",
+    "drone-tower backhaul"
+  ],
+  "G2": "FAIL"
+}

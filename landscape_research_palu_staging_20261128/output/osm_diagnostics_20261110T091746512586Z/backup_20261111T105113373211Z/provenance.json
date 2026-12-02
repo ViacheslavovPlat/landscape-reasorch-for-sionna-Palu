@@ -1,0 +1,25 @@
+{
+  "dates": [
+    "2018-09-27T23:59:59Z",
+    "2018-10-10T23:59:59Z",
+    "2018-10-31T23:59:59Z",
+    "2018-12-31T23:59:59Z",
+    "2026-11-10T09:17:47Z"
+  ],
+  "created_at_utc": "2026-11-10T09:17:47.024815+00:00",
+  "candidate_sha256": "d03e2e575ce7407f00ca19156deb3abb09ceb31394d1737792d35c6e88db55aa",
+  "archive_sha256": "fed7cc6858ba011281eee7e7e1828b98ddfbb86eca97ee16b43d816328dd3452",
+  "versions": {
+    "osmnx": "2.1.1",
+    "geopandas": "1.2.0",
+    "shapely": "2.2.0",
+    "requests": "2.34.2"
+  },
+  "osmnx_parser_signature": "(response_jsons: 'Iterable[dict[str, Any]]', polygon: 'Polygon | MultiPolygon', tags: 'dict[str, bool | str | list[str]]') -> 'gpd.GeoDataFrame'",
+  "count_contract": "OSM building polygons with positive area intersection; height or building:levels presence, not validity. Points: v3 Destroyed and or_src_id=994, separate fixed denominator.",
+  "date_contract": "date-only end of day UTC; current instant frozen once; database snapshot is not physical pre-disaster state",
+  "docs": [
+    "https://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_QL",
+    "https://overpass.private.coffee/"
+  ]
+}

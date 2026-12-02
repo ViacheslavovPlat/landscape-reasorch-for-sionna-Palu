@@ -1,0 +1,237 @@
+{
+  "created_at_utc": "2026-11-09T17:27:06.544790+00:00",
+  "archive": "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\ESMR317\\EMSR317_13PALUSOUTHEAST_02GRADING_MAP_v1_vector.zip",
+  "sha256": "e91ba47ce38e58a1dad356d91b043abf5c8b9c62b6919cee0504429904cb8997",
+  "geometry_checks": {
+    "AOI": {
+      "records": 1,
+      "crs": "EPSG:4326",
+      "geometry_types": {
+        "Polygon": 1
+      },
+      "null_geometry": 0,
+      "empty_geometry": 0,
+      "invalid_geometry": 0,
+      "validity_reasons": {
+        "Valid Geometry": 1
+      }
+    },
+    "image_footprint": {
+      "records": 6,
+      "crs": "EPSG:4326",
+      "geometry_types": {
+        "Polygon": 5,
+        "MultiPolygon": 1
+      },
+      "null_geometry": 0,
+      "empty_geometry": 0,
+      "invalid_geometry": 0,
+      "validity_reasons": {
+        "Valid Geometry": 6
+      }
+    },
+    "built_up": {
+      "records": 18573,
+      "crs": "EPSG:4326",
+      "geometry_types": {
+        "Point": 18573
+      },
+      "null_geometry": 0,
+      "empty_geometry": 0,
+      "invalid_geometry": 0,
+      "validity_reasons": {
+        "Valid Geometry": 18573
+      }
+    }
+  },
+  "utm_calculation": {
+    "longitude": 119.91893740600005,
+    "latitude": -0.9363976454999374,
+    "zone": 50,
+    "epsg": 32750
+  },
+  "source_rows": [
+    {
+      "source_nam": "Open Street Map",
+      "src_date": "Not Applicable",
+      "source_tm": "Not Applicable",
+      "sensor_gsd": "Not Applicable",
+      "eventphase": "Pre-event",
+      "src_id": 994
+    },
+    {
+      "source_nam": "Not Applicable",
+      "src_date": "Not Applicable",
+      "source_tm": "Not Applicable",
+      "sensor_gsd": "Not Applicable",
+      "eventphase": "Not Applicable",
+      "src_id": 997
+    },
+    {
+      "source_nam": "WorldView-3",
+      "src_date": "02/10/2018",
+      "source_tm": "02:50:00Z",
+      "sensor_gsd": "0.5 m",
+      "eventphase": "Post-event",
+      "src_id": 4
+    },
+    {
+      "source_nam": "WorldView-2",
+      "src_date": "01/10/2018",
+      "source_tm": "02:26:00Z",
+      "sensor_gsd": "0.5 m",
+      "eventphase": "Post-event",
+      "src_id": 3
+    }
+  ],
+  "unresolved_source_ids": {
+    "images.or_src_id": [],
+    "points.or_src_id": [],
+    "points.dmg_src_id": []
+  },
+  "counts": [
+    {
+      "mask": "AOI",
+      "damage_gra": "Damaged",
+      "inside_or_boundary": 122,
+      "outside": 0
+    },
+    {
+      "mask": "AOI",
+      "damage_gra": "Destroyed",
+      "inside_or_boundary": 1509,
+      "outside": 0
+    },
+    {
+      "mask": "AOI",
+      "damage_gra": "None",
+      "inside_or_boundary": 16350,
+      "outside": 0
+    },
+    {
+      "mask": "AOI",
+      "damage_gra": "Possibly damaged",
+      "inside_or_boundary": 592,
+      "outside": 0
+    },
+    {
+      "mask": "image_union",
+      "damage_gra": "Damaged",
+      "inside_or_boundary": 122,
+      "outside": 0
+    },
+    {
+      "mask": "image_union",
+      "damage_gra": "Destroyed",
+      "inside_or_boundary": 1509,
+      "outside": 0
+    },
+    {
+      "mask": "image_union",
+      "damage_gra": "None",
+      "inside_or_boundary": 16350,
+      "outside": 0
+    },
+    {
+      "mask": "image_union",
+      "damage_gra": "Possibly damaged",
+      "inside_or_boundary": 592,
+      "outside": 0
+    },
+    {
+      "mask": "Not Analysed",
+      "damage_gra": "Damaged",
+      "inside_or_boundary": 0,
+      "outside": 122
+    },
+    {
+      "mask": "Not Analysed",
+      "damage_gra": "Destroyed",
+      "inside_or_boundary": 0,
+      "outside": 1509
+    },
+    {
+      "mask": "Not Analysed",
+      "damage_gra": "None",
+      "inside_or_boundary": 22,
+      "outside": 16328
+    },
+    {
+      "mask": "Not Analysed",
+      "damage_gra": "Possibly damaged",
+      "inside_or_boundary": 0,
+      "outside": 592
+    },
+    {
+      "mask": "conservative_proposal",
+      "damage_gra": "Damaged",
+      "inside_or_boundary": 122,
+      "outside": 0
+    },
+    {
+      "mask": "conservative_proposal",
+      "damage_gra": "Destroyed",
+      "inside_or_boundary": 1509,
+      "outside": 0
+    },
+    {
+      "mask": "conservative_proposal",
+      "damage_gra": "None",
+      "inside_or_boundary": 16328,
+      "outside": 22
+    },
+    {
+      "mask": "conservative_proposal",
+      "damage_gra": "Possibly damaged",
+      "inside_or_boundary": 592,
+      "outside": 0
+    },
+    {
+      "mask": "per_image_geometric_alternative",
+      "damage_gra": "Damaged",
+      "inside_or_boundary": 122,
+      "outside": 0
+    },
+    {
+      "mask": "per_image_geometric_alternative",
+      "damage_gra": "Destroyed",
+      "inside_or_boundary": 1509,
+      "outside": 0
+    },
+    {
+      "mask": "per_image_geometric_alternative",
+      "damage_gra": "None",
+      "inside_or_boundary": 16328,
+      "outside": 22
+    },
+    {
+      "mask": "per_image_geometric_alternative",
+      "damage_gra": "Possibly damaged",
+      "inside_or_boundary": 592,
+      "outside": 0
+    }
+  ],
+  "points_on_boundary": {
+    "AOI": 0,
+    "image_union": 0,
+    "Not Analysed": 0,
+    "conservative_proposal": 0,
+    "per_image_geometric_alternative": null
+  },
+  "areas_m2": {
+    "AOI": 35090686.11385992,
+    "image_union": 81704161.84928603,
+    "Not Analysed": 508100.0996356959,
+    "conservative_proposal": 34582628.37007735,
+    "per_image_geometric_alternative": 34582628.37007736
+  },
+  "excluded_outside_AOI_m2": 42.35585578836236,
+  "AOI_without_image_m2": 0.0,
+  "alternative_minus_conservative_m2": 0.0,
+  "mask_status": "PROPOSAL ONLY; no class assignment or candidate selection",
+  "versions": {
+    "geopandas": "1.2.0",
+    "shapely": "2.2.0",
+    "matplotlib": "3.11.2"
+  }
+}

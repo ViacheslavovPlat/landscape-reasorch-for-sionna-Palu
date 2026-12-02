@@ -1,0 +1,95 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.84344,
+          -0.88399
+        ]
+      },
+      "properties": {
+        "name": "PGM search-result position",
+        "lon": 119.84344,
+        "lat": -0.88399,
+        "utm_x_m": 816497.031567659,
+        "utm_y_m": 9902171.228262262,
+        "local_x_m": -1002.9684323410038,
+        "local_y_m": 671.2282622624189,
+        "distance_C3_center_m": 1206.8525412544805,
+        "distance_C3_boundary_outside_m": 531.3156893307166,
+        "outside_scene_distance_m": 102.96843234100379,
+        "minimum_square_buffer_m": 502.9684323410038,
+        "status": "UNVERIFIED CANDIDATE; search-index text only; source opening returned 410; conflicting positions",
+        "source": "https://www.scribd.com/document/1072450411/Tssr-225001-Ibc-Palu-Grand-Mall",
+        "source_report_date_text": "2014-09-30; authenticity and operational status in 2018 unverified",
+        "tx_enabled": false,
+        "height_agl_m": null,
+        "power_dbm": null,
+        "frequency_hz": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.843333,
+          -0.884
+        ]
+      },
+      "properties": {
+        "name": "PGM nominal",
+        "lon": 119.843333,
+        "lat": -0.884,
+        "utm_x_m": 816485.1109393558,
+        "utm_y_m": 9902170.130722038,
+        "local_x_m": -1014.8890606442001,
+        "local_y_m": 670.1307220384479,
+        "distance_C3_center_m": 1216.1722698840977,
+        "distance_C3_boundary_outside_m": 542.2685749261066,
+        "outside_scene_distance_m": 114.88906064420007,
+        "minimum_square_buffer_m": 514.8890606442001,
+        "status": "UNVERIFIED CANDIDATE; search-index text only; source opening returned 410; conflicting positions",
+        "source": "https://www.scribd.com/document/1072450411/Tssr-225001-Ibc-Palu-Grand-Mall",
+        "source_report_date_text": "2014-09-30; authenticity and operational status in 2018 unverified",
+        "tx_enabled": false,
+        "height_agl_m": null,
+        "power_dbm": null,
+        "frequency_hz": null
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.84222,
+          -0.88373
+        ]
+      },
+      "properties": {
+        "name": "PGM candidate",
+        "lon": 119.84222,
+        "lat": -0.88373,
+        "utm_x_m": 816361.1458944015,
+        "utm_y_m": 9902200.105882073,
+        "local_x_m": -1138.854105598526,
+        "local_y_m": 700.1058820728213,
+        "distance_C3_center_m": 1336.8384045768516,
+        "distance_C3_boundary_outside_m": 669.46017975697,
+        "outside_scene_distance_m": 238.85410559852605,
+        "minimum_square_buffer_m": 638.8541055985261,
+        "status": "UNVERIFIED CANDIDATE; search-index text only; source opening returned 410; conflicting positions",
+        "source": "https://www.scribd.com/document/1072450411/Tssr-225001-Ibc-Palu-Grand-Mall",
+        "source_report_date_text": "2014-09-30; authenticity and operational status in 2018 unverified",
+        "tx_enabled": false,
+        "height_agl_m": null,
+        "power_dbm": null,
+        "frequency_hz": null
+      }
+    }
+  ]
+}

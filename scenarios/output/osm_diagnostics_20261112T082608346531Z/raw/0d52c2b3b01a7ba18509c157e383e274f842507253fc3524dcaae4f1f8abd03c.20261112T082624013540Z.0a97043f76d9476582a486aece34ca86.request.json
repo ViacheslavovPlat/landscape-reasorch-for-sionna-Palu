@@ -1,0 +1,40 @@
+{
+  "url": "https://api.heigit.org/ohsome-api/v2-rc/extraction/features.parquet",
+  "body": {
+    "aoi": [
+      119.83537923993929,
+      -0.898194042799977,
+      119.86950968624807,
+      -0.8728667832299548
+    ],
+    "time": "2018-10-31T23:59:59Z",
+    "filter": "building=* and geometry:polygon",
+    "clip": false
+  },
+  "started_utc": "20261112T082624013540Z",
+  "timeout_seconds": [
+    30,
+    300
+  ],
+  "authentication": "OHSOME_API_KEY environment variable; value omitted",
+  "http_status": 200,
+  "response_headers": {
+    "Server": "nginx/1.31.0",
+    "Date": "Thu, 12 Nov 2026 08:26:24 GMT",
+    "Content-Type": "application/vnd.apache.parquet",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "content-disposition": "attachment; filename=\"features.parquet\"",
+    "vary": "Origin",
+    "x-envoy-upstream-service-time": "204",
+    "x-ratelimit-limit": "250",
+    "x-ratelimit-remaining": "247",
+    "x-ratelimit-reset": "1794558371",
+    "Strict-Transport-Security": "max-age=63072000",
+    "X-Content-Type-Options": "nosniff"
+  },
+  "daily_remaining": 247,
+  "response_file": "0d52c2b3b01a7ba18509c157e383e274f842507253fc3524dcaae4f1f8abd03c.parquet",
+  "sha256": "9e6b0b32fdf4baa81a8f75ceb13715b074a0b3576a0cacb25fa81d51164badad",
+  "ended_utc": "2026-11-12T08:26:25.421367+00:00"
+}

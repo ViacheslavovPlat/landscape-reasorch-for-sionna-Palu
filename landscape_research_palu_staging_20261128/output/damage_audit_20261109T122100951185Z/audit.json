@@ -1,0 +1,2921 @@
+{
+  "created_at_utc": "2026-11-09T12:21:01.322155+00:00",
+  "raw_string_labels_preserved": true,
+  "None_display": "None (оценка: видимых повреждений нет); интерпретация не подтверждена для каждой точки",
+  "frequencies": {
+    "det_method": {
+      "None": 118454,
+      "Photo-interpretation": 2649,
+      "Not Applicable": 1394
+    },
+    "obj_type": {
+      "11-Residential Buildings": 122149,
+      "12-Non-residential Buildings": 348
+    },
+    "notation": {
+      "Building point": 75333,
+      "None": 47164
+    },
+    "info": {
+      "None": 118433,
+      "997-Not Applicable": 3769,
+      "1274-Other buildings not elsewhere classified": 118,
+      "123-Wholesale and retail trade buildings": 93,
+      "125-Industrial buildings and warehouses": 50,
+      "1251-Industrial buildings": 21,
+      "1272-Buildings used as places of worship and for religious activities": 6,
+      "127-Other non-residential buildings": 3,
+      "1263-School, university and research buildings": 2,
+      "1252-Reservoirs, silos and warehouses": 1,
+      "1264-Hospital or institutional care buildings": 1
+    },
+    "damage_gra": {
+      "None": 105542,
+      "Possibly damaged": 6480,
+      "Destroyed": 5352,
+      "Damaged": 5123
+    },
+    "dataset": {
+      "EMSR317_07PALU_GRA_v1_built_up_p": 47175,
+      "EMSR317_12PALUSOUTH_GRA_v1_built_up_p": 33090,
+      "EMSR317_13PALUSOUTHEAST_GRA_v1_built_up_p": 18573,
+      "EMSR317_11PALUEAST_GRA_v1_built_up_p": 16516,
+      "EMSR317_06PALUWEST_GRA_v1_built_up_p": 2635,
+      "EMSR317_05OTI_GRA_v1_built_up_p": 1425,
+      "EMSR317_08PALUEAST_GRA_v1_built_up_p": 993,
+      "EMSR317_15DOLOEAST_GRA_v1_built_up_p": 926,
+      "EMSR317_03TOMPE_GRA_v1_built_up_p": 324,
+      "EMSR317_14DOLO_GRA_v1_built_up_p": 224,
+      "EMSR317_02LENDE_GRA_v1_built_up_p": 209,
+      "EMSR317_17SIBAWI_GRA_v1_built_up_p": 149,
+      "EMSR317_10PELABUHAN_GRA_v1_built_up_p": 67,
+      "EMSR317_09DONGGALA_GRA_v1_built_up_p": 66,
+      "EMSR317_01LOMBONGA_GRA_v1_built_up_p": 57,
+      "EMSR317_16SOULOWPATUA_GRA_v1_built_up_p": 56,
+      "EMSR317_04DAMPAL_GRA_v1_built_up_p": 9,
+      "EMSR317_18PAKOELI_GRA_v1_built_up_p": 3
+    }
+  },
+  "datasets": [
+    {
+      "dataset": "EMSR317_01LOMBONGA_GRA_v1_built_up_p",
+      "count": 57,
+      "bounds_lon_lat": [
+        119.80355644100007,
+        -0.17296321199995646,
+        119.81144611900004,
+        -0.14087369599997146
+      ]
+    },
+    {
+      "dataset": "EMSR317_02LENDE_GRA_v1_built_up_p",
+      "count": 209,
+      "bounds_lon_lat": [
+        119.8016473130001,
+        -0.2331352389999779,
+        119.8118467380001,
+        -0.20636449599993512
+      ]
+    },
+    {
+      "dataset": "EMSR317_03TOMPE_GRA_v1_built_up_p",
+      "count": 324,
+      "bounds_lon_lat": [
+        119.7759260580001,
+        -0.29698174599997174,
+        119.81460087700009,
+        -0.24446740099995168
+      ]
+    },
+    {
+      "dataset": "EMSR317_04DAMPAL_GRA_v1_built_up_p",
+      "count": 9,
+      "bounds_lon_lat": [
+        119.76339842000004,
+        -0.345232345999932,
+        119.76620341300008,
+        -0.3348478199999363
+      ]
+    },
+    {
+      "dataset": "EMSR317_05OTI_GRA_v1_built_up_p",
+      "count": 1425,
+      "bounds_lon_lat": [
+        119.7527789610001,
+        -0.40395861099995045,
+        119.79592049100006,
+        -0.35063819699996657
+      ]
+    },
+    {
+      "dataset": "EMSR317_06PALUWEST_GRA_v1_built_up_p",
+      "count": 2635,
+      "bounds_lon_lat": [
+        119.78306322800006,
+        -0.8641873429999691,
+        119.83011506000003,
+        -0.8107728309999516
+      ]
+    },
+    {
+      "dataset": "EMSR317_07PALU_GRA_v1_built_up_p",
+      "count": 47175,
+      "bounds_lon_lat": [
+        119.82730129700008,
+        -0.9123441439999738,
+        119.88613494900005,
+        -0.8643138209999393
+      ]
+    },
+    {
+      "dataset": "EMSR317_08PALUEAST_GRA_v1_built_up_p",
+      "count": 993,
+      "bounds_lon_lat": [
+        119.87744111200004,
+        -0.8640376829999354,
+        119.88557956400007,
+        -0.8109453679999774
+      ]
+    },
+    {
+      "dataset": "EMSR317_09DONGGALA_GRA_v1_built_up_p",
+      "count": 66,
+      "bounds_lon_lat": [
+        119.7398456520001,
+        -0.6820002979999344,
+        119.76055260500004,
+        -0.6624521889999642
+      ]
+    },
+    {
+      "dataset": "EMSR317_10PELABUHAN_GRA_v1_built_up_p",
+      "count": 67,
+      "bounds_lon_lat": [
+        119.8182780940001,
+        -0.11726486099996691,
+        119.82518656200011,
+        -0.1141367319999631
+      ]
+    },
+    {
+      "dataset": "EMSR317_11PALUEAST_GRA_v1_built_up_p",
+      "count": 16516,
+      "bounds_lon_lat": [
+        119.88613542000007,
+        -0.9122454069999435,
+        119.94516795600009,
+        -0.8641141739999512
+      ]
+    },
+    {
+      "dataset": "EMSR317_12PALUSOUTH_GRA_v1_built_up_p",
+      "count": 33090,
+      "bounds_lon_lat": [
+        119.83050696900011,
+        -0.9608596709999802,
+        119.88946295400001,
+        -0.9122403499999336
+      ]
+    },
+    {
+      "dataset": "EMSR317_13PALUSOUTHEAST_GRA_v1_built_up_p",
+      "count": 18573,
+      "bounds_lon_lat": [
+        119.88943872100003,
+        -0.9605011399999626,
+        119.9472993930001,
+        -0.9122532459999775
+      ]
+    },
+    {
+      "dataset": "EMSR317_14DOLO_GRA_v1_built_up_p",
+      "count": 224,
+      "bounds_lon_lat": [
+        119.86294579200012,
+        -1.0064621379999608,
+        119.89170494500001,
+        -0.9613446379999573
+      ]
+    },
+    {
+      "dataset": "EMSR317_15DOLOEAST_GRA_v1_built_up_p",
+      "count": 926,
+      "bounds_lon_lat": [
+        119.8946320450001,
+        -1.0081146429999421,
+        119.94682589100012,
+        -0.9605358559999786
+      ]
+    },
+    {
+      "dataset": "EMSR317_16SOULOWPATUA_GRA_v1_built_up_p",
+      "count": 56,
+      "bounds_lon_lat": [
+        119.86804306300007,
+        -1.0569393839999748,
+        119.92180565700005,
+        -1.0107776149999381
+      ]
+    },
+    {
+      "dataset": "EMSR317_17SIBAWI_GRA_v1_built_up_p",
+      "count": 149,
+      "bounds_lon_lat": [
+        119.88314289000004,
+        -1.151171265999949,
+        119.92333593500007,
+        -1.145400704999929
+      ]
+    },
+    {
+      "dataset": "EMSR317_18PAKOELI_GRA_v1_built_up_p",
+      "count": 3,
+      "bounds_lon_lat": [
+        119.9135531930001,
+        -1.2189894419999519,
+        119.92001664500003,
+        -1.192024748999927
+      ]
+    }
+  ],
+  "hex_test": {
+    "within": {
+      "joined_rows": 24174,
+      "unique_points": 24174,
+      "multiply_assigned_points": 0,
+      "combinations": [
+        {
+          "labels": [
+            "Damaged",
+            "Destroyed"
+          ],
+          "matching_cells": 118,
+          "max_abs_error": 0,
+          "sum_abs_error": 0
+        },
+        {
+          "labels": [
+            "Damaged",
+            "Destroyed",
+            "None"
+          ],
+          "matching_cells": 82,
+          "max_abs_error": 643,
+          "sum_abs_error": 8485
+        },
+        {
+          "labels": [
+            "Damaged",
+            "Destroyed",
+            "Possibly damaged"
+          ],
+          "matching_cells": 26,
+          "max_abs_error": 388,
+          "sum_abs_error": 5415
+        },
+        {
+          "labels": [
+            "Destroyed"
+          ],
+          "matching_cells": 19,
+          "max_abs_error": 449,
+          "sum_abs_error": 5034
+        },
+        {
+          "labels": [
+            "Damaged",
+            "Destroyed",
+            "None",
+            "Possibly damaged"
+          ],
+          "matching_cells": 19,
+          "max_abs_error": 995,
+          "sum_abs_error": 13900
+        },
+        {
+          "labels": [
+            "Damaged"
+          ],
+          "matching_cells": 16,
+          "max_abs_error": 534,
+          "sum_abs_error": 5240
+        },
+        {
+          "labels": [
+            "Destroyed",
+            "None"
+          ],
+          "matching_cells": 14,
+          "max_abs_error": 619,
+          "sum_abs_error": 10963
+        },
+        {
+          "labels": [
+            "Destroyed",
+            "Possibly damaged"
+          ],
+          "matching_cells": 12,
+          "max_abs_error": 449,
+          "sum_abs_error": 5423
+        },
+        {
+          "labels": [
+            "Destroyed",
+            "None",
+            "Possibly damaged"
+          ],
+          "matching_cells": 9,
+          "max_abs_error": 974,
+          "sum_abs_error": 12958
+        },
+        {
+          "labels": [
+            "Damaged",
+            "None"
+          ],
+          "matching_cells": 6,
+          "max_abs_error": 611,
+          "sum_abs_error": 10663
+        },
+        {
+          "labels": [
+            "Damaged",
+            "Possibly damaged"
+          ],
+          "matching_cells": 4,
+          "max_abs_error": 534,
+          "sum_abs_error": 7815
+        },
+        {
+          "labels": [
+            "Damaged",
+            "None",
+            "Possibly damaged"
+          ],
+          "matching_cells": 4,
+          "max_abs_error": 995,
+          "sum_abs_error": 13864
+        },
+        {
+          "labels": [
+            "Possibly damaged"
+          ],
+          "matching_cells": 1,
+          "max_abs_error": 585,
+          "sum_abs_error": 9137
+        },
+        {
+          "labels": [
+            "None"
+          ],
+          "matching_cells": 1,
+          "max_abs_error": 586,
+          "sum_abs_error": 13549
+        },
+        {
+          "labels": [
+            "None",
+            "Possibly damaged"
+          ],
+          "matching_cells": 1,
+          "max_abs_error": 974,
+          "sum_abs_error": 14100
+        },
+        {
+          "labels": [],
+          "matching_cells": 0,
+          "max_abs_error": 585,
+          "sum_abs_error": 10274
+        }
+      ],
+      "cells": [
+        {
+          "id": 111,
+          "NUMPOINTS": 14,
+          "raw_label_counts": {
+            "Damaged": 5,
+            "Destroyed": 9,
+            "None": 0,
+            "Possibly damaged": 11
+          }
+        },
+        {
+          "id": 332,
+          "NUMPOINTS": 15,
+          "raw_label_counts": {
+            "Damaged": 3,
+            "Destroyed": 12,
+            "None": 0,
+            "Possibly damaged": 10
+          }
+        },
+        {
+          "id": 1803,
+          "NUMPOINTS": 21,
+          "raw_label_counts": {
+            "Damaged": 14,
+            "Destroyed": 7,
+            "None": 0,
+            "Possibly damaged": 12
+          }
+        },
+        {
+          "id": 1804,
+          "NUMPOINTS": 50,
+          "raw_label_counts": {
+            "Damaged": 30,
+            "Destroyed": 20,
+            "None": 0,
+            "Possibly damaged": 16
+          }
+        },
+        {
+          "id": 1805,
+          "NUMPOINTS": 26,
+          "raw_label_counts": {
+            "Damaged": 17,
+            "Destroyed": 9,
+            "None": 0,
+            "Possibly damaged": 5
+          }
+        },
+        {
+          "id": 2021,
+          "NUMPOINTS": 13,
+          "raw_label_counts": {
+            "Damaged": 5,
+            "Destroyed": 8,
+            "None": 0,
+            "Possibly damaged": 13
+          }
+        },
+        {
+          "id": 2023,
+          "NUMPOINTS": 11,
+          "raw_label_counts": {
+            "Damaged": 7,
+            "Destroyed": 4,
+            "None": 0,
+            "Possibly damaged": 4
+          }
+        },
+        {
+          "id": 2240,
+          "NUMPOINTS": 6,
+          "raw_label_counts": {
+            "Damaged": 5,
+            "Destroyed": 1,
+            "None": 0,
+            "Possibly damaged": 5
+          }
+        },
+        {
+          "id": 2241,
+          "NUMPOINTS": 12,
+          "raw_label_counts": {
+            "Damaged": 10,
+            "Destroyed": 2,
+            "None": 0,
+            "Possibly damaged": 15
+          }
+        },
+        {
+          "id": 2242,
+          "NUMPOINTS": 14,
+          "raw_label_counts": {
+            "Damaged": 6,
+            "Destroyed": 8,
+            "None": 0,
+            "Possibly damaged": 8
+          }
+        },
+        {
+          "id": 2461,
+          "NUMPOINTS": 16,
+          "raw_label_counts": {
+            "Damaged": 14,
+            "Destroyed": 2,
+            "None": 0,
+            "Possibly damaged": 6
+          }
+        },
+        {
+          "id": 2900,
+          "NUMPOINTS": 7,
+          "raw_label_counts": {
+            "Damaged": 3,
+            "Destroyed": 4,
+            "None": 0,
+            "Possibly damaged": 3
+          }
+        },
+        {
+          "id": 3102,
+          "NUMPOINTS": 14,
+          "raw_label_counts": {
+            "Damaged": 7,
+            "Destroyed": 7,
+            "None": 0,
+            "Possibly damaged": 15
+          }
+        },
+        {
+          "id": 3117,
+          "NUMPOINTS": 11,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 11,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 3118,
+          "NUMPOINTS": 46,
+          "raw_label_counts": {
+            "Damaged": 43,
+            "Destroyed": 3,
+            "None": 0,
+            "Possibly damaged": 11
+          }
+        },
+        {
+          "id": 3334,
+          "NUMPOINTS": 33,
+          "raw_label_counts": {
+            "Damaged": 26,
+            "Destroyed": 7,
+            "None": 0,
+            "Possibly damaged": 93
+          }
+        },
+        {
+          "id": 3455,
+          "NUMPOINTS": 20,
+          "raw_label_counts": {
+            "Damaged": 1,
+            "Destroyed": 19,
+            "None": 7,
+            "Possibly damaged": 31
+          }
+        },
+        {
+          "id": 3676,
+          "NUMPOINTS": 19,
+          "raw_label_counts": {
+            "Damaged": 4,
+            "Destroyed": 15,
+            "None": 0,
+            "Possibly damaged": 80
+          }
+        },
+        {
+          "id": 3677,
+          "NUMPOINTS": 119,
+          "raw_label_counts": {
+            "Damaged": 55,
+            "Destroyed": 64,
+            "None": 0,
+            "Possibly damaged": 21
+          }
+        },
+        {
+          "id": 3678,
+          "NUMPOINTS": 15,
+          "raw_label_counts": {
+            "Damaged": 3,
+            "Destroyed": 12,
+            "None": 0,
+            "Possibly damaged": 26
+          }
+        },
+        {
+          "id": 3680,
+          "NUMPOINTS": 9,
+          "raw_label_counts": {
+            "Damaged": 9,
+            "Destroyed": 0,
+            "None": 0,
+            "Possibly damaged": 31
+          }
+        },
+        {
+          "id": 3681,
+          "NUMPOINTS": 30,
+          "raw_label_counts": {
+            "Damaged": 2,
+            "Destroyed": 28,
+            "None": 0,
+            "Possibly damaged": 3
+          }
+        },
+        {
+          "id": 3903,
+          "NUMPOINTS": 66,
+          "raw_label_counts": {
+            "Damaged": 17,
+            "Destroyed": 49,
+            "None": 0,
+            "Possibly damaged": 23
+          }
+        },
+        {
+          "id": 4125,
+          "NUMPOINTS": 64,
+          "raw_label_counts": {
+            "Damaged": 21,
+            "Destroyed": 43,
+            "None": 0,
+            "Possibly damaged": 162
+          }
+        },
+        {
+          "id": 4126,
+          "NUMPOINTS": 15,
+          "raw_label_counts": {
+            "Damaged": 12,
+            "Destroyed": 3,
+            "None": 0,
+            "Possibly damaged": 101
+          }
+        },
+        {
+          "id": 4346,
+          "NUMPOINTS": 103,
+          "raw_label_counts": {
+            "Damaged": 45,
+            "Destroyed": 58,
+            "None": 0,
+            "Possibly damaged": 92
+          }
+        },
+        {
+          "id": 4347,
+          "NUMPOINTS": 39,
+          "raw_label_counts": {
+            "Damaged": 22,
+            "Destroyed": 17,
+            "None": 0,
+            "Possibly damaged": 265
+          }
+        },
+        {
+          "id": 4348,
+          "NUMPOINTS": 36,
+          "raw_label_counts": {
+            "Damaged": 28,
+            "Destroyed": 8,
+            "None": 0,
+            "Possibly damaged": 254
+          }
+        },
+        {
+          "id": 4569,
+          "NUMPOINTS": 6,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 6,
+            "None": 0,
+            "Possibly damaged": 16
+          }
+        },
+        {
+          "id": 4570,
+          "NUMPOINTS": 63,
+          "raw_label_counts": {
+            "Damaged": 20,
+            "Destroyed": 43,
+            "None": 0,
+            "Possibly damaged": 101
+          }
+        },
+        {
+          "id": 4571,
+          "NUMPOINTS": 61,
+          "raw_label_counts": {
+            "Damaged": 39,
+            "Destroyed": 22,
+            "None": 1,
+            "Possibly damaged": 175
+          }
+        },
+        {
+          "id": 4792,
+          "NUMPOINTS": 126,
+          "raw_label_counts": {
+            "Damaged": 114,
+            "Destroyed": 12,
+            "None": 0,
+            "Possibly damaged": 7
+          }
+        },
+        {
+          "id": 4793,
+          "NUMPOINTS": 279,
+          "raw_label_counts": {
+            "Damaged": 260,
+            "Destroyed": 19,
+            "None": 0,
+            "Possibly damaged": 286
+          }
+        },
+        {
+          "id": 4794,
+          "NUMPOINTS": 78,
+          "raw_label_counts": {
+            "Damaged": 77,
+            "Destroyed": 1,
+            "None": 138,
+            "Possibly damaged": 160
+          }
+        },
+        {
+          "id": 4795,
+          "NUMPOINTS": 38,
+          "raw_label_counts": {
+            "Damaged": 38,
+            "Destroyed": 0,
+            "None": 561,
+            "Possibly damaged": 55
+          }
+        },
+        {
+          "id": 5015,
+          "NUMPOINTS": 27,
+          "raw_label_counts": {
+            "Damaged": 23,
+            "Destroyed": 4,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 5016,
+          "NUMPOINTS": 317,
+          "raw_label_counts": {
+            "Damaged": 213,
+            "Destroyed": 104,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 5017,
+          "NUMPOINTS": 90,
+          "raw_label_counts": {
+            "Damaged": 89,
+            "Destroyed": 1,
+            "None": 145,
+            "Possibly damaged": 50
+          }
+        },
+        {
+          "id": 5021,
+          "NUMPOINTS": 60,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 60,
+            "None": 281,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 5237,
+          "NUMPOINTS": 256,
+          "raw_label_counts": {
+            "Damaged": 129,
+            "Destroyed": 127,
+            "None": 0,
+            "Possibly damaged": 104
+          }
+        },
+        {
+          "id": 5238,
+          "NUMPOINTS": 7,
+          "raw_label_counts": {
+            "Damaged": 7,
+            "Destroyed": 0,
+            "None": 239,
+            "Possibly damaged": 179
+          }
+        },
+        {
+          "id": 5241,
+          "NUMPOINTS": 585,
+          "raw_label_counts": {
+            "Damaged": 51,
+            "Destroyed": 534,
+            "None": 232,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 5242,
+          "NUMPOINTS": 135,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 135,
+            "None": 174,
+            "Possibly damaged": 45
+          }
+        },
+        {
+          "id": 5458,
+          "NUMPOINTS": 61,
+          "raw_label_counts": {
+            "Damaged": 7,
+            "Destroyed": 54,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 5459,
+          "NUMPOINTS": 194,
+          "raw_label_counts": {
+            "Damaged": 191,
+            "Destroyed": 3,
+            "None": 0,
+            "Possibly damaged": 88
+          }
+        },
+        {
+          "id": 5460,
+          "NUMPOINTS": 9,
+          "raw_label_counts": {
+            "Damaged": 9,
+            "Destroyed": 0,
+            "None": 419,
+            "Possibly damaged": 23
+          }
+        },
+        {
+          "id": 5462,
+          "NUMPOINTS": 108,
+          "raw_label_counts": {
+            "Damaged": 24,
+            "Destroyed": 84,
+            "None": 643,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 5463,
+          "NUMPOINTS": 281,
+          "raw_label_counts": {
+            "Damaged": 26,
+            "Destroyed": 255,
+            "None": 537,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 5679,
+          "NUMPOINTS": 123,
+          "raw_label_counts": {
+            "Damaged": 92,
+            "Destroyed": 31,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 5680,
+          "NUMPOINTS": 224,
+          "raw_label_counts": {
+            "Damaged": 221,
+            "Destroyed": 3,
+            "None": 63,
+            "Possibly damaged": 5
+          }
+        },
+        {
+          "id": 5681,
+          "NUMPOINTS": 17,
+          "raw_label_counts": {
+            "Damaged": 17,
+            "Destroyed": 0,
+            "None": 328,
+            "Possibly damaged": 21
+          }
+        },
+        {
+          "id": 5901,
+          "NUMPOINTS": 582,
+          "raw_label_counts": {
+            "Damaged": 449,
+            "Destroyed": 133,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 5902,
+          "NUMPOINTS": 242,
+          "raw_label_counts": {
+            "Damaged": 242,
+            "Destroyed": 0,
+            "None": 9,
+            "Possibly damaged": 174
+          }
+        },
+        {
+          "id": 6121,
+          "NUMPOINTS": 16,
+          "raw_label_counts": {
+            "Damaged": 16,
+            "Destroyed": 0,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 6122,
+          "NUMPOINTS": 303,
+          "raw_label_counts": {
+            "Damaged": 303,
+            "Destroyed": 0,
+            "None": 0,
+            "Possibly damaged": 196
+          }
+        },
+        {
+          "id": 6123,
+          "NUMPOINTS": 111,
+          "raw_label_counts": {
+            "Damaged": 111,
+            "Destroyed": 0,
+            "None": 591,
+            "Possibly damaged": 129
+          }
+        },
+        {
+          "id": 6343,
+          "NUMPOINTS": 278,
+          "raw_label_counts": {
+            "Damaged": 202,
+            "Destroyed": 76,
+            "None": 0,
+            "Possibly damaged": 82
+          }
+        },
+        {
+          "id": 6344,
+          "NUMPOINTS": 21,
+          "raw_label_counts": {
+            "Damaged": 21,
+            "Destroyed": 0,
+            "None": 607,
+            "Possibly damaged": 388
+          }
+        },
+        {
+          "id": 6563,
+          "NUMPOINTS": 369,
+          "raw_label_counts": {
+            "Damaged": 278,
+            "Destroyed": 91,
+            "None": 0,
+            "Possibly damaged": 8
+          }
+        },
+        {
+          "id": 6564,
+          "NUMPOINTS": 40,
+          "raw_label_counts": {
+            "Damaged": 29,
+            "Destroyed": 11,
+            "None": 333,
+            "Possibly damaged": 273
+          }
+        },
+        {
+          "id": 6782,
+          "NUMPOINTS": 74,
+          "raw_label_counts": {
+            "Damaged": 21,
+            "Destroyed": 53,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 6783,
+          "NUMPOINTS": 194,
+          "raw_label_counts": {
+            "Damaged": 130,
+            "Destroyed": 64,
+            "None": 0,
+            "Possibly damaged": 111
+          }
+        },
+        {
+          "id": 6784,
+          "NUMPOINTS": 412,
+          "raw_label_counts": {
+            "Damaged": 326,
+            "Destroyed": 86,
+            "None": 292,
+            "Possibly damaged": 126
+          }
+        },
+        {
+          "id": 6785,
+          "NUMPOINTS": 41,
+          "raw_label_counts": {
+            "Damaged": 40,
+            "Destroyed": 1,
+            "None": 612,
+            "Possibly damaged": 62
+          }
+        },
+        {
+          "id": 6991,
+          "NUMPOINTS": 25,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 25,
+            "None": 0,
+            "Possibly damaged": 2
+          }
+        },
+        {
+          "id": 6997,
+          "NUMPOINTS": 8,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 8,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 6999,
+          "NUMPOINTS": 19,
+          "raw_label_counts": {
+            "Damaged": 4,
+            "Destroyed": 15,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 7000,
+          "NUMPOINTS": 6,
+          "raw_label_counts": {
+            "Damaged": 2,
+            "Destroyed": 4,
+            "None": 0,
+            "Possibly damaged": 2
+          }
+        },
+        {
+          "id": 7001,
+          "NUMPOINTS": 68,
+          "raw_label_counts": {
+            "Damaged": 56,
+            "Destroyed": 12,
+            "None": 0,
+            "Possibly damaged": 14
+          }
+        },
+        {
+          "id": 7002,
+          "NUMPOINTS": 94,
+          "raw_label_counts": {
+            "Damaged": 80,
+            "Destroyed": 14,
+            "None": 9,
+            "Possibly damaged": 77
+          }
+        },
+        {
+          "id": 7003,
+          "NUMPOINTS": 136,
+          "raw_label_counts": {
+            "Damaged": 136,
+            "Destroyed": 0,
+            "None": 215,
+            "Possibly damaged": 101
+          }
+        },
+        {
+          "id": 7004,
+          "NUMPOINTS": 83,
+          "raw_label_counts": {
+            "Damaged": 83,
+            "Destroyed": 0,
+            "None": 370,
+            "Possibly damaged": 62
+          }
+        },
+        {
+          "id": 7212,
+          "NUMPOINTS": 16,
+          "raw_label_counts": {
+            "Damaged": 2,
+            "Destroyed": 14,
+            "None": 0,
+            "Possibly damaged": 1
+          }
+        },
+        {
+          "id": 7213,
+          "NUMPOINTS": 56,
+          "raw_label_counts": {
+            "Damaged": 8,
+            "Destroyed": 48,
+            "None": 0,
+            "Possibly damaged": 19
+          }
+        },
+        {
+          "id": 7214,
+          "NUMPOINTS": 178,
+          "raw_label_counts": {
+            "Damaged": 4,
+            "Destroyed": 174,
+            "None": 0,
+            "Possibly damaged": 8
+          }
+        },
+        {
+          "id": 7215,
+          "NUMPOINTS": 8,
+          "raw_label_counts": {
+            "Damaged": 1,
+            "Destroyed": 7,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 7216,
+          "NUMPOINTS": 13,
+          "raw_label_counts": {
+            "Damaged": 1,
+            "Destroyed": 12,
+            "None": 0,
+            "Possibly damaged": 14
+          }
+        },
+        {
+          "id": 7217,
+          "NUMPOINTS": 46,
+          "raw_label_counts": {
+            "Damaged": 10,
+            "Destroyed": 36,
+            "None": 0,
+            "Possibly damaged": 9
+          }
+        },
+        {
+          "id": 7218,
+          "NUMPOINTS": 104,
+          "raw_label_counts": {
+            "Damaged": 12,
+            "Destroyed": 92,
+            "None": 0,
+            "Possibly damaged": 30
+          }
+        },
+        {
+          "id": 7219,
+          "NUMPOINTS": 117,
+          "raw_label_counts": {
+            "Damaged": 9,
+            "Destroyed": 108,
+            "None": 0,
+            "Possibly damaged": 21
+          }
+        },
+        {
+          "id": 7220,
+          "NUMPOINTS": 84,
+          "raw_label_counts": {
+            "Damaged": 17,
+            "Destroyed": 67,
+            "None": 0,
+            "Possibly damaged": 8
+          }
+        },
+        {
+          "id": 7221,
+          "NUMPOINTS": 43,
+          "raw_label_counts": {
+            "Damaged": 22,
+            "Destroyed": 21,
+            "None": 0,
+            "Possibly damaged": 18
+          }
+        },
+        {
+          "id": 7222,
+          "NUMPOINTS": 31,
+          "raw_label_counts": {
+            "Damaged": 16,
+            "Destroyed": 15,
+            "None": 0,
+            "Possibly damaged": 11
+          }
+        },
+        {
+          "id": 7244,
+          "NUMPOINTS": 35,
+          "raw_label_counts": {
+            "Damaged": 35,
+            "Destroyed": 0,
+            "None": 0,
+            "Possibly damaged": 44
+          }
+        },
+        {
+          "id": 7434,
+          "NUMPOINTS": 23,
+          "raw_label_counts": {
+            "Damaged": 2,
+            "Destroyed": 21,
+            "None": 0,
+            "Possibly damaged": 1
+          }
+        },
+        {
+          "id": 7435,
+          "NUMPOINTS": 22,
+          "raw_label_counts": {
+            "Damaged": 5,
+            "Destroyed": 17,
+            "None": 0,
+            "Possibly damaged": 9
+          }
+        },
+        {
+          "id": 7464,
+          "NUMPOINTS": 35,
+          "raw_label_counts": {
+            "Damaged": 34,
+            "Destroyed": 1,
+            "None": 0,
+            "Possibly damaged": 37
+          }
+        },
+        {
+          "id": 8342,
+          "NUMPOINTS": 224,
+          "raw_label_counts": {
+            "Damaged": 5,
+            "Destroyed": 219,
+            "None": 224,
+            "Possibly damaged": 2
+          }
+        },
+        {
+          "id": 8551,
+          "NUMPOINTS": 7,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 7,
+            "None": 88,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 8563,
+          "NUMPOINTS": 151,
+          "raw_label_counts": {
+            "Damaged": 10,
+            "Destroyed": 141,
+            "None": 75,
+            "Possibly damaged": 50
+          }
+        },
+        {
+          "id": 8564,
+          "NUMPOINTS": 135,
+          "raw_label_counts": {
+            "Damaged": 11,
+            "Destroyed": 124,
+            "None": 231,
+            "Possibly damaged": 110
+          }
+        },
+        {
+          "id": 8573,
+          "NUMPOINTS": 10,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 10,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 8574,
+          "NUMPOINTS": 26,
+          "raw_label_counts": {
+            "Damaged": 22,
+            "Destroyed": 4,
+            "None": 0,
+            "Possibly damaged": 14
+          }
+        },
+        {
+          "id": 8575,
+          "NUMPOINTS": 8,
+          "raw_label_counts": {
+            "Damaged": 8,
+            "Destroyed": 0,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 8783,
+          "NUMPOINTS": 6,
+          "raw_label_counts": {
+            "Damaged": 1,
+            "Destroyed": 5,
+            "None": 194,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 8784,
+          "NUMPOINTS": 414,
+          "raw_label_counts": {
+            "Damaged": 4,
+            "Destroyed": 410,
+            "None": 19,
+            "Possibly damaged": 30
+          }
+        },
+        {
+          "id": 8785,
+          "NUMPOINTS": 47,
+          "raw_label_counts": {
+            "Damaged": 36,
+            "Destroyed": 11,
+            "None": 314,
+            "Possibly damaged": 252
+          }
+        },
+        {
+          "id": 8790,
+          "NUMPOINTS": 26,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 26,
+            "None": 0,
+            "Possibly damaged": 15
+          }
+        },
+        {
+          "id": 8794,
+          "NUMPOINTS": 87,
+          "raw_label_counts": {
+            "Damaged": 22,
+            "Destroyed": 65,
+            "None": 0,
+            "Possibly damaged": 2
+          }
+        },
+        {
+          "id": 8795,
+          "NUMPOINTS": 8,
+          "raw_label_counts": {
+            "Damaged": 6,
+            "Destroyed": 2,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 9005,
+          "NUMPOINTS": 139,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 139,
+            "None": 0,
+            "Possibly damaged": 1
+          }
+        },
+        {
+          "id": 9006,
+          "NUMPOINTS": 245,
+          "raw_label_counts": {
+            "Damaged": 38,
+            "Destroyed": 207,
+            "None": 50,
+            "Possibly damaged": 77
+          }
+        },
+        {
+          "id": 9007,
+          "NUMPOINTS": 51,
+          "raw_label_counts": {
+            "Damaged": 13,
+            "Destroyed": 38,
+            "None": 195,
+            "Possibly damaged": 25
+          }
+        },
+        {
+          "id": 9010,
+          "NUMPOINTS": 26,
+          "raw_label_counts": {
+            "Damaged": 26,
+            "Destroyed": 0,
+            "None": 40,
+            "Possibly damaged": 54
+          }
+        },
+        {
+          "id": 9012,
+          "NUMPOINTS": 74,
+          "raw_label_counts": {
+            "Damaged": 2,
+            "Destroyed": 72,
+            "None": 0,
+            "Possibly damaged": 45
+          }
+        },
+        {
+          "id": 9014,
+          "NUMPOINTS": 42,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 42,
+            "None": 0,
+            "Possibly damaged": 8
+          }
+        },
+        {
+          "id": 9015,
+          "NUMPOINTS": 27,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 27,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 9225,
+          "NUMPOINTS": 13,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 13,
+            "None": 165,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 9226,
+          "NUMPOINTS": 129,
+          "raw_label_counts": {
+            "Damaged": 1,
+            "Destroyed": 128,
+            "None": 47,
+            "Possibly damaged": 37
+          }
+        },
+        {
+          "id": 9227,
+          "NUMPOINTS": 67,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 67,
+            "None": 37,
+            "Possibly damaged": 8
+          }
+        },
+        {
+          "id": 9235,
+          "NUMPOINTS": 174,
+          "raw_label_counts": {
+            "Damaged": 4,
+            "Destroyed": 170,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 9236,
+          "NUMPOINTS": 55,
+          "raw_label_counts": {
+            "Damaged": 55,
+            "Destroyed": 0,
+            "None": 0,
+            "Possibly damaged": 14
+          }
+        },
+        {
+          "id": 9267,
+          "NUMPOINTS": 32,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 32,
+            "None": 0,
+            "Possibly damaged": 1
+          }
+        },
+        {
+          "id": 9268,
+          "NUMPOINTS": 62,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 62,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 9455,
+          "NUMPOINTS": 7,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 7,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 9456,
+          "NUMPOINTS": 10,
+          "raw_label_counts": {
+            "Damaged": 2,
+            "Destroyed": 8,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 9489,
+          "NUMPOINTS": 32,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 32,
+            "None": 0,
+            "Possibly damaged": 1
+          }
+        },
+        {
+          "id": 9490,
+          "NUMPOINTS": 18,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 18,
+            "None": 0,
+            "Possibly damaged": 1
+          }
+        }
+      ]
+    },
+    "intersects": {
+      "joined_rows": 24174,
+      "unique_points": 24174,
+      "multiply_assigned_points": 0,
+      "combinations": [
+        {
+          "labels": [
+            "Damaged",
+            "Destroyed"
+          ],
+          "matching_cells": 118,
+          "max_abs_error": 0,
+          "sum_abs_error": 0
+        },
+        {
+          "labels": [
+            "Damaged",
+            "Destroyed",
+            "None"
+          ],
+          "matching_cells": 82,
+          "max_abs_error": 643,
+          "sum_abs_error": 8485
+        },
+        {
+          "labels": [
+            "Damaged",
+            "Destroyed",
+            "Possibly damaged"
+          ],
+          "matching_cells": 26,
+          "max_abs_error": 388,
+          "sum_abs_error": 5415
+        },
+        {
+          "labels": [
+            "Destroyed"
+          ],
+          "matching_cells": 19,
+          "max_abs_error": 449,
+          "sum_abs_error": 5034
+        },
+        {
+          "labels": [
+            "Damaged",
+            "Destroyed",
+            "None",
+            "Possibly damaged"
+          ],
+          "matching_cells": 19,
+          "max_abs_error": 995,
+          "sum_abs_error": 13900
+        },
+        {
+          "labels": [
+            "Damaged"
+          ],
+          "matching_cells": 16,
+          "max_abs_error": 534,
+          "sum_abs_error": 5240
+        },
+        {
+          "labels": [
+            "Destroyed",
+            "None"
+          ],
+          "matching_cells": 14,
+          "max_abs_error": 619,
+          "sum_abs_error": 10963
+        },
+        {
+          "labels": [
+            "Destroyed",
+            "Possibly damaged"
+          ],
+          "matching_cells": 12,
+          "max_abs_error": 449,
+          "sum_abs_error": 5423
+        },
+        {
+          "labels": [
+            "Destroyed",
+            "None",
+            "Possibly damaged"
+          ],
+          "matching_cells": 9,
+          "max_abs_error": 974,
+          "sum_abs_error": 12958
+        },
+        {
+          "labels": [
+            "Damaged",
+            "None"
+          ],
+          "matching_cells": 6,
+          "max_abs_error": 611,
+          "sum_abs_error": 10663
+        },
+        {
+          "labels": [
+            "Damaged",
+            "Possibly damaged"
+          ],
+          "matching_cells": 4,
+          "max_abs_error": 534,
+          "sum_abs_error": 7815
+        },
+        {
+          "labels": [
+            "Damaged",
+            "None",
+            "Possibly damaged"
+          ],
+          "matching_cells": 4,
+          "max_abs_error": 995,
+          "sum_abs_error": 13864
+        },
+        {
+          "labels": [
+            "Possibly damaged"
+          ],
+          "matching_cells": 1,
+          "max_abs_error": 585,
+          "sum_abs_error": 9137
+        },
+        {
+          "labels": [
+            "None"
+          ],
+          "matching_cells": 1,
+          "max_abs_error": 586,
+          "sum_abs_error": 13549
+        },
+        {
+          "labels": [
+            "None",
+            "Possibly damaged"
+          ],
+          "matching_cells": 1,
+          "max_abs_error": 974,
+          "sum_abs_error": 14100
+        },
+        {
+          "labels": [],
+          "matching_cells": 0,
+          "max_abs_error": 585,
+          "sum_abs_error": 10274
+        }
+      ],
+      "cells": [
+        {
+          "id": 111,
+          "NUMPOINTS": 14,
+          "raw_label_counts": {
+            "Damaged": 5,
+            "Destroyed": 9,
+            "None": 0,
+            "Possibly damaged": 11
+          }
+        },
+        {
+          "id": 332,
+          "NUMPOINTS": 15,
+          "raw_label_counts": {
+            "Damaged": 3,
+            "Destroyed": 12,
+            "None": 0,
+            "Possibly damaged": 10
+          }
+        },
+        {
+          "id": 1803,
+          "NUMPOINTS": 21,
+          "raw_label_counts": {
+            "Damaged": 14,
+            "Destroyed": 7,
+            "None": 0,
+            "Possibly damaged": 12
+          }
+        },
+        {
+          "id": 1804,
+          "NUMPOINTS": 50,
+          "raw_label_counts": {
+            "Damaged": 30,
+            "Destroyed": 20,
+            "None": 0,
+            "Possibly damaged": 16
+          }
+        },
+        {
+          "id": 1805,
+          "NUMPOINTS": 26,
+          "raw_label_counts": {
+            "Damaged": 17,
+            "Destroyed": 9,
+            "None": 0,
+            "Possibly damaged": 5
+          }
+        },
+        {
+          "id": 2021,
+          "NUMPOINTS": 13,
+          "raw_label_counts": {
+            "Damaged": 5,
+            "Destroyed": 8,
+            "None": 0,
+            "Possibly damaged": 13
+          }
+        },
+        {
+          "id": 2023,
+          "NUMPOINTS": 11,
+          "raw_label_counts": {
+            "Damaged": 7,
+            "Destroyed": 4,
+            "None": 0,
+            "Possibly damaged": 4
+          }
+        },
+        {
+          "id": 2240,
+          "NUMPOINTS": 6,
+          "raw_label_counts": {
+            "Damaged": 5,
+            "Destroyed": 1,
+            "None": 0,
+            "Possibly damaged": 5
+          }
+        },
+        {
+          "id": 2241,
+          "NUMPOINTS": 12,
+          "raw_label_counts": {
+            "Damaged": 10,
+            "Destroyed": 2,
+            "None": 0,
+            "Possibly damaged": 15
+          }
+        },
+        {
+          "id": 2242,
+          "NUMPOINTS": 14,
+          "raw_label_counts": {
+            "Damaged": 6,
+            "Destroyed": 8,
+            "None": 0,
+            "Possibly damaged": 8
+          }
+        },
+        {
+          "id": 2461,
+          "NUMPOINTS": 16,
+          "raw_label_counts": {
+            "Damaged": 14,
+            "Destroyed": 2,
+            "None": 0,
+            "Possibly damaged": 6
+          }
+        },
+        {
+          "id": 2900,
+          "NUMPOINTS": 7,
+          "raw_label_counts": {
+            "Damaged": 3,
+            "Destroyed": 4,
+            "None": 0,
+            "Possibly damaged": 3
+          }
+        },
+        {
+          "id": 3102,
+          "NUMPOINTS": 14,
+          "raw_label_counts": {
+            "Damaged": 7,
+            "Destroyed": 7,
+            "None": 0,
+            "Possibly damaged": 15
+          }
+        },
+        {
+          "id": 3117,
+          "NUMPOINTS": 11,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 11,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 3118,
+          "NUMPOINTS": 46,
+          "raw_label_counts": {
+            "Damaged": 43,
+            "Destroyed": 3,
+            "None": 0,
+            "Possibly damaged": 11
+          }
+        },
+        {
+          "id": 3334,
+          "NUMPOINTS": 33,
+          "raw_label_counts": {
+            "Damaged": 26,
+            "Destroyed": 7,
+            "None": 0,
+            "Possibly damaged": 93
+          }
+        },
+        {
+          "id": 3455,
+          "NUMPOINTS": 20,
+          "raw_label_counts": {
+            "Damaged": 1,
+            "Destroyed": 19,
+            "None": 7,
+            "Possibly damaged": 31
+          }
+        },
+        {
+          "id": 3676,
+          "NUMPOINTS": 19,
+          "raw_label_counts": {
+            "Damaged": 4,
+            "Destroyed": 15,
+            "None": 0,
+            "Possibly damaged": 80
+          }
+        },
+        {
+          "id": 3677,
+          "NUMPOINTS": 119,
+          "raw_label_counts": {
+            "Damaged": 55,
+            "Destroyed": 64,
+            "None": 0,
+            "Possibly damaged": 21
+          }
+        },
+        {
+          "id": 3678,
+          "NUMPOINTS": 15,
+          "raw_label_counts": {
+            "Damaged": 3,
+            "Destroyed": 12,
+            "None": 0,
+            "Possibly damaged": 26
+          }
+        },
+        {
+          "id": 3680,
+          "NUMPOINTS": 9,
+          "raw_label_counts": {
+            "Damaged": 9,
+            "Destroyed": 0,
+            "None": 0,
+            "Possibly damaged": 31
+          }
+        },
+        {
+          "id": 3681,
+          "NUMPOINTS": 30,
+          "raw_label_counts": {
+            "Damaged": 2,
+            "Destroyed": 28,
+            "None": 0,
+            "Possibly damaged": 3
+          }
+        },
+        {
+          "id": 3903,
+          "NUMPOINTS": 66,
+          "raw_label_counts": {
+            "Damaged": 17,
+            "Destroyed": 49,
+            "None": 0,
+            "Possibly damaged": 23
+          }
+        },
+        {
+          "id": 4125,
+          "NUMPOINTS": 64,
+          "raw_label_counts": {
+            "Damaged": 21,
+            "Destroyed": 43,
+            "None": 0,
+            "Possibly damaged": 162
+          }
+        },
+        {
+          "id": 4126,
+          "NUMPOINTS": 15,
+          "raw_label_counts": {
+            "Damaged": 12,
+            "Destroyed": 3,
+            "None": 0,
+            "Possibly damaged": 101
+          }
+        },
+        {
+          "id": 4346,
+          "NUMPOINTS": 103,
+          "raw_label_counts": {
+            "Damaged": 45,
+            "Destroyed": 58,
+            "None": 0,
+            "Possibly damaged": 92
+          }
+        },
+        {
+          "id": 4347,
+          "NUMPOINTS": 39,
+          "raw_label_counts": {
+            "Damaged": 22,
+            "Destroyed": 17,
+            "None": 0,
+            "Possibly damaged": 265
+          }
+        },
+        {
+          "id": 4348,
+          "NUMPOINTS": 36,
+          "raw_label_counts": {
+            "Damaged": 28,
+            "Destroyed": 8,
+            "None": 0,
+            "Possibly damaged": 254
+          }
+        },
+        {
+          "id": 4569,
+          "NUMPOINTS": 6,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 6,
+            "None": 0,
+            "Possibly damaged": 16
+          }
+        },
+        {
+          "id": 4570,
+          "NUMPOINTS": 63,
+          "raw_label_counts": {
+            "Damaged": 20,
+            "Destroyed": 43,
+            "None": 0,
+            "Possibly damaged": 101
+          }
+        },
+        {
+          "id": 4571,
+          "NUMPOINTS": 61,
+          "raw_label_counts": {
+            "Damaged": 39,
+            "Destroyed": 22,
+            "None": 1,
+            "Possibly damaged": 175
+          }
+        },
+        {
+          "id": 4792,
+          "NUMPOINTS": 126,
+          "raw_label_counts": {
+            "Damaged": 114,
+            "Destroyed": 12,
+            "None": 0,
+            "Possibly damaged": 7
+          }
+        },
+        {
+          "id": 4793,
+          "NUMPOINTS": 279,
+          "raw_label_counts": {
+            "Damaged": 260,
+            "Destroyed": 19,
+            "None": 0,
+            "Possibly damaged": 286
+          }
+        },
+        {
+          "id": 4794,
+          "NUMPOINTS": 78,
+          "raw_label_counts": {
+            "Damaged": 77,
+            "Destroyed": 1,
+            "None": 138,
+            "Possibly damaged": 160
+          }
+        },
+        {
+          "id": 4795,
+          "NUMPOINTS": 38,
+          "raw_label_counts": {
+            "Damaged": 38,
+            "Destroyed": 0,
+            "None": 561,
+            "Possibly damaged": 55
+          }
+        },
+        {
+          "id": 5015,
+          "NUMPOINTS": 27,
+          "raw_label_counts": {
+            "Damaged": 23,
+            "Destroyed": 4,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 5016,
+          "NUMPOINTS": 317,
+          "raw_label_counts": {
+            "Damaged": 213,
+            "Destroyed": 104,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 5017,
+          "NUMPOINTS": 90,
+          "raw_label_counts": {
+            "Damaged": 89,
+            "Destroyed": 1,
+            "None": 145,
+            "Possibly damaged": 50
+          }
+        },
+        {
+          "id": 5021,
+          "NUMPOINTS": 60,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 60,
+            "None": 281,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 5237,
+          "NUMPOINTS": 256,
+          "raw_label_counts": {
+            "Damaged": 129,
+            "Destroyed": 127,
+            "None": 0,
+            "Possibly damaged": 104
+          }
+        },
+        {
+          "id": 5238,
+          "NUMPOINTS": 7,
+          "raw_label_counts": {
+            "Damaged": 7,
+            "Destroyed": 0,
+            "None": 239,
+            "Possibly damaged": 179
+          }
+        },
+        {
+          "id": 5241,
+          "NUMPOINTS": 585,
+          "raw_label_counts": {
+            "Damaged": 51,
+            "Destroyed": 534,
+            "None": 232,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 5242,
+          "NUMPOINTS": 135,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 135,
+            "None": 174,
+            "Possibly damaged": 45
+          }
+        },
+        {
+          "id": 5458,
+          "NUMPOINTS": 61,
+          "raw_label_counts": {
+            "Damaged": 7,
+            "Destroyed": 54,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 5459,
+          "NUMPOINTS": 194,
+          "raw_label_counts": {
+            "Damaged": 191,
+            "Destroyed": 3,
+            "None": 0,
+            "Possibly damaged": 88
+          }
+        },
+        {
+          "id": 5460,
+          "NUMPOINTS": 9,
+          "raw_label_counts": {
+            "Damaged": 9,
+            "Destroyed": 0,
+            "None": 419,
+            "Possibly damaged": 23
+          }
+        },
+        {
+          "id": 5462,
+          "NUMPOINTS": 108,
+          "raw_label_counts": {
+            "Damaged": 24,
+            "Destroyed": 84,
+            "None": 643,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 5463,
+          "NUMPOINTS": 281,
+          "raw_label_counts": {
+            "Damaged": 26,
+            "Destroyed": 255,
+            "None": 537,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 5679,
+          "NUMPOINTS": 123,
+          "raw_label_counts": {
+            "Damaged": 92,
+            "Destroyed": 31,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 5680,
+          "NUMPOINTS": 224,
+          "raw_label_counts": {
+            "Damaged": 221,
+            "Destroyed": 3,
+            "None": 63,
+            "Possibly damaged": 5
+          }
+        },
+        {
+          "id": 5681,
+          "NUMPOINTS": 17,
+          "raw_label_counts": {
+            "Damaged": 17,
+            "Destroyed": 0,
+            "None": 328,
+            "Possibly damaged": 21
+          }
+        },
+        {
+          "id": 5901,
+          "NUMPOINTS": 582,
+          "raw_label_counts": {
+            "Damaged": 449,
+            "Destroyed": 133,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 5902,
+          "NUMPOINTS": 242,
+          "raw_label_counts": {
+            "Damaged": 242,
+            "Destroyed": 0,
+            "None": 9,
+            "Possibly damaged": 174
+          }
+        },
+        {
+          "id": 6121,
+          "NUMPOINTS": 16,
+          "raw_label_counts": {
+            "Damaged": 16,
+            "Destroyed": 0,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 6122,
+          "NUMPOINTS": 303,
+          "raw_label_counts": {
+            "Damaged": 303,
+            "Destroyed": 0,
+            "None": 0,
+            "Possibly damaged": 196
+          }
+        },
+        {
+          "id": 6123,
+          "NUMPOINTS": 111,
+          "raw_label_counts": {
+            "Damaged": 111,
+            "Destroyed": 0,
+            "None": 591,
+            "Possibly damaged": 129
+          }
+        },
+        {
+          "id": 6343,
+          "NUMPOINTS": 278,
+          "raw_label_counts": {
+            "Damaged": 202,
+            "Destroyed": 76,
+            "None": 0,
+            "Possibly damaged": 82
+          }
+        },
+        {
+          "id": 6344,
+          "NUMPOINTS": 21,
+          "raw_label_counts": {
+            "Damaged": 21,
+            "Destroyed": 0,
+            "None": 607,
+            "Possibly damaged": 388
+          }
+        },
+        {
+          "id": 6563,
+          "NUMPOINTS": 369,
+          "raw_label_counts": {
+            "Damaged": 278,
+            "Destroyed": 91,
+            "None": 0,
+            "Possibly damaged": 8
+          }
+        },
+        {
+          "id": 6564,
+          "NUMPOINTS": 40,
+          "raw_label_counts": {
+            "Damaged": 29,
+            "Destroyed": 11,
+            "None": 333,
+            "Possibly damaged": 273
+          }
+        },
+        {
+          "id": 6782,
+          "NUMPOINTS": 74,
+          "raw_label_counts": {
+            "Damaged": 21,
+            "Destroyed": 53,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 6783,
+          "NUMPOINTS": 194,
+          "raw_label_counts": {
+            "Damaged": 130,
+            "Destroyed": 64,
+            "None": 0,
+            "Possibly damaged": 111
+          }
+        },
+        {
+          "id": 6784,
+          "NUMPOINTS": 412,
+          "raw_label_counts": {
+            "Damaged": 326,
+            "Destroyed": 86,
+            "None": 292,
+            "Possibly damaged": 126
+          }
+        },
+        {
+          "id": 6785,
+          "NUMPOINTS": 41,
+          "raw_label_counts": {
+            "Damaged": 40,
+            "Destroyed": 1,
+            "None": 612,
+            "Possibly damaged": 62
+          }
+        },
+        {
+          "id": 6991,
+          "NUMPOINTS": 25,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 25,
+            "None": 0,
+            "Possibly damaged": 2
+          }
+        },
+        {
+          "id": 6997,
+          "NUMPOINTS": 8,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 8,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 6999,
+          "NUMPOINTS": 19,
+          "raw_label_counts": {
+            "Damaged": 4,
+            "Destroyed": 15,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 7000,
+          "NUMPOINTS": 6,
+          "raw_label_counts": {
+            "Damaged": 2,
+            "Destroyed": 4,
+            "None": 0,
+            "Possibly damaged": 2
+          }
+        },
+        {
+          "id": 7001,
+          "NUMPOINTS": 68,
+          "raw_label_counts": {
+            "Damaged": 56,
+            "Destroyed": 12,
+            "None": 0,
+            "Possibly damaged": 14
+          }
+        },
+        {
+          "id": 7002,
+          "NUMPOINTS": 94,
+          "raw_label_counts": {
+            "Damaged": 80,
+            "Destroyed": 14,
+            "None": 9,
+            "Possibly damaged": 77
+          }
+        },
+        {
+          "id": 7003,
+          "NUMPOINTS": 136,
+          "raw_label_counts": {
+            "Damaged": 136,
+            "Destroyed": 0,
+            "None": 215,
+            "Possibly damaged": 101
+          }
+        },
+        {
+          "id": 7004,
+          "NUMPOINTS": 83,
+          "raw_label_counts": {
+            "Damaged": 83,
+            "Destroyed": 0,
+            "None": 370,
+            "Possibly damaged": 62
+          }
+        },
+        {
+          "id": 7212,
+          "NUMPOINTS": 16,
+          "raw_label_counts": {
+            "Damaged": 2,
+            "Destroyed": 14,
+            "None": 0,
+            "Possibly damaged": 1
+          }
+        },
+        {
+          "id": 7213,
+          "NUMPOINTS": 56,
+          "raw_label_counts": {
+            "Damaged": 8,
+            "Destroyed": 48,
+            "None": 0,
+            "Possibly damaged": 19
+          }
+        },
+        {
+          "id": 7214,
+          "NUMPOINTS": 178,
+          "raw_label_counts": {
+            "Damaged": 4,
+            "Destroyed": 174,
+            "None": 0,
+            "Possibly damaged": 8
+          }
+        },
+        {
+          "id": 7215,
+          "NUMPOINTS": 8,
+          "raw_label_counts": {
+            "Damaged": 1,
+            "Destroyed": 7,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 7216,
+          "NUMPOINTS": 13,
+          "raw_label_counts": {
+            "Damaged": 1,
+            "Destroyed": 12,
+            "None": 0,
+            "Possibly damaged": 14
+          }
+        },
+        {
+          "id": 7217,
+          "NUMPOINTS": 46,
+          "raw_label_counts": {
+            "Damaged": 10,
+            "Destroyed": 36,
+            "None": 0,
+            "Possibly damaged": 9
+          }
+        },
+        {
+          "id": 7218,
+          "NUMPOINTS": 104,
+          "raw_label_counts": {
+            "Damaged": 12,
+            "Destroyed": 92,
+            "None": 0,
+            "Possibly damaged": 30
+          }
+        },
+        {
+          "id": 7219,
+          "NUMPOINTS": 117,
+          "raw_label_counts": {
+            "Damaged": 9,
+            "Destroyed": 108,
+            "None": 0,
+            "Possibly damaged": 21
+          }
+        },
+        {
+          "id": 7220,
+          "NUMPOINTS": 84,
+          "raw_label_counts": {
+            "Damaged": 17,
+            "Destroyed": 67,
+            "None": 0,
+            "Possibly damaged": 8
+          }
+        },
+        {
+          "id": 7221,
+          "NUMPOINTS": 43,
+          "raw_label_counts": {
+            "Damaged": 22,
+            "Destroyed": 21,
+            "None": 0,
+            "Possibly damaged": 18
+          }
+        },
+        {
+          "id": 7222,
+          "NUMPOINTS": 31,
+          "raw_label_counts": {
+            "Damaged": 16,
+            "Destroyed": 15,
+            "None": 0,
+            "Possibly damaged": 11
+          }
+        },
+        {
+          "id": 7244,
+          "NUMPOINTS": 35,
+          "raw_label_counts": {
+            "Damaged": 35,
+            "Destroyed": 0,
+            "None": 0,
+            "Possibly damaged": 44
+          }
+        },
+        {
+          "id": 7434,
+          "NUMPOINTS": 23,
+          "raw_label_counts": {
+            "Damaged": 2,
+            "Destroyed": 21,
+            "None": 0,
+            "Possibly damaged": 1
+          }
+        },
+        {
+          "id": 7435,
+          "NUMPOINTS": 22,
+          "raw_label_counts": {
+            "Damaged": 5,
+            "Destroyed": 17,
+            "None": 0,
+            "Possibly damaged": 9
+          }
+        },
+        {
+          "id": 7464,
+          "NUMPOINTS": 35,
+          "raw_label_counts": {
+            "Damaged": 34,
+            "Destroyed": 1,
+            "None": 0,
+            "Possibly damaged": 37
+          }
+        },
+        {
+          "id": 8342,
+          "NUMPOINTS": 224,
+          "raw_label_counts": {
+            "Damaged": 5,
+            "Destroyed": 219,
+            "None": 224,
+            "Possibly damaged": 2
+          }
+        },
+        {
+          "id": 8551,
+          "NUMPOINTS": 7,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 7,
+            "None": 88,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 8563,
+          "NUMPOINTS": 151,
+          "raw_label_counts": {
+            "Damaged": 10,
+            "Destroyed": 141,
+            "None": 75,
+            "Possibly damaged": 50
+          }
+        },
+        {
+          "id": 8564,
+          "NUMPOINTS": 135,
+          "raw_label_counts": {
+            "Damaged": 11,
+            "Destroyed": 124,
+            "None": 231,
+            "Possibly damaged": 110
+          }
+        },
+        {
+          "id": 8573,
+          "NUMPOINTS": 10,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 10,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 8574,
+          "NUMPOINTS": 26,
+          "raw_label_counts": {
+            "Damaged": 22,
+            "Destroyed": 4,
+            "None": 0,
+            "Possibly damaged": 14
+          }
+        },
+        {
+          "id": 8575,
+          "NUMPOINTS": 8,
+          "raw_label_counts": {
+            "Damaged": 8,
+            "Destroyed": 0,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 8783,
+          "NUMPOINTS": 6,
+          "raw_label_counts": {
+            "Damaged": 1,
+            "Destroyed": 5,
+            "None": 194,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 8784,
+          "NUMPOINTS": 414,
+          "raw_label_counts": {
+            "Damaged": 4,
+            "Destroyed": 410,
+            "None": 19,
+            "Possibly damaged": 30
+          }
+        },
+        {
+          "id": 8785,
+          "NUMPOINTS": 47,
+          "raw_label_counts": {
+            "Damaged": 36,
+            "Destroyed": 11,
+            "None": 314,
+            "Possibly damaged": 252
+          }
+        },
+        {
+          "id": 8790,
+          "NUMPOINTS": 26,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 26,
+            "None": 0,
+            "Possibly damaged": 15
+          }
+        },
+        {
+          "id": 8794,
+          "NUMPOINTS": 87,
+          "raw_label_counts": {
+            "Damaged": 22,
+            "Destroyed": 65,
+            "None": 0,
+            "Possibly damaged": 2
+          }
+        },
+        {
+          "id": 8795,
+          "NUMPOINTS": 8,
+          "raw_label_counts": {
+            "Damaged": 6,
+            "Destroyed": 2,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 9005,
+          "NUMPOINTS": 139,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 139,
+            "None": 0,
+            "Possibly damaged": 1
+          }
+        },
+        {
+          "id": 9006,
+          "NUMPOINTS": 245,
+          "raw_label_counts": {
+            "Damaged": 38,
+            "Destroyed": 207,
+            "None": 50,
+            "Possibly damaged": 77
+          }
+        },
+        {
+          "id": 9007,
+          "NUMPOINTS": 51,
+          "raw_label_counts": {
+            "Damaged": 13,
+            "Destroyed": 38,
+            "None": 195,
+            "Possibly damaged": 25
+          }
+        },
+        {
+          "id": 9010,
+          "NUMPOINTS": 26,
+          "raw_label_counts": {
+            "Damaged": 26,
+            "Destroyed": 0,
+            "None": 40,
+            "Possibly damaged": 54
+          }
+        },
+        {
+          "id": 9012,
+          "NUMPOINTS": 74,
+          "raw_label_counts": {
+            "Damaged": 2,
+            "Destroyed": 72,
+            "None": 0,
+            "Possibly damaged": 45
+          }
+        },
+        {
+          "id": 9014,
+          "NUMPOINTS": 42,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 42,
+            "None": 0,
+            "Possibly damaged": 8
+          }
+        },
+        {
+          "id": 9015,
+          "NUMPOINTS": 27,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 27,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 9225,
+          "NUMPOINTS": 13,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 13,
+            "None": 165,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 9226,
+          "NUMPOINTS": 129,
+          "raw_label_counts": {
+            "Damaged": 1,
+            "Destroyed": 128,
+            "None": 47,
+            "Possibly damaged": 37
+          }
+        },
+        {
+          "id": 9227,
+          "NUMPOINTS": 67,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 67,
+            "None": 37,
+            "Possibly damaged": 8
+          }
+        },
+        {
+          "id": 9235,
+          "NUMPOINTS": 174,
+          "raw_label_counts": {
+            "Damaged": 4,
+            "Destroyed": 170,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 9236,
+          "NUMPOINTS": 55,
+          "raw_label_counts": {
+            "Damaged": 55,
+            "Destroyed": 0,
+            "None": 0,
+            "Possibly damaged": 14
+          }
+        },
+        {
+          "id": 9267,
+          "NUMPOINTS": 32,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 32,
+            "None": 0,
+            "Possibly damaged": 1
+          }
+        },
+        {
+          "id": 9268,
+          "NUMPOINTS": 62,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 62,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 9455,
+          "NUMPOINTS": 7,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 7,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 9456,
+          "NUMPOINTS": 10,
+          "raw_label_counts": {
+            "Damaged": 2,
+            "Destroyed": 8,
+            "None": 0,
+            "Possibly damaged": 0
+          }
+        },
+        {
+          "id": 9489,
+          "NUMPOINTS": 32,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 32,
+            "None": 0,
+            "Possibly damaged": 1
+          }
+        },
+        {
+          "id": 9490,
+          "NUMPOINTS": 18,
+          "raw_label_counts": {
+            "Damaged": 0,
+            "Destroyed": 18,
+            "None": 0,
+            "Possibly damaged": 1
+          }
+        }
+      ]
+    }
+  },
+  "inputs_sha256": {
+    "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpts1copernicusdamagedbuilding\\sul_affd_bldg_pt_s1_copernicus_damagedBuilding.cpg": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+    "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpts1copernicusdamagedbuilding\\sul_affd_bldg_pt_s1_copernicus_damagedBuilding.dbf": "896da926200107213a90c5e7c5658b8319e592bc49571d3ac64571b2e5d10e64",
+    "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpts1copernicusdamagedbuilding\\sul_affd_bldg_pt_s1_copernicus_damagedBuilding.prj": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+    "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpts1copernicusdamagedbuilding\\sul_affd_bldg_pt_s1_copernicus_damagedBuilding.shp": "be46e35776442dbf20ede28bebb7b39626158a0aad6066998f6913eaaa3041bf",
+    "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpts1copernicusdamagedbuilding\\sul_affd_bldg_pt_s1_copernicus_damagedBuilding.shp.xml": "38e0b9e8b0eacdf42a80a20f180dfefdf43dc3fc0fbed2d755157a6327d771c8",
+    "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpts1copernicusdamagedbuilding\\sul_affd_bldg_pt_s1_copernicus_damagedBuilding.shx": "57d9ec5cdaee6909d4a56843618e455d211994a8b4d0d056dbedfed2280bc4d8",
+    "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpys1copernicusdamageddestroyedhexgrid\\sul_affd_bldg_py_s1_copernicus_damaged_destroyed_hexgrid.cpg": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+    "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpys1copernicusdamageddestroyedhexgrid\\sul_affd_bldg_py_s1_copernicus_damaged_destroyed_hexgrid.dbf": "7ce17fa656392f7e12f4df296001707c79cebd2d61285efeaf6dabc4628a4208",
+    "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpys1copernicusdamageddestroyedhexgrid\\sul_affd_bldg_py_s1_copernicus_damaged_destroyed_hexgrid.prj": "98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb",
+    "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpys1copernicusdamageddestroyedhexgrid\\sul_affd_bldg_py_s1_copernicus_damaged_destroyed_hexgrid.qpj": "1de411dcdeedce3219242306fc29bfa1d7fa08883e4ff6779baf798ec50d1657",
+    "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpys1copernicusdamageddestroyedhexgrid\\sul_affd_bldg_py_s1_copernicus_damaged_destroyed_hexgrid.shp": "a8088bcc1f804887695d76cb9586d1705a607c89547e53fb90c2cd5d1ec495c1",
+    "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpys1copernicusdamageddestroyedhexgrid\\sul_affd_bldg_py_s1_copernicus_damaged_destroyed_hexgrid.shx": "f7ec2776e732942d94027a77cbef1279e06f378ddd9450238b85cb30600b8dbd"
+  }
+}

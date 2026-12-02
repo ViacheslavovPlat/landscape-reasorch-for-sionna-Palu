@@ -1,0 +1,36 @@
+{
+  "status": "internal diagnostic",
+  "requests": [
+    {
+      "url": "https://roda.sentinel-hub.com/sentinel-s2-l2a/products/2018/9/27/S2B_MSIL2A_20180927T022319_N0001_R103_T50MRE_20200714T051957/metadata.xml",
+      "utc": "2026-11-25T10:49:23.599350+00:00",
+      "http": 200,
+      "file": "product_metadata.xml"
+    },
+    {
+      "url": "https://step.esa.int/thirdparties/sen2cor/2.8.0/docs/S2-PDGS-MPC-L2A-SUM-V2.8.pdf",
+      "utc": "2026-11-25T10:49:23.856905+00:00",
+      "http": 200,
+      "file": "sen2cor28_manual.pdf"
+    },
+    {
+      "url": "https://sentinels.copernicus.eu/web/sentinel/sentinel-data-access/sentinel-products/sentinel-2-data-products/collection-0-level-2a",
+      "utc": "2026-11-25T10:49:25.273046+00:00",
+      "http": 200,
+      "file": "collection0.html"
+    },
+    {
+      "url": "https://catalogue.ceda.ac.uk/uuid/7e139108035142a9a1ddd96abcdfff36/",
+      "utc": "2026-11-25T10:49:26.771028+00:00",
+      "http": 200,
+      "file": "cci_water_record.html"
+    }
+  ],
+  "input_sha256": {
+    "output\\palu_g2_sentinel_20180927\\stac.json": "d1b5b4547836da65e0ca7d71e240d08025de4074ade8b09654a857a19b9221ae",
+    "output\\palu_g2_sentinel_20180927\\scl.tif": "f6ac4ab5863ca8bb3690ccb7b6abea9c76b6395176c06e65e2115a46db67166b",
+    "output\\palu_g2_water167_20261125\\pixels.json": "28d2805ca7d2fe0ec7b478354d2e1c79e0e593bd29cf907a8d2c8b811aac36fc",
+    "output\\palu_g2_water_20261118\\disagree_pixels.json": "568f1b9071bf4b7ac3bf93bf80ffddb470252f5dfa138f530db7f9e8e091f696"
+  },
+  "script_sha256": "f5ef14437850f83a110f177818fc1d89373503bdd07a4c8dc120de4c9a054e53"
+}

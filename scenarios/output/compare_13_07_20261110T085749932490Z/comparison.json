@@ -1,0 +1,86 @@
+{
+  "created_at_utc": "2026-11-10T08:57:49.933994+00:00",
+  "primary": "original EMSR317 packages",
+  "secondary": "HDX cross-check only",
+  "rows": [
+    {
+      "code": "13",
+      "archive": "EMSR317_13PALUSOUTHEAST_02GRADING_MAP_v1_vector.zip",
+      "archive_sha256": "e91ba47ce38e58a1dad356d91b043abf5c8b9c62b6919cee0504429904cb8997",
+      "candidate_geometry": "entire original AOI; no 1000m square selected",
+      "original": {
+        "total": 18573,
+        "classes": {
+          "None": 16350,
+          "Destroyed": 1509,
+          "Possibly damaged": 592,
+          "Damaged": 122
+        },
+        "Destroyed_994": 0,
+        "Destroyed_not994": 1509,
+        "fraction_994_Destroyed": 0.0
+      },
+      "HDX": {
+        "total": 18573,
+        "classes": {
+          "None": 16350,
+          "Destroyed": 1509,
+          "Possibly damaged": 592,
+          "Damaged": 122
+        },
+        "Destroyed_994": 0,
+        "Destroyed_not994": 1509,
+        "fraction_994_Destroyed": 0.0
+      },
+      "HDX_dataset": [
+        "EMSR317_13PALUSOUTHEAST_GRA_v1_built_up_p"
+      ],
+      "area_m2": 35090686.11385992,
+      "fraction_inside_AOI": 1.0,
+      "Not_Analysed_intersection_m2": 508057.7437798652,
+      "fraction_Not_Analysed": 0.014478421485728529,
+      "fraction_image_coverage": 1.0,
+      "exact_coordinate_overlap": 18573,
+      "exact_coordinate_and_label_overlap": 18573
+    },
+    {
+      "code": "07",
+      "archive": "EMSR317_07PALU_02GRADING_MAP_v3_vector.zip",
+      "archive_sha256": "fed7cc6858ba011281eee7e7e1828b98ddfbb86eca97ee16b43d816328dd3452",
+      "candidate_geometry": "entire original AOI; no 1000m square selected",
+      "original": {
+        "total": 9457,
+        "classes": {
+          "Damaged": 4149,
+          "Possibly damaged": 3313,
+          "Destroyed": 1995
+        },
+        "Destroyed_994": 1924,
+        "Destroyed_not994": 71,
+        "fraction_994_Destroyed": 0.9644110275689223
+      },
+      "HDX": {
+        "total": 47175,
+        "classes": {
+          "None": 37726,
+          "Damaged": 4145,
+          "Possibly damaged": 3313,
+          "Destroyed": 1991
+        },
+        "Destroyed_994": 1920,
+        "Destroyed_not994": 71,
+        "fraction_994_Destroyed": 0.9643395278754395
+      },
+      "HDX_dataset": [
+        "EMSR317_07PALU_GRA_v1_built_up_p"
+      ],
+      "area_m2": 35037494.57034666,
+      "fraction_inside_AOI": 1.0,
+      "Not_Analysed_intersection_m2": 0.0,
+      "fraction_Not_Analysed": 0.0,
+      "fraction_image_coverage": 1.0000000000000002,
+      "exact_coordinate_overlap": 9456,
+      "exact_coordinate_and_label_overlap": 9449
+    }
+  ]
+}

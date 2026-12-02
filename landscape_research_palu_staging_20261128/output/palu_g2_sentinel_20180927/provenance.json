@@ -1,0 +1,45 @@
+{
+  "source": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_50MRE_20180927_0_L2A",
+  "datetime": "2018-09-27T02:26:52.314000Z",
+  "cloud_cover_tile_percent": 38.933165,
+  "bounds_lon_lat": [
+    119.8443,
+    -0.8982,
+    119.8606,
+    -0.8819
+  ],
+  "assets": {
+    "green": {
+      "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/50/M/RE/2018/9/S2B_50MRE_20180927_0_L2A/B03.tif",
+      "path": "D:\\Drone_Sim_Sionna\\scenarios\\output\\palu_g2_sentinel_20180927\\green.tif",
+      "shape": [
+        181,
+        182
+      ],
+      "crs": "EPSG:32750",
+      "sha256": "da0c32ddf73d1c06ba00911361b322dab97b1b3b19fb562fe4a6afa95b01711e"
+    },
+    "nir": {
+      "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/50/M/RE/2018/9/S2B_50MRE_20180927_0_L2A/B08.tif",
+      "path": "D:\\Drone_Sim_Sionna\\scenarios\\output\\palu_g2_sentinel_20180927\\nir.tif",
+      "shape": [
+        181,
+        182
+      ],
+      "crs": "EPSG:32750",
+      "sha256": "1379609e1da6659fa84ec7712509cff68696165229ce893c5a7fedcc3945b0f0"
+    },
+    "scl": {
+      "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/50/M/RE/2018/9/S2B_50MRE_20180927_0_L2A/SCL.tif",
+      "path": "D:\\Drone_Sim_Sionna\\scenarios\\output\\palu_g2_sentinel_20180927\\scl.tif",
+      "shape": [
+        90,
+        91
+      ],
+      "crs": "EPSG:32750",
+      "sha256": "f6ac4ab5863ca8bb3690ccb7b6abea9c76b6395176c06e65e2115a46db67166b"
+    }
+  },
+  "status": "PARTIAL - independent imagery candidate, coverage/classification not yet validated; no threshold for shoreline",
+  "downloaded_utc": "2026-11-25T10:43:24.813840+00:00"
+}

@@ -1,0 +1,100 @@
+{
+  "variant": "B2",
+  "k": 0.66,
+  "status": "loaded",
+  "rubble_height_assumption": {
+    "status": "ПРЕДПОЛОЖЕНИЕ, не измерение и не реалистичная форма завала",
+    "formula": "For k>0: H_i = min(max(k*h_i, lower_m), upper_m). For k=0: REMOVE matched destroyed object, do not apply lower clamp.",
+    "default_k": 0.33,
+    "lower_m": 0.5,
+    "upper_m": 3.0,
+    "variants": {
+      "B0": 0.0,
+      "B1": 0.33,
+      "B2": 0.66
+    },
+    "source": "FEMA 329 Debris Estimating Field Guide, September 2010, printed page 9, General Building Formula",
+    "source_url": "https://www.fema.gov/pdf/government/grant/pa/fema_329_debris_estimating.pdf",
+    "verified_source_formula": "L_ft * W_ft * H_ft * 0.33 / 27 -> cubic yards; coefficient accounts for air space",
+    "adaptation": "In metric units the inferred volume is area_m2*h_m*k. Converting this to constant height over the original footprint and clipping to 0.5..3m are OUR USER-SPECIFIED modelling assumptions, not FEMA guidance. Clamping does not preserve the volume estimate.",
+    "scope_limit": "US FEMA debris estimation context, not validated for Palu or pile shape. FEMA describes 0.33 as a general volume calculation; the separate empirical single-family formula uses 0.20, not 0.33.",
+    "height_origins": "Preserve height_source from scene A: height, building:levels, assumed_default; report count and fraction of matched destroyed buildings using assumed_default separately."
+  },
+  "rubble_material_assumption": {
+    "status": "ПРЕДПОЛОЖЕНИЕ, independent of rubble height",
+    "itu_type": "brick",
+    "scene_material_id": "rubble_material",
+    "thickness_m": 0.1,
+    "source": "Name verified in installed Sionna RT 2.2.0 ITU_MATERIALS_PROPERTIES; no universal rubble ITU type exists in that table",
+    "reason": "Homogeneous brick proxy chosen for demonstrative masonry debris, not a measured mixture; configurable independently with --rubble-itu-type",
+    "frequency_range_note": "Verified brick table includes 1..40 GHz; stage A diagnostic frequency is 3.5 GHz"
+  },
+  "original_building_count": 4,
+  "building_count": 4,
+  "total_objects_including_ground": 5,
+  "applied": [
+    {
+      "name": "building_000000",
+      "original_height_m": 12.0,
+      "rubble_height_m": 3.0,
+      "original_height_source": "height",
+      "removed": false
+    },
+    {
+      "name": "building_000002",
+      "original_height_m": 9.0,
+      "rubble_height_m": 3.0,
+      "original_height_source": "assumed_default",
+      "removed": false
+    }
+  ],
+  "unchanged_meshes_sha256_verified": [
+    "building_000001",
+    "building_000003",
+    "ground"
+  ],
+  "matches": [
+    {
+      "name": "building_000000",
+      "status": "destroyed",
+      "matched": true,
+      "damage_row": 0,
+      "iou": 1.0,
+      "reason": "unique_reciprocal_iou"
+    },
+    {
+      "name": "building_000001",
+      "status": "damaged",
+      "matched": true,
+      "damage_row": 1,
+      "iou": 1.0,
+      "reason": "unique_reciprocal_iou"
+    },
+    {
+      "name": "building_000002",
+      "status": "destroyed",
+      "matched": true,
+      "damage_row": 2,
+      "iou": 1.0,
+      "reason": "unique_reciprocal_iou"
+    },
+    {
+      "name": "building_000003",
+      "status": "unknown",
+      "matched": false,
+      "damage_row": null,
+      "iou": null,
+      "reason": "outside_or_partial_analysis_zone"
+    }
+  ],
+  "mesh_sha256": {
+    "building_000000": "e1d5137aededb76436a488afdd991bd58eca907ec3a479169cbc946162471c7f",
+    "building_000001": "4ab53216f760042dd39b732d0b10ad8037a20017be1f8d4f126673670705ee8c",
+    "building_000002": "acbae142f0192c1b67679c27913b9c185713991e10037ff1e244952f479e8fb8",
+    "building_000003": "5f01522a900b73466632e569438f24e57abfe2f5e7a6bff8dbc7c56cf895d1a2",
+    "ground": "4274cf6fc63ef942280a42d148464fb6e7910e4bbe8eaf24ffea72903bd6dc9a"
+  },
+  "source_xml_sha256": "c4ac6b0a3c9ee943405d4747eac8c4206c5a615f9d59b6f5e553bf196d177898",
+  "scene_xml_sha256": "a7e6bffa8297b22106fc9741c6f43c3e2baf070fdaabad4413c72608af2bc57a",
+  "limitations": "Flat same-footprint prisms / removal, no debris shape or transport physics; material independent of height"
+}

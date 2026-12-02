@@ -1,0 +1,20 @@
+{
+  "purpose": "visual diagnostic only, no Sionna scene",
+  "created_at_utc": "2026-12-02T15:02:57.808672+00:00",
+  "source_buildings": {
+    "path": "output/palu_C3_G1_20261117T221704875389Z_90c0d654/features.parquet",
+    "sha256": "66bbc3a0a61ca779ba41cd1200a366d3c95a5ea687be3883492686313c64ace8"
+  },
+  "source_terrain": {
+    "path": "output/palu_terrain_sources_20261117/gedtm30_window.tif",
+    "sha256": "5f5f4b506f2c728eadf3df1782b0968c25ba89e45c424f5fcba6e622a06dfab6"
+  },
+  "preview_sha256": "af64dae715a3dfb16d12d7b1f4bbf808cad3747ee28c8c152cd889e7bfbeb104",
+  "notebook_sha256": "4b93f25588edecfedc84e4e94e56f9b00f5eacecc68478d853013ce7a897c9f2",
+  "building_count": 1546,
+  "default_height_count": 1546,
+  "default_height_m": 6,
+  "level_height_m_assumption": 3,
+  "display_vertical_exaggeration": 8,
+  "notes": "C3 footprints clipped for display only; original files unchanged; sampling one representative point for building base; no water mask; rendering not reliable as occlusion test; existing software only; G2 FAIL"
+}

@@ -1,0 +1,161 @@
+{
+  "status": "NOT RUN — absence of mapped woods does not verify all forest-free pixels; unknown land cover remains",
+  "building_buffer_m_assumption": 5,
+  "wood_features_osm": 0,
+  "difference_definition": "DSM minus GEDTM30, metres",
+  "water_side": "HYPOTHESIS",
+  "counts": {
+    "building": {
+      "all": 1853,
+      "valid_height_and_sigma": 1853
+    },
+    "forest": {
+      "all": 0,
+      "valid_height_and_sigma": 0
+    },
+    "unknown_landuse": {
+      "all": 676,
+      "valid_height_and_sigma": 660
+    },
+    "agriculture": {
+      "all": 0,
+      "valid_height_and_sigma": 0
+    },
+    "grassland": {
+      "all": 7,
+      "valid_height_and_sigma": 7
+    },
+    "open_unclassified": {
+      "all": 1138,
+      "valid_height_and_sigma": 1127
+    }
+  },
+  "diagnostic_distributions": {
+    "building_0_5": {
+      "n": 1837,
+      "p10": -0.23696727752685617,
+      "median": 0.5053888320922848,
+      "p90": 1.2565718841552729,
+      "iqr": 0.7775112152099615
+    },
+    "building_5_15": {
+      "n": 16,
+      "p10": -1.2333854675292972,
+      "median": 0.5164586067199703,
+      "p90": 2.801638031005859,
+      "iqr": 1.7548910975456247
+    },
+    "building_over_15": {
+      "n": 0,
+      "p10": null,
+      "median": null,
+      "p90": null,
+      "iqr": null
+    },
+    "forest_0_5": {
+      "n": 0,
+      "p10": null,
+      "median": null,
+      "p90": null,
+      "iqr": null
+    },
+    "forest_5_15": {
+      "n": 0,
+      "p10": null,
+      "median": null,
+      "p90": null,
+      "iqr": null
+    },
+    "forest_over_15": {
+      "n": 0,
+      "p10": null,
+      "median": null,
+      "p90": null,
+      "iqr": null
+    },
+    "unknown_landuse_0_5": {
+      "n": 648,
+      "p10": -0.45830492615699786,
+      "median": 0.5252306461334229,
+      "p90": 1.4880799102783207,
+      "iqr": 0.9884972214698791
+    },
+    "unknown_landuse_5_15": {
+      "n": 12,
+      "p10": -0.5434062731266025,
+      "median": 0.4927456855773924,
+      "p90": 2.9689199829101565,
+      "iqr": 1.9692156344652179
+    },
+    "unknown_landuse_over_15": {
+      "n": 0,
+      "p10": null,
+      "median": null,
+      "p90": null,
+      "iqr": null
+    },
+    "agriculture_0_5": {
+      "n": 0,
+      "p10": null,
+      "median": null,
+      "p90": null,
+      "iqr": null
+    },
+    "agriculture_5_15": {
+      "n": 0,
+      "p10": null,
+      "median": null,
+      "p90": null,
+      "iqr": null
+    },
+    "agriculture_over_15": {
+      "n": 0,
+      "p10": null,
+      "median": null,
+      "p90": null,
+      "iqr": null
+    },
+    "grassland_0_5": {
+      "n": 7,
+      "p10": 0.8135247421264644,
+      "median": 1.0650037765502924,
+      "p90": 1.5426872634887694,
+      "iqr": 0.33413267135620073
+    },
+    "grassland_5_15": {
+      "n": 0,
+      "p10": null,
+      "median": null,
+      "p90": null,
+      "iqr": null
+    },
+    "grassland_over_15": {
+      "n": 0,
+      "p10": null,
+      "median": null,
+      "p90": null,
+      "iqr": null
+    },
+    "open_unclassified_0_5": {
+      "n": 1115,
+      "p10": -0.3455934906005868,
+      "median": 0.49012393951415945,
+      "p90": 1.3963952636718742,
+      "iqr": 0.933475637435913
+    },
+    "open_unclassified_5_15": {
+      "n": 12,
+      "p10": -1.892062374353409,
+      "median": -0.8859905838966375,
+      "p90": 0.9063010406494133,
+      "iqr": 1.2589953422546383
+    },
+    "open_unclassified_over_15": {
+      "n": 0,
+      "p10": null,
+      "median": null,
+      "p90": null,
+      "iqr": null
+    }
+  }
+}

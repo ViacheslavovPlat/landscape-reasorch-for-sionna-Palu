@@ -1,0 +1,152 @@
+[
+  {
+    "delta": -5,
+    "ground_only_probes": [
+      {
+        "valid": true,
+        "distance_m": 1.0,
+        "primitive": 25
+      },
+      {
+        "valid": true,
+        "distance_m": 1.0,
+        "primitive": 21
+      },
+      {
+        "valid": true,
+        "distance_m": 1.0,
+        "primitive": 19
+      },
+      {
+        "valid": true,
+        "distance_m": 1.0,
+        "primitive": 23
+      }
+    ]
+  },
+  {
+    "delta": -3,
+    "ground_only_probes": [
+      {
+        "valid": true,
+        "distance_m": 1.0,
+        "primitive": 25
+      },
+      {
+        "valid": true,
+        "distance_m": 1.0,
+        "primitive": 21
+      },
+      {
+        "valid": true,
+        "distance_m": 1.0,
+        "primitive": 19
+      },
+      {
+        "valid": true,
+        "distance_m": 1.0,
+        "primitive": 23
+      }
+    ]
+  },
+  {
+    "delta": -1,
+    "ground_only_probes": [
+      {
+        "valid": true,
+        "distance_m": 1.0,
+        "primitive": 25
+      },
+      {
+        "valid": true,
+        "distance_m": 1.0,
+        "primitive": 21
+      },
+      {
+        "valid": true,
+        "distance_m": 1.0,
+        "primitive": 19
+      },
+      {
+        "valid": true,
+        "distance_m": 1.0,
+        "primitive": 23
+      }
+    ]
+  },
+  {
+    "delta": 1,
+    "ground_only_probes": [
+      {
+        "valid": true,
+        "distance_m": 1.0,
+        "primitive": 24
+      },
+      {
+        "valid": true,
+        "distance_m": 1.0,
+        "primitive": 21
+      },
+      {
+        "valid": true,
+        "distance_m": 1.0,
+        "primitive": 19
+      },
+      {
+        "valid": true,
+        "distance_m": 1.0,
+        "primitive": 22
+      }
+    ]
+  },
+  {
+    "delta": 3,
+    "ground_only_probes": [
+      {
+        "valid": true,
+        "distance_m": 1.0,
+        "primitive": 24
+      },
+      {
+        "valid": true,
+        "distance_m": 1.0,
+        "primitive": 21
+      },
+      {
+        "valid": true,
+        "distance_m": 1.0,
+        "primitive": 19
+      },
+      {
+        "valid": true,
+        "distance_m": 1.0,
+        "primitive": 22
+      }
+    ]
+  },
+  {
+    "delta": 5,
+    "ground_only_probes": [
+      {
+        "valid": true,
+        "distance_m": 1.0,
+        "primitive": 24
+      },
+      {
+        "valid": true,
+        "distance_m": 1.0,
+        "primitive": 21
+      },
+      {
+        "valid": true,
+        "distance_m": 1.0,
+        "primitive": 19
+      },
+      {
+        "valid": true,
+        "distance_m": 1.0,
+        "primitive": 22
+      }
+    ]
+  }
+]

@@ -1,0 +1,61 @@
+<scene version="2.1.0">
+
+<!-- Defaults, these can be set via the command line: -Darg=value -->
+
+	<default name="spp" value="16"/>
+	<default name="resx" value="800"/>
+	<default name="resy" value="800"/>
+
+<!-- Camera and Rendering Parameters -->
+
+	<integrator type="path" id="elm__0" name="elm__0">
+		<integer name="max_depth" value="12"/>
+	</integrator>
+	<sensor type="perspective" id="elm__4" name="elm__4">
+		<string name="fov_axis" value="x"/>
+		<float name="fov" value="49.134342"/>
+		<float name="principal_point_offset_x" value="0.000000"/>
+		<float name="principal_point_offset_y" value="-0.000000"/>
+		<float name="near_clip" value="0.100000"/>
+		<float name="far_clip" value="100.000000"/>
+		<transform name="to_world">
+			<rotate x="1" angle="-177.6581926897474"/>
+			<rotate y="1" angle="9.728518472605131"/>
+			<rotate z="1" angle="179.62717230292202"/>
+			<translate value="-1.810453 3.560607 4.875083"/>
+		</transform>
+		<sampler type="independent" name="sampler">
+			<integer name="sample_count" value="$spp"/>
+		</sampler>
+		<film type="hdrfilm" name="film">
+			<integer name="width" value="$resx"/>
+			<integer name="height" value="$resy"/>
+			<rfilter type="gaussian" name="rfilter">
+				<float name="stddev" value="1.500000"/>
+			</rfilter>
+		</film>
+	</sensor>
+
+<!-- Materials -->
+
+	<bsdf type="diffuse" id="mat-Material" name="mat-Material">
+		<rgb value="1.000000 0.000000 0.300000" name="reflectance"/>
+	</bsdf>
+
+<!-- Emitters -->
+
+	<emitter type="point" id="elm__3" name="elm__3">
+		<point name="position" x="12.136953353881836" y="14.471794128417969" z="-2.7163193225860596"/>
+		<rgb value="795.774719 795.774719 795.774719" name="intensity"/>
+	</emitter>
+
+<!-- Shapes -->
+
+	<shape type="ply" id="elm__2" name="elm__2">
+		<string name="filename" value="meshes/Landscape.ply"/>
+		<ref id="mat-Material" name="bsdf"/>
+	</shape>
+
+<!-- Volumes -->
+
+</scene>

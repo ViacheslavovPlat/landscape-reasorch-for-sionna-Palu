@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "note": "user process key present; agent process key absent",
+  "api_version": "2.1.1",
+  "api_metadata_end_utc": "2026-11-17T22:10:48Z",
+  "api_report": "scenarios\\output\\ohsome_g0_20261117T221210036479Z_a8503ec9\\access_report.json",
+  "pytest": "74 passed in 23.02s",
+  "decisions_sha256": "ba3e5ea893e0cee650b2d27d0e0e7d935b2ed9cb02e891d04f50e3cda422abc7",
+  "g1_to_g8": "not run",
+  "quota_headers": "0 for health/metadata; interpretation unknown",
+  "finished_utc": "2026-11-17T22:13:14.426354+00:00"
+}

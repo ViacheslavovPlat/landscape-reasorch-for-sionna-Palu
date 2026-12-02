@@ -1,0 +1,22 @@
+{
+  "vertices": 30424,
+  "triangles": 59847,
+  "nonfinite_vertices": 62,
+  "bounds_min": [
+    -9.765876770019531,
+    -7.787063121795654,
+    0.2608417272567749
+  ],
+  "bounds_max": [
+    10.094995498657227,
+    25.031829833984375,
+    6.724591255187988
+  ],
+  "extent": [
+    19.860872268676758,
+    32.81889295578003,
+    6.463749527931213
+  ],
+  "units": "Blender world units; scale not chosen",
+  "geometry": "base mesh without subdivision"
+}

@@ -1,0 +1,24 @@
+{
+  "created_utc": "2026-11-17T22:12:10.036479+00:00",
+  "api_root": "https://api.heigit.org/ohsome-api/v2",
+  "key_present": true,
+  "requests": [
+    {
+      "endpoint": "health",
+      "started_utc": "2026-11-17T22:12:10.036479+00:00",
+      "http_status": 200,
+      "response_sha256_redacted": "0c40bafcfdc8adc6db63a6a5bfdb3dd5201798e6163fc674dc2fcbdb2a4134f1",
+      "quota_remaining": "0",
+      "quota_reset": "0"
+    },
+    {
+      "endpoint": "metadata",
+      "started_utc": "2026-11-17T22:12:15.367781+00:00",
+      "http_status": 200,
+      "response_sha256_redacted": "b6e2820e74fc2925c66345503d2b1ab5ac5612af591d9aa5b26d113af23e8063",
+      "quota_remaining": "0",
+      "quota_reset": "0"
+    }
+  ],
+  "status": "PASS"
+}

@@ -1,0 +1,40 @@
+{
+  "url": "https://storage.googleapis.com/global-surface-water/downloads2021/occurrence/occurrence_110E_0Nv1_4_2021.tif",
+  "source_bounds": [
+    110.0,
+    -10.0,
+    120.0,
+    0.0
+  ],
+  "source_crs": "EPSG:4326",
+  "source_nodata": null,
+  "source_resolution": [
+    0.00025,
+    0.00025
+  ],
+  "source_shape": [
+    40000,
+    40000
+  ],
+  "source_tags": {
+    "AREA_OR_POINT": "Area"
+  },
+  "window_valid": 25600,
+  "window_minmax": [
+    0,
+    100
+  ],
+  "source_access": "HTTP range; full source tile not downloaded",
+  "timestamp_utc": "2026-11-23T11:06:58.599569+00:00",
+  "window_bbox": [
+    119.83,
+    -0.91,
+    119.87,
+    -0.87
+  ],
+  "window_shape": [
+    160,
+    160
+  ],
+  "window_sha256": "5077b7731a3c2cfd9abb189a4bd49500034c7abea4d156bb05d8f4ac33c63832"
+}

@@ -1,0 +1,670 @@
+{
+  "created_at_utc": "2026-11-09T14:58:57.184919+00:00",
+  "rows": 122497,
+  "intersections": [
+    {
+      "fields": [
+        "damage_gra"
+      ],
+      "intersection_size": 105542
+    },
+    {
+      "fields": [
+        "det_method"
+      ],
+      "intersection_size": 118454
+    },
+    {
+      "fields": [
+        "cd_value"
+      ],
+      "intersection_size": 118454
+    },
+    {
+      "fields": [
+        "info"
+      ],
+      "intersection_size": 118433
+    },
+    {
+      "fields": [
+        "damage_gra",
+        "det_method"
+      ],
+      "intersection_size": 105517
+    },
+    {
+      "fields": [
+        "damage_gra",
+        "cd_value"
+      ],
+      "intersection_size": 105517
+    },
+    {
+      "fields": [
+        "damage_gra",
+        "info"
+      ],
+      "intersection_size": 105517
+    },
+    {
+      "fields": [
+        "det_method",
+        "cd_value"
+      ],
+      "intersection_size": 118454
+    },
+    {
+      "fields": [
+        "det_method",
+        "info"
+      ],
+      "intersection_size": 118433
+    },
+    {
+      "fields": [
+        "cd_value",
+        "info"
+      ],
+      "intersection_size": 118433
+    },
+    {
+      "fields": [
+        "damage_gra",
+        "det_method",
+        "cd_value"
+      ],
+      "intersection_size": 105517
+    },
+    {
+      "fields": [
+        "damage_gra",
+        "det_method",
+        "info"
+      ],
+      "intersection_size": 105517
+    },
+    {
+      "fields": [
+        "damage_gra",
+        "cd_value",
+        "info"
+      ],
+      "intersection_size": 105517
+    },
+    {
+      "fields": [
+        "det_method",
+        "cd_value",
+        "info"
+      ],
+      "intersection_size": 118433
+    },
+    {
+      "fields": [
+        "damage_gra",
+        "det_method",
+        "cd_value",
+        "info"
+      ],
+      "intersection_size": 105517
+    }
+  ],
+  "exact_membership_patterns": [
+    {
+      "literal_None_fields": [],
+      "count": 4018
+    },
+    {
+      "literal_None_fields": [
+        "det_method",
+        "cd_value"
+      ],
+      "count": 21
+    },
+    {
+      "literal_None_fields": [
+        "det_method",
+        "cd_value",
+        "info"
+      ],
+      "count": 12916
+    },
+    {
+      "literal_None_fields": [
+        "damage_gra"
+      ],
+      "count": 25
+    },
+    {
+      "literal_None_fields": [
+        "damage_gra",
+        "det_method",
+        "cd_value",
+        "info"
+      ],
+      "count": 105517
+    }
+  ],
+  "datasets": [
+    {
+      "dataset": "EMSR317_01LOMBONGA_GRA_v1_built_up_p",
+      "records": 57,
+      "None_count": 0,
+      "Destroyed_count": 11,
+      "Destroyed_or_src_id_994": 0,
+      "Destroyed_or_src_id_not_994": 11,
+      "fraction_994_among_Destroyed": 0.0,
+      "source_codes": [
+        997
+      ],
+      "crosstab": {
+        "Damaged": [
+          11
+        ],
+        "Destroyed": [
+          11
+        ],
+        "Possibly damaged": [
+          35
+        ]
+      }
+    },
+    {
+      "dataset": "EMSR317_02LENDE_GRA_v1_built_up_p",
+      "records": 209,
+      "None_count": 0,
+      "Destroyed_count": 21,
+      "Destroyed_or_src_id_994": 0,
+      "Destroyed_or_src_id_not_994": 21,
+      "fraction_994_among_Destroyed": 0.0,
+      "source_codes": [
+        997
+      ],
+      "crosstab": {
+        "Damaged": [
+          71
+        ],
+        "Destroyed": [
+          21
+        ],
+        "Possibly damaged": [
+          117
+        ]
+      }
+    },
+    {
+      "dataset": "EMSR317_03TOMPE_GRA_v1_built_up_p",
+      "records": 324,
+      "None_count": 0,
+      "Destroyed_count": 73,
+      "Destroyed_or_src_id_994": 55,
+      "Destroyed_or_src_id_not_994": 18,
+      "fraction_994_among_Destroyed": 0.7534246575342466,
+      "source_codes": [
+        1,
+        3,
+        994
+      ],
+      "crosstab": {
+        "Damaged": [
+          33,
+          18,
+          70
+        ],
+        "Destroyed": [
+          16,
+          2,
+          55
+        ],
+        "Possibly damaged": [
+          32,
+          31,
+          67
+        ]
+      }
+    },
+    {
+      "dataset": "EMSR317_04DAMPAL_GRA_v1_built_up_p",
+      "records": 9,
+      "None_count": 0,
+      "Destroyed_count": 0,
+      "Destroyed_or_src_id_994": 0,
+      "Destroyed_or_src_id_not_994": 0,
+      "fraction_994_among_Destroyed": null,
+      "source_codes": [
+        994
+      ],
+      "crosstab": {
+        "Damaged": [
+          6
+        ],
+        "Possibly damaged": [
+          3
+        ]
+      }
+    },
+    {
+      "dataset": "EMSR317_05OTI_GRA_v1_built_up_p",
+      "records": 1425,
+      "None_count": 1418,
+      "Destroyed_count": 2,
+      "Destroyed_or_src_id_994": 0,
+      "Destroyed_or_src_id_not_994": 2,
+      "fraction_994_among_Destroyed": 0.0,
+      "source_codes": [
+        3,
+        994
+      ],
+      "crosstab": {
+        "Damaged": [
+          3,
+          0
+        ],
+        "Destroyed": [
+          2,
+          0
+        ],
+        "None": [
+          0,
+          1418
+        ],
+        "Possibly damaged": [
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "dataset": "EMSR317_06PALUWEST_GRA_v1_built_up_p",
+      "records": 2635,
+      "None_count": 533,
+      "Destroyed_count": 374,
+      "Destroyed_or_src_id_994": 270,
+      "Destroyed_or_src_id_not_994": 104,
+      "fraction_994_among_Destroyed": 0.7219251336898396,
+      "source_codes": [
+        994,
+        997
+      ],
+      "crosstab": {
+        "Damaged": [
+          209,
+          34
+        ],
+        "Destroyed": [
+          270,
+          104
+        ],
+        "None": [
+          523,
+          10
+        ],
+        "Possibly damaged": [
+          1366,
+          119
+        ]
+      }
+    },
+    {
+      "dataset": "EMSR317_07PALU_GRA_v1_built_up_p",
+      "records": 47175,
+      "None_count": 37726,
+      "Destroyed_count": 1991,
+      "Destroyed_or_src_id_994": 1920,
+      "Destroyed_or_src_id_not_994": 71,
+      "fraction_994_among_Destroyed": 0.9643395278754395,
+      "source_codes": [
+        1,
+        994,
+        997
+      ],
+      "crosstab": {
+        "Damaged": [
+          45,
+          4050,
+          50
+        ],
+        "Destroyed": [
+          2,
+          1920,
+          69
+        ],
+        "None": [
+          10,
+          37682,
+          34
+        ],
+        "Possibly damaged": [
+          43,
+          3270,
+          0
+        ]
+      }
+    },
+    {
+      "dataset": "EMSR317_08PALUEAST_GRA_v1_built_up_p",
+      "records": 993,
+      "None_count": 0,
+      "Destroyed_count": 692,
+      "Destroyed_or_src_id_994": 534,
+      "Destroyed_or_src_id_not_994": 158,
+      "fraction_994_among_Destroyed": 0.7716763005780347,
+      "source_codes": [
+        1,
+        994
+      ],
+      "crosstab": {
+        "Damaged": [
+          21,
+          106
+        ],
+        "Destroyed": [
+          158,
+          534
+        ],
+        "Possibly damaged": [
+          23,
+          151
+        ]
+      }
+    },
+    {
+      "dataset": "EMSR317_09DONGGALA_GRA_v1_built_up_p",
+      "records": 66,
+      "None_count": 0,
+      "Destroyed_count": 30,
+      "Destroyed_or_src_id_994": 0,
+      "Destroyed_or_src_id_not_994": 30,
+      "fraction_994_among_Destroyed": 0.0,
+      "source_codes": [
+        2
+      ],
+      "crosstab": {
+        "Damaged": [
+          10
+        ],
+        "Destroyed": [
+          30
+        ],
+        "Possibly damaged": [
+          26
+        ]
+      }
+    },
+    {
+      "dataset": "EMSR317_10PELABUHAN_GRA_v1_built_up_p",
+      "records": 67,
+      "None_count": 0,
+      "Destroyed_count": 1,
+      "Destroyed_or_src_id_994": 0,
+      "Destroyed_or_src_id_not_994": 1,
+      "fraction_994_among_Destroyed": 0.0,
+      "source_codes": [
+        1
+      ],
+      "crosstab": {
+        "Damaged": [
+          10
+        ],
+        "Destroyed": [
+          1
+        ],
+        "Possibly damaged": [
+          56
+        ]
+      }
+    },
+    {
+      "dataset": "EMSR317_11PALUEAST_GRA_v1_built_up_p",
+      "records": 16516,
+      "None_count": 16482,
+      "Destroyed_count": 24,
+      "Destroyed_or_src_id_994": 24,
+      "Destroyed_or_src_id_not_994": 0,
+      "fraction_994_among_Destroyed": 1.0,
+      "source_codes": [
+        994
+      ],
+      "crosstab": {
+        "Damaged": [
+          7
+        ],
+        "Destroyed": [
+          24
+        ],
+        "None": [
+          16482
+        ],
+        "Possibly damaged": [
+          3
+        ]
+      }
+    },
+    {
+      "dataset": "EMSR317_12PALUSOUTH_GRA_v1_built_up_p",
+      "records": 33090,
+      "None_count": 33033,
+      "Destroyed_count": 26,
+      "Destroyed_or_src_id_994": 26,
+      "Destroyed_or_src_id_not_994": 0,
+      "fraction_994_among_Destroyed": 1.0,
+      "source_codes": [
+        994
+      ],
+      "crosstab": {
+        "Damaged": [
+          21
+        ],
+        "Destroyed": [
+          26
+        ],
+        "None": [
+          33033
+        ],
+        "Possibly damaged": [
+          10
+        ]
+      }
+    },
+    {
+      "dataset": "EMSR317_13PALUSOUTHEAST_GRA_v1_built_up_p",
+      "records": 18573,
+      "None_count": 16350,
+      "Destroyed_count": 1509,
+      "Destroyed_or_src_id_994": 0,
+      "Destroyed_or_src_id_not_994": 1509,
+      "fraction_994_among_Destroyed": 0.0,
+      "source_codes": [
+        3,
+        997
+      ],
+      "crosstab": {
+        "Damaged": [
+          26,
+          96
+        ],
+        "Destroyed": [
+          0,
+          1509
+        ],
+        "None": [
+          0,
+          16350
+        ],
+        "Possibly damaged": [
+          0,
+          592
+        ]
+      }
+    },
+    {
+      "dataset": "EMSR317_14DOLO_GRA_v1_built_up_p",
+      "records": 224,
+      "None_count": 0,
+      "Destroyed_count": 3,
+      "Destroyed_or_src_id_994": 0,
+      "Destroyed_or_src_id_not_994": 3,
+      "fraction_994_among_Destroyed": 0.0,
+      "source_codes": [
+        1
+      ],
+      "crosstab": {
+        "Damaged": [
+          75
+        ],
+        "Destroyed": [
+          3
+        ],
+        "Possibly damaged": [
+          146
+        ]
+      }
+    },
+    {
+      "dataset": "EMSR317_15DOLOEAST_GRA_v1_built_up_p",
+      "records": 926,
+      "None_count": 0,
+      "Destroyed_count": 450,
+      "Destroyed_or_src_id_994": 0,
+      "Destroyed_or_src_id_not_994": 450,
+      "fraction_994_among_Destroyed": 0.0,
+      "source_codes": [
+        1
+      ],
+      "crosstab": {
+        "Damaged": [
+          151
+        ],
+        "Destroyed": [
+          450
+        ],
+        "Possibly damaged": [
+          325
+        ]
+      }
+    },
+    {
+      "dataset": "EMSR317_16SOULOWPATUA_GRA_v1_built_up_p",
+      "records": 56,
+      "None_count": 0,
+      "Destroyed_count": 0,
+      "Destroyed_or_src_id_994": 0,
+      "Destroyed_or_src_id_not_994": 0,
+      "fraction_994_among_Destroyed": null,
+      "source_codes": [
+        6
+      ],
+      "crosstab": {
+        "Possibly damaged": [
+          56
+        ]
+      }
+    },
+    {
+      "dataset": "EMSR317_17SIBAWI_GRA_v1_built_up_p",
+      "records": 149,
+      "None_count": 0,
+      "Destroyed_count": 144,
+      "Destroyed_or_src_id_994": 0,
+      "Destroyed_or_src_id_not_994": 144,
+      "fraction_994_among_Destroyed": 0.0,
+      "source_codes": [
+        1,
+        997
+      ],
+      "crosstab": {
+        "Destroyed": [
+          135,
+          9
+        ],
+        "Possibly damaged": [
+          0,
+          5
+        ]
+      }
+    },
+    {
+      "dataset": "EMSR317_18PAKOELI_GRA_v1_built_up_p",
+      "records": 3,
+      "None_count": 0,
+      "Destroyed_count": 1,
+      "Destroyed_or_src_id_994": 0,
+      "Destroyed_or_src_id_not_994": 1,
+      "fraction_994_among_Destroyed": 0.0,
+      "source_codes": [
+        1
+      ],
+      "crosstab": {
+        "Destroyed": [
+          1
+        ],
+        "Possibly damaged": [
+          2
+        ]
+      }
+    }
+  ],
+  "layer_literal_None_counts": [
+    {
+      "path": "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpts1copernicusdamagedbuilding\\sul_affd_bldg_pt_s1_copernicus_damagedBuilding.shp",
+      "field_counts": {
+        "obj_type": 0,
+        "name": 0,
+        "info": 118433,
+        "damage_gra": 105542,
+        "det_method": 118454,
+        "notation": 47164,
+        "or_src_id": 0,
+        "dmg_src_id": 0,
+        "cd_value": 118454,
+        "dataset": 0
+      }
+    },
+    {
+      "path": "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpys1copernicusdamageddestroyedhexgrid\\sul_affd_bldg_py_s1_copernicus_damaged_destroyed_hexgrid.shp",
+      "field_counts": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "id": 0,
+        "NUMPOINTS": 0
+      }
+    }
+  ],
+  "datasets_with_None": [
+    "EMSR317_05OTI_GRA_v1_built_up_p",
+    "EMSR317_06PALUWEST_GRA_v1_built_up_p",
+    "EMSR317_07PALU_GRA_v1_built_up_p",
+    "EMSR317_11PALUEAST_GRA_v1_built_up_p",
+    "EMSR317_12PALUSOUTH_GRA_v1_built_up_p",
+    "EMSR317_13PALUSOUTHEAST_GRA_v1_built_up_p"
+  ],
+  "datasets_without_None": [
+    "EMSR317_01LOMBONGA_GRA_v1_built_up_p",
+    "EMSR317_02LENDE_GRA_v1_built_up_p",
+    "EMSR317_03TOMPE_GRA_v1_built_up_p",
+    "EMSR317_04DAMPAL_GRA_v1_built_up_p",
+    "EMSR317_08PALUEAST_GRA_v1_built_up_p",
+    "EMSR317_09DONGGALA_GRA_v1_built_up_p",
+    "EMSR317_10PELABUHAN_GRA_v1_built_up_p",
+    "EMSR317_14DOLO_GRA_v1_built_up_p",
+    "EMSR317_15DOLOEAST_GRA_v1_built_up_p",
+    "EMSR317_16SOULOWPATUA_GRA_v1_built_up_p",
+    "EMSR317_17SIBAWI_GRA_v1_built_up_p",
+    "EMSR317_18PAKOELI_GRA_v1_built_up_p"
+  ],
+  "input_sha256": {
+    "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpts1copernicusdamagedbuilding\\sul_affd_bldg_pt_s1_copernicus_damagedBuilding.cpg": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+    "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpts1copernicusdamagedbuilding\\sul_affd_bldg_pt_s1_copernicus_damagedBuilding.dbf": "896da926200107213a90c5e7c5658b8319e592bc49571d3ac64571b2e5d10e64",
+    "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpts1copernicusdamagedbuilding\\sul_affd_bldg_pt_s1_copernicus_damagedBuilding.prj": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+    "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpts1copernicusdamagedbuilding\\sul_affd_bldg_pt_s1_copernicus_damagedBuilding.shp": "be46e35776442dbf20ede28bebb7b39626158a0aad6066998f6913eaaa3041bf",
+    "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpts1copernicusdamagedbuilding\\sul_affd_bldg_pt_s1_copernicus_damagedBuilding.shp.xml": "38e0b9e8b0eacdf42a80a20f180dfefdf43dc3fc0fbed2d755157a6327d771c8",
+    "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpts1copernicusdamagedbuilding\\sul_affd_bldg_pt_s1_copernicus_damagedBuilding.shx": "57d9ec5cdaee6909d4a56843618e455d211994a8b4d0d056dbedfed2280bc4d8"
+  },
+  "versions": {
+    "geopandas": "1.2.0",
+    "pandas": "3.1.1"
+  }
+}

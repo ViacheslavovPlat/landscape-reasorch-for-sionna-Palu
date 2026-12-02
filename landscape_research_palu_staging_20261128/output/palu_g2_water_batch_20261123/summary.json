@@ -1,0 +1,18 @@
+{
+  "osm_water_lines": 1,
+  "osm_water_polygons": 0,
+  "GEDTM_added_centres": 167,
+  "distance_to_clipped_line_m_quantiles": [
+    0.252977534799484,
+    63.0214272817824,
+    1317.7678147838208,
+    1532.5075988765084
+  ],
+  "within_30m": 48,
+  "within_30m_assumption": "diagnostic only; does not establish water width",
+  "osm_source": "OSM via ohsome; EMSR river is also OSM-derived, not independent",
+  "height_ring_200_300m": "NOT RUN; still required",
+  "mixed_pixels": "NOT RUN; still required",
+  "JRC": "not independent of GEDTM class 2; no independent validation",
+  "status": "PARTIAL"
+}

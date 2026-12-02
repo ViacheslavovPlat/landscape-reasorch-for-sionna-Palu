@@ -1,0 +1,610 @@
+[
+  {
+    "mode": "a",
+    "delta_m": 0,
+    "seed": 22,
+    "receiver": "far",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -95.41919253656461,
+    "coherent_gain_db": -95.74491621891613,
+    "coherent_minus_incoherent_db": -0.3257236823515228,
+    "LoS": false,
+    "path_count": 5,
+    "direct_gain_db": null,
+    "FSPL_gain_db": -80.28067615550567,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "a",
+    "delta_m": 0,
+    "seed": 22,
+    "receiver": "near",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -65.0564868026398,
+    "coherent_gain_db": -66.27150078156251,
+    "coherent_minus_incoherent_db": -1.2150139789227126,
+    "LoS": true,
+    "path_count": 18,
+    "direct_gain_db": -65.26734722129507,
+    "FSPL_gain_db": -65.26734436905001,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "a",
+    "delta_m": 0,
+    "seed": 33,
+    "receiver": "far",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -95.41919253656461,
+    "coherent_gain_db": -95.74491621891613,
+    "coherent_minus_incoherent_db": -0.3257236823515228,
+    "LoS": false,
+    "path_count": 5,
+    "direct_gain_db": null,
+    "FSPL_gain_db": -80.28067615550567,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "a",
+    "delta_m": 0,
+    "seed": 33,
+    "receiver": "near",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -65.0566132732492,
+    "coherent_gain_db": -66.31335962462617,
+    "coherent_minus_incoherent_db": -1.2567463513769752,
+    "LoS": true,
+    "path_count": 19,
+    "direct_gain_db": -65.26734722129507,
+    "FSPL_gain_db": -65.26734436905001,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "a",
+    "delta_m": 0,
+    "seed": 44,
+    "receiver": "far",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -95.41919253656461,
+    "coherent_gain_db": -95.74491621891613,
+    "coherent_minus_incoherent_db": -0.3257236823515228,
+    "LoS": false,
+    "path_count": 5,
+    "direct_gain_db": null,
+    "FSPL_gain_db": -80.28067615550567,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "a",
+    "delta_m": 0,
+    "seed": 44,
+    "receiver": "near",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -65.05648165255795,
+    "coherent_gain_db": -66.26139215703118,
+    "coherent_minus_incoherent_db": -1.204910504473233,
+    "LoS": true,
+    "path_count": 18,
+    "direct_gain_db": -65.26734722129507,
+    "FSPL_gain_db": -65.26734436905001,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "a",
+    "delta_m": 0,
+    "seed": 55,
+    "receiver": "far",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -95.41919253656461,
+    "coherent_gain_db": -95.74491621891613,
+    "coherent_minus_incoherent_db": -0.3257236823515228,
+    "LoS": false,
+    "path_count": 5,
+    "direct_gain_db": null,
+    "FSPL_gain_db": -80.28067615550567,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "a",
+    "delta_m": 0,
+    "seed": 55,
+    "receiver": "near",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -65.05648165242889,
+    "coherent_gain_db": -66.26139342119227,
+    "coherent_minus_incoherent_db": -1.204911768763381,
+    "LoS": true,
+    "path_count": 19,
+    "direct_gain_db": -65.26734722129507,
+    "FSPL_gain_db": -65.26734436905001,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "a",
+    "delta_m": 3,
+    "seed": 22,
+    "receiver": "far",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -95.41919254386082,
+    "coherent_gain_db": -95.74475024416768,
+    "coherent_minus_incoherent_db": -0.3255577003068595,
+    "LoS": false,
+    "path_count": 5,
+    "direct_gain_db": null,
+    "FSPL_gain_db": -80.28067615550567,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "a",
+    "delta_m": 3,
+    "seed": 22,
+    "receiver": "near",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -65.05661201899332,
+    "coherent_gain_db": -66.31336318986274,
+    "coherent_minus_incoherent_db": -1.2567511708694212,
+    "LoS": true,
+    "path_count": 18,
+    "direct_gain_db": -65.26734722129507,
+    "FSPL_gain_db": -65.26734436905001,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "a",
+    "delta_m": 3,
+    "seed": 33,
+    "receiver": "far",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -95.41919254386082,
+    "coherent_gain_db": -95.74475024416768,
+    "coherent_minus_incoherent_db": -0.3255577003068595,
+    "LoS": false,
+    "path_count": 5,
+    "direct_gain_db": null,
+    "FSPL_gain_db": -80.28067615550567,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "a",
+    "delta_m": 3,
+    "seed": 33,
+    "receiver": "near",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -65.05648164741439,
+    "coherent_gain_db": -66.2611542594915,
+    "coherent_minus_incoherent_db": -1.2046726120771183,
+    "LoS": true,
+    "path_count": 20,
+    "direct_gain_db": -65.26734722129507,
+    "FSPL_gain_db": -65.26734436905001,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "a",
+    "delta_m": 3,
+    "seed": 44,
+    "receiver": "far",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -95.41919253656461,
+    "coherent_gain_db": -95.74491621891613,
+    "coherent_minus_incoherent_db": -0.3257236823515228,
+    "LoS": false,
+    "path_count": 5,
+    "direct_gain_db": null,
+    "FSPL_gain_db": -80.28067615550567,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "a",
+    "delta_m": 3,
+    "seed": 44,
+    "receiver": "near",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -65.05648679774811,
+    "coherent_gain_db": -66.27126214088325,
+    "coherent_minus_incoherent_db": -1.2147753431351447,
+    "LoS": true,
+    "path_count": 19,
+    "direct_gain_db": -65.26734722129507,
+    "FSPL_gain_db": -65.26734436905001,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "a",
+    "delta_m": 3,
+    "seed": 55,
+    "receiver": "far",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -95.41919253656461,
+    "coherent_gain_db": -95.74491621891613,
+    "coherent_minus_incoherent_db": -0.3257236823515228,
+    "LoS": false,
+    "path_count": 5,
+    "direct_gain_db": null,
+    "FSPL_gain_db": -80.28067615550567,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "a",
+    "delta_m": 3,
+    "seed": 55,
+    "receiver": "near",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -65.05648038698084,
+    "coherent_gain_db": -66.26115642920323,
+    "coherent_minus_incoherent_db": -1.2046760422223883,
+    "LoS": true,
+    "path_count": 20,
+    "direct_gain_db": -65.26734722129507,
+    "FSPL_gain_db": -65.26734436905001,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "b",
+    "delta_m": 0,
+    "seed": 22,
+    "receiver": "far",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -95.41919254386082,
+    "coherent_gain_db": -95.74475024416768,
+    "coherent_minus_incoherent_db": -0.3255577003068595,
+    "LoS": false,
+    "path_count": 5,
+    "direct_gain_db": null,
+    "FSPL_gain_db": -80.28067615550567,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "b",
+    "delta_m": 0,
+    "seed": 22,
+    "receiver": "near",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -65.05648680264093,
+    "coherent_gain_db": -66.27150078127818,
+    "coherent_minus_incoherent_db": -1.215013978637245,
+    "LoS": true,
+    "path_count": 18,
+    "direct_gain_db": -65.26734722129507,
+    "FSPL_gain_db": -65.26734436905001,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "b",
+    "delta_m": 0,
+    "seed": 33,
+    "receiver": "far",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -95.41919254386082,
+    "coherent_gain_db": -95.74475024416768,
+    "coherent_minus_incoherent_db": -0.3255577003068595,
+    "LoS": false,
+    "path_count": 5,
+    "direct_gain_db": null,
+    "FSPL_gain_db": -80.28067615550567,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "b",
+    "delta_m": 0,
+    "seed": 33,
+    "receiver": "near",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -65.05647649088121,
+    "coherent_gain_db": -66.25105743874934,
+    "coherent_minus_incoherent_db": -1.1945809478681326,
+    "LoS": true,
+    "path_count": 20,
+    "direct_gain_db": -65.26734722129507,
+    "FSPL_gain_db": -65.26734436905001,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "b",
+    "delta_m": 0,
+    "seed": 44,
+    "receiver": "far",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -95.41919253656461,
+    "coherent_gain_db": -95.74491621891613,
+    "coherent_minus_incoherent_db": -0.3257236823515228,
+    "LoS": false,
+    "path_count": 5,
+    "direct_gain_db": null,
+    "FSPL_gain_db": -80.28067615550567,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "b",
+    "delta_m": 0,
+    "seed": 44,
+    "receiver": "near",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -65.05648165242776,
+    "coherent_gain_db": -66.26139297474245,
+    "coherent_minus_incoherent_db": -1.2049113223146861,
+    "LoS": true,
+    "path_count": 18,
+    "direct_gain_db": -65.26734722129507,
+    "FSPL_gain_db": -65.26734436905001,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "b",
+    "delta_m": 0,
+    "seed": 55,
+    "receiver": "far",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -95.41919253656461,
+    "coherent_gain_db": -95.74491621891613,
+    "coherent_minus_incoherent_db": -0.3257236823515228,
+    "LoS": false,
+    "path_count": 5,
+    "direct_gain_db": null,
+    "FSPL_gain_db": -80.28067615550567,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "b",
+    "delta_m": 0,
+    "seed": 55,
+    "receiver": "near",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -65.0564764952457,
+    "coherent_gain_db": -66.25129558653319,
+    "coherent_minus_incoherent_db": -1.194819091287485,
+    "LoS": true,
+    "path_count": 19,
+    "direct_gain_db": -65.26734722129507,
+    "FSPL_gain_db": -65.26734436905001,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "b",
+    "delta_m": 3,
+    "seed": 22,
+    "receiver": "far",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -79.43643372186865,
+    "coherent_gain_db": -76.78677614601884,
+    "coherent_minus_incoherent_db": 2.6496575758498153,
+    "LoS": true,
+    "path_count": 7,
+    "direct_gain_db": -80.2806706763358,
+    "FSPL_gain_db": -80.28067615550567,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "b",
+    "delta_m": 3,
+    "seed": 22,
+    "receiver": "near",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -65.0711148633577,
+    "coherent_gain_db": -66.22373053480291,
+    "coherent_minus_incoherent_db": -1.1526156714452043,
+    "LoS": true,
+    "path_count": 14,
+    "direct_gain_db": -65.26734722129507,
+    "FSPL_gain_db": -65.26734436905001,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "b",
+    "delta_m": 3,
+    "seed": 33,
+    "receiver": "far",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -79.43643374067756,
+    "coherent_gain_db": -76.78677622268695,
+    "coherent_minus_incoherent_db": 2.6496575179906046,
+    "LoS": true,
+    "path_count": 7,
+    "direct_gain_db": -80.2806706763358,
+    "FSPL_gain_db": -80.28067615550567,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "b",
+    "delta_m": 3,
+    "seed": 33,
+    "receiver": "near",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -65.0711136054073,
+    "coherent_gain_db": -66.22373300689249,
+    "coherent_minus_incoherent_db": -1.1526194014851825,
+    "LoS": true,
+    "path_count": 15,
+    "direct_gain_db": -65.26734722129507,
+    "FSPL_gain_db": -65.26734436905001,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "b",
+    "delta_m": 3,
+    "seed": 44,
+    "receiver": "far",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -79.43643372186865,
+    "coherent_gain_db": -76.78677614601884,
+    "coherent_minus_incoherent_db": 2.6496575758498153,
+    "LoS": true,
+    "path_count": 7,
+    "direct_gain_db": -80.2806706763358,
+    "FSPL_gain_db": -80.28067615550567,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "b",
+    "delta_m": 3,
+    "seed": 44,
+    "receiver": "near",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -65.0711251985484,
+    "coherent_gain_db": -66.24375300303305,
+    "coherent_minus_incoherent_db": -1.172627804484648,
+    "LoS": true,
+    "path_count": 14,
+    "direct_gain_db": -65.26734722129507,
+    "FSPL_gain_db": -65.26734436905001,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "b",
+    "delta_m": 3,
+    "seed": 55,
+    "receiver": "far",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -79.43643374067756,
+    "coherent_gain_db": -76.78677622268695,
+    "coherent_minus_incoherent_db": 2.6496575179906046,
+    "LoS": true,
+    "path_count": 7,
+    "direct_gain_db": -80.2806706763358,
+    "FSPL_gain_db": -80.28067615550567,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  },
+  {
+    "mode": "b",
+    "delta_m": 3,
+    "seed": 55,
+    "receiver": "near",
+    "frequency_hz": 3500000000.0,
+    "gain_db": -65.07125209616987,
+    "coherent_gain_db": -66.28611074865262,
+    "coherent_minus_incoherent_db": -1.2148586524827465,
+    "LoS": true,
+    "path_count": 15,
+    "direct_gain_db": -65.26734722129507,
+    "FSPL_gain_db": -65.26734436905001,
+    "interaction_codes": [
+      0,
+      1,
+      8
+    ]
+  }
+]

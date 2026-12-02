@@ -1,0 +1,89 @@
+{
+  "status": "PLANNED_NOT_EXECUTED",
+  "base_url": "https://api.heigit.org/ohsome-api/v2/",
+  "last_verified_api_version": "2.1.1, metadata 2026-11-17; must recheck before execution",
+  "time": "2018-09-27T23:59:59Z",
+  "candidate": "C3",
+  "buffer_B_m": 400,
+  "aoi": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          119.86053315181486,
+          -0.8981743122799092
+        ],
+        [
+          119.86052061046922,
+          -0.881909615527664
+        ],
+        [
+          119.84436274092,
+          -0.8819220892731984
+        ],
+        [
+          119.8443752116585,
+          -0.8981870161094604
+        ],
+        [
+          119.86053315181486,
+          -0.8981743122799092
+        ]
+      ]
+    ]
+  },
+  "aoi_crs": "EPSG:4326",
+  "analysis_aoi_utm_bounds": [
+    816600.0,
+    9900600.0,
+    818400.0,
+    9902400.0
+  ],
+  "filters": {
+    "buildings": "building=* and building!=no and geometry:polygon",
+    "forest": "(natural=wood or landuse=forest) and geometry:polygon",
+    "water_lines": "waterway in (river,canal,drain) and geometry:line",
+    "water_polygons": "natural=water and geometry:polygon"
+  },
+  "request_pairs": [
+    {
+      "name": "buildings",
+      "filter": "building=* and building!=no and geometry:polygon",
+      "count_endpoint": "stats/features/count.json",
+      "extraction_endpoint": "extraction/features.parquet",
+      "clip": true,
+      "max_calls_each": 1
+    },
+    {
+      "name": "forest",
+      "filter": "(natural=wood or landuse=forest) and geometry:polygon",
+      "count_endpoint": "stats/features/count.json",
+      "extraction_endpoint": "extraction/features.parquet",
+      "clip": true,
+      "max_calls_each": 1
+    },
+    {
+      "name": "water_lines",
+      "filter": "waterway in (river,canal,drain) and geometry:line",
+      "count_endpoint": "stats/features/count.json",
+      "extraction_endpoint": "extraction/features.parquet",
+      "clip": true,
+      "max_calls_each": 1
+    },
+    {
+      "name": "water_polygons",
+      "filter": "natural=water and geometry:polygon",
+      "count_endpoint": "stats/features/count.json",
+      "extraction_endpoint": "extraction/features.parquet",
+      "clip": true,
+      "max_calls_each": 1
+    }
+  ],
+  "planned_extraction_and_count_requests": 8,
+  "preflight": "confirm remaining daily quota >= 8 and record reset prior to first request; no data request if quota unknown or insufficient",
+  "quota_note": "15 requests per sliding 60 seconds, >=5s spacing, no automatic retries, stop on 401/403/429 or other failure; responses may change quota concurrently so no guarantee of atomic completion",
+  "extraction_semantics": "clipped polygon/line features for area; no assigning width to line",
+  "buildings_full_geometry": "clipped extraction creates artificial boundary walls; separately retain original G1 full footprints for model, do not request extra automatically",
+  "gates": "Stage A attributed 03 NOT RUN; B execution pending verified quota and usable key; stage C requires full B PASS",
+  "key": "OHSOME_API_KEY only, value not stored"
+}

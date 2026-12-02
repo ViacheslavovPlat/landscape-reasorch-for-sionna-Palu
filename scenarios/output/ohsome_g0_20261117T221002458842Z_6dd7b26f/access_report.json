@@ -1,0 +1,8 @@
+{
+  "created_utc": "2026-11-17T22:10:02.459842+00:00",
+  "api_root": "https://api.heigit.org/ohsome-api/v2",
+  "key_present": false,
+  "requests": [],
+  "status": "FAIL",
+  "error": "OHSOME_API_KEY missing from this process; no request sent"
+}

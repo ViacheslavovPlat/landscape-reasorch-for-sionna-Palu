@@ -1,0 +1,12 @@
+# Stage 0: exact new packages from reviewed pip dry-run
+osmnx==2.1.1
+geopandas==1.2.0
+shapely==2.2.0
+trimesh==5.2.0
+networkx==3.7
+pandas==3.1.1
+pyogrio==0.13.0
+pyproj==3.8.0
+
+# Approved 2026-11-12: ohsome v2 Parquet reader
+pyarrow==26.0.1

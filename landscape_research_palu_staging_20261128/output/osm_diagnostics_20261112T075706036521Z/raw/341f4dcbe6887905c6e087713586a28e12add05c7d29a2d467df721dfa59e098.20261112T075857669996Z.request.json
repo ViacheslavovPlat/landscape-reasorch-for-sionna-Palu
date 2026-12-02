@@ -1,0 +1,14 @@
+{
+  "endpoint": "https://overpass-api.de/api/interpreter",
+  "parameters": {
+    "data": "[out:json][timeout:180][date:\"2018-09-27T23:59:59Z\"];node(1);out meta;"
+  },
+  "method": "POST",
+  "started_utc": "20261112T075857669996Z",
+  "timeouts_seconds": [
+    30,
+    240
+  ],
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='overpass-api.de', port=443): Max retries exceeded with url: /api/interpreter (Caused by ConnectTimeoutError(<HTTPSConnection(host='overpass-api.de', port=443) at 0x18a6f5a6ff0>, 'Connection to overpass-api.de timed out. (connect timeout=30)'))",
+  "ended_utc": "2026-11-12T07:59:39.765626+00:00"
+}

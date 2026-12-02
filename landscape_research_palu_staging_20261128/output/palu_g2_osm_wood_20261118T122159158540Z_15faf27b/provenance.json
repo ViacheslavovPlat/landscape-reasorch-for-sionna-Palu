@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "key_present": true,
+  "timestamp_utc": "2026-11-18T12:21:59.158540+00:00",
+  "request": {
+    "aoi": [
+      119.84436274092,
+      -0.8981870161094604,
+      119.86053315181486,
+      -0.881909615527664
+    ],
+    "time": "2018-09-27T23:59:59Z",
+    "filter": "(natural=wood or landuse=forest) and geometry:polygon",
+    "clip": false
+  },
+  "http_status": 200,
+  "features": 0,
+  "sha256": "b78d9cf7f865654fdd67dae139d553b70151186b32834834efc12125c06d3491"
+}

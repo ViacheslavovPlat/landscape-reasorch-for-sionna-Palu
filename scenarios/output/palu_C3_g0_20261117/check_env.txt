@@ -1,0 +1,20 @@
+jitc_llvm_init(): LLVM API initialization failed ..
+Python: 3.12.10
+sionna-rt: 2.2.0
+mitsuba: 3.9.1
+drjit: 1.5.0
+numpy: 2.5.4
+osmnx: 2.1.1
+geopandas: 1.2.0
+shapely: 2.2.0
+trimesh: 5.2.0
+pytest: 9.2.0
+Missing packages: none
+GPU: NVIDIA GeForce RTX 4060 Laptop GPU
+Mitsuba backend: cuda_ad_mono_polarized
+Scene objects: 5
+Number of valid paths: 1
+Street-level check: tracing direct and single-reflection paths...
+Street paths: 4; direct: 1; reflected: 3
+Street direct loss: 69.34974335114846 dB; FSPL: 69.349744022 dB; difference: -6.710200466386596e-07 dB
+Provenance: D:\Drone_Sim_Sionna\scenarios\output\stage0_20261117T220813Z_c4ab90be\provenance.json

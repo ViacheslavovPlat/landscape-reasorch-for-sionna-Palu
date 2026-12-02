@@ -1,0 +1,94 @@
+{
+  "status": "PARTIAL: exploratory data comparison, no G2 acceptance",
+  "assumptions": {
+    "building_buffer_m": 10.0,
+    "slope_spacing_m": "degree step approximated with 111320/110574 m per degree; exploratory only",
+    "resampling": "DSM bilinear onto GEDTM grid",
+    "domain": "centre-in-pixel; EPSG:4326 grid retained",
+    "difference": "DSM minus GEDTM",
+    "forest_source": "OSM v2 batch 2018-09-27 + EMSR 31-Forests",
+    "limitations": "OSM wood absent does not establish absence of trees; unknown EMSR excluded; no local vegetation ground truth",
+    "building_source": "complete G1 footprints; wrapper replaces original clipped batch loader"
+  },
+  "counts": {
+    "scene_pixels": 4224,
+    "C3_pixels": 1296,
+    "wood_osm_objects": 0,
+    "building_buffer_pixels": 2451,
+    "forest_pixels": 0,
+    "agricultural_pixels": 1225,
+    "grassland_pixels": 10,
+    "wetland_pixels": 0,
+    "unknown_pixels": 1225,
+    "open_candidates": 645,
+    "open_valid": 645,
+    "open_invalid": 0
+  },
+  "overall": {
+    "n": 645,
+    "median_signed_m": 0.547984313964843,
+    "iqr_m": 0.9685579299926754,
+    "p10_signed_m": -0.25053550720214834,
+    "p90_signed_m": 1.5015192794799803,
+    "median_abs_m": 0.6159679412841799,
+    "p90_abs_m": 1.5052198982238767
+  },
+  "slopes": {
+    "0-5": {
+      "n": 638,
+      "median_signed_m": 0.5526972770690914,
+      "iqr_m": 0.9648195505142212,
+      "p10_signed_m": -0.23362362861633332,
+      "p90_signed_m": 1.5001660728454589,
+      "median_abs_m": 0.6147179126739495,
+      "p90_abs_m": 1.5047930049896237
+    },
+    "5-15": {
+      "n": 7,
+      "median_signed_m": -0.6505258560180671,
+      "iqr_m": 1.1126442551612856,
+      "p10_signed_m": -1.0147843122482305,
+      "p90_signed_m": 1.6795098495483405,
+      "median_abs_m": 0.782662582397462,
+      "p90_abs_m": 2.034117393493654
+    },
+    ">15": {
+      "n": 0
+    }
+  },
+  "other_strata": {
+    "forest": {
+      "n": 0
+    },
+    "agricultural": {
+      "n": 951,
+      "median_signed_m": 0.5386354446411126,
+      "iqr_m": 0.8522015094757094,
+      "p10_signed_m": -0.2730314254760744,
+      "p90_signed_m": 1.446455860137939,
+      "median_abs_m": 0.6100907325744629,
+      "p90_abs_m": 1.4625072479248047
+    },
+    "grassland": {
+      "n": 10,
+      "median_signed_m": 1.1528325080871578,
+      "iqr_m": 0.30536928176879874,
+      "p10_signed_m": 0.9630521583557128,
+      "p90_signed_m": 1.4803474044799798,
+      "median_abs_m": 1.1528325080871578,
+      "p90_abs_m": 1.4803474044799798
+    },
+    "wetland": {
+      "n": 0
+    },
+    "unknown": {
+      "n": 951,
+      "median_signed_m": 0.5386354446411126,
+      "iqr_m": 0.8522015094757094,
+      "p10_signed_m": -0.2730314254760744,
+      "p90_signed_m": 1.446455860137939,
+      "median_abs_m": 0.6100907325744629,
+      "p90_abs_m": 1.4625072479248047
+    }
+  }
+}

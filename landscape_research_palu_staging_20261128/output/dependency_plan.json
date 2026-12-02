@@ -1,0 +1,88 @@
+{
+  "install_plan": [
+    {
+      "name": "osmnx",
+      "before": null,
+      "after": "2.1.1"
+    },
+    {
+      "name": "geopandas",
+      "before": null,
+      "after": "1.2.0"
+    },
+    {
+      "name": "shapely",
+      "before": null,
+      "after": "2.2.0"
+    },
+    {
+      "name": "trimesh",
+      "before": null,
+      "after": "5.2.0"
+    },
+    {
+      "name": "networkx",
+      "before": null,
+      "after": "3.7"
+    },
+    {
+      "name": "pandas",
+      "before": null,
+      "after": "3.1.1"
+    },
+    {
+      "name": "pyogrio",
+      "before": null,
+      "after": "0.13.0"
+    },
+    {
+      "name": "pyproj",
+      "before": null,
+      "after": "3.8.0"
+    }
+  ],
+  "existing_version_changes": [],
+  "radio_dependency_versions_before": {
+    "asttokens": "3.0.2",
+    "colorama": "0.4.6",
+    "comm": "0.2.3",
+    "contourpy": "1.4.0",
+    "cycler": "0.12.1",
+    "drjit": "1.5.0",
+    "executing": "2.3.0",
+    "fonttools": "4.68.0",
+    "importlib-resources": "7.1.0",
+    "ipydatawidgets": "4.3.5",
+    "ipython": "9.18.0",
+    "ipython-pygments-lexers": "1.1.1",
+    "ipywidgets": "8.1.9",
+    "jedi": "0.20.1",
+    "jupyterlab-widgets": "3.0.17",
+    "kiwisolver": "1.5.1",
+    "matplotlib": "3.11.2",
+    "matplotlib-inline": "0.2.2",
+    "mitsuba": "3.9.1",
+    "numpy": "2.5.4",
+    "packaging": "26.3",
+    "parso": "0.8.7",
+    "pillow": "13.0.0",
+    "prompt-toolkit": "3.0.53",
+    "psutil": "7.2.2",
+    "pure-eval": "0.2.4",
+    "pygments": "2.21.0",
+    "pyparsing": "3.3.3",
+    "python-dateutil": "3.0.0",
+    "pythreejs": "2.4.2",
+    "scipy": "1.18.1",
+    "sionna-rt": "2.2.0",
+    "six": "1.17.0",
+    "stack-data": "0.6.3",
+    "traitlets": "5.16.1",
+    "traittypes": "0.2.3",
+    "typing-extensions": "4.16.0",
+    "tzdata": "2026.6",
+    "wcwidth": "0.9.4",
+    "widgetsnbextension": "4.0.16"
+  },
+  "radio_dependency_changes": []
+}

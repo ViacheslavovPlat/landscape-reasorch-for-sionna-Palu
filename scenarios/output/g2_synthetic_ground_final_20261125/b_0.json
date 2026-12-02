@@ -1,0 +1,38 @@
+[
+  {
+    "mode": "b",
+    "delta_m": 0,
+    "receiver": "drone32",
+    "AGL_m": 32,
+    "samples_per_src": 100000,
+    "path_gain_db": -86.83848949627448,
+    "LoS": true,
+    "paths": 2,
+    "direct_gain_db": -87.11748464236932,
+    "FSPL_gain_db": -87.11748204628958
+  },
+  {
+    "mode": "b",
+    "delta_m": 0,
+    "receiver": "user_near",
+    "AGL_m": 1.5,
+    "samples_per_src": 100000,
+    "path_gain_db": -86.16929082913826,
+    "LoS": true,
+    "paths": 2,
+    "direct_gain_db": -86.84174524818665,
+    "FSPL_gain_db": -86.8417428022024
+  },
+  {
+    "mode": "b",
+    "delta_m": 0,
+    "receiver": "user_far",
+    "AGL_m": 1.5,
+    "samples_per_src": 100000,
+    "path_gain_db": -87.97816896721403,
+    "LoS": true,
+    "paths": 2,
+    "direct_gain_db": -88.3877324214462,
+    "FSPL_gain_db": -88.38772932365757
+  }
+]

@@ -1,0 +1,407 @@
+[
+  {
+    "path": "scenarios/output/palu_C3_G2_20261117/audit.json",
+    "bytes": 766,
+    "sha256": "1dfeeaa23a9ff793d5abaccc162ffc4d3bdfa4b492dd199be60d6ee106e045c4",
+    "notice_tokens_found": []
+  },
+  {
+    "path": "scenarios/output/palu_C3_G2_20261117/dsm_overview.png",
+    "bytes": 57694,
+    "sha256": "7b4a6ac3a1c0b8dc4754fe24fce4c07014f0c30aa18a326050a56c3a7b9e5409"
+  },
+  {
+    "path": "scenarios/output/palu_C3_G2_20261117/ISSUES.md",
+    "bytes": 2556,
+    "sha256": "9f6bea75e88544a88efa89067570b371cf87c8bb1dadb55784f8c620b7c8075f",
+    "notice_tokens_found": [
+      "license"
+    ]
+  },
+  {
+    "path": "scenarios/output/palu_C3_G2_20261117/REPORT.md",
+    "bytes": 983,
+    "sha256": "49df413aea7cf5981f178d0edb32b49d1194ad9aba36e53c9fe6be00529d672f",
+    "notice_tokens_found": [
+      "license"
+    ]
+  },
+  {
+    "path": "scenarios/output/palu_C3_G2_20261117/source_dsm.tif",
+    "bytes": 13911654,
+    "sha256": "c245f6da74b57e63335baeacb27748c1ff73d7d8aad9d0800a67047fd44055d1",
+    "tags": {
+      "null": {
+        "AREA_OR_POINT": "Point"
+      },
+      "IMAGE_STRUCTURE": {
+        "LAYOUT": "COG",
+        "COMPRESSION": "DEFLATE",
+        "INTERLEAVE": "BAND",
+        "PREDICTOR": "3"
+      },
+      "DERIVED_SUBDATASETS": {
+        "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:D:\\Drone_Sim_Sionna\\scenarios\\output\\palu_C3_G2_20261117\\source_dsm.tif",
+        "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from D:\\Drone_Sim_Sionna\\scenarios\\output\\palu_C3_G2_20261117\\source_dsm.tif"
+      }
+    },
+    "band_tags": {},
+    "descriptions": [
+      null
+    ],
+    "scales": [
+      1.0
+    ]
+  },
+  {
+    "path": "scenarios/output/palu_C3_G2_20261117/sources.json",
+    "bytes": 689,
+    "sha256": "8d5794f4c1a986c8da7d69410c3a15c177dbb8bb31d2e21d725963406482b9e9",
+    "notice_tokens_found": [
+      "license"
+    ]
+  },
+  {
+    "path": "scenarios/output/palu_terrain_sources_20261117/AUDIT_G2_20261118.md",
+    "bytes": 2517,
+    "sha256": "fbe039186e32c1938aeb9d0bc2cb110c8a43995e37acfbe42797e663a3257937",
+    "notice_tokens_found": []
+  },
+  {
+    "path": "scenarios/output/palu_terrain_sources_20261117/audit_initial_20261118.json",
+    "bytes": 443,
+    "sha256": "b8edb2fa30f52b6f8d553b304f023e0d2aae7bcd73dcd58619b43b54406d0bb8",
+    "notice_tokens_found": []
+  },
+  {
+    "path": "scenarios/output/palu_terrain_sources_20261117/decisions_before_g2_20261118.json",
+    "bytes": 850,
+    "sha256": "ba3e5ea893e0cee650b2d27d0e0e7d935b2ed9cb02e891d04f50e3cda422abc7",
+    "notice_tokens_found": []
+  },
+  {
+    "path": "scenarios/output/palu_terrain_sources_20261117/gedtm30_window.tif",
+    "bytes": 29078,
+    "sha256": "5f5f4b506f2c728eadf3df1782b0968c25ba89e45c424f5fcba6e622a06dfab6",
+    "tags": {
+      "null": {
+        "AREA_OR_POINT": "Area"
+      },
+      "IMAGE_STRUCTURE": {
+        "COMPRESSION": "DEFLATE",
+        "INTERLEAVE": "BAND"
+      },
+      "DERIVED_SUBDATASETS": {
+        "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:D:\\Drone_Sim_Sionna\\scenarios\\output\\palu_terrain_sources_20261117\\gedtm30_window.tif",
+        "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from D:\\Drone_Sim_Sionna\\scenarios\\output\\palu_terrain_sources_20261117\\gedtm30_window.tif"
+      }
+    },
+    "band_tags": {},
+    "descriptions": [
+      null
+    ],
+    "scales": [
+      0.1
+    ]
+  },
+  {
+    "path": "scenarios/output/palu_terrain_sources_20261117/ISSUES.md",
+    "bytes": 1358,
+    "sha256": "cd761b03508b4d47b6d330b74bf6a7982afe73fe68848daddf8582575608784f",
+    "notice_tokens_found": []
+  },
+  {
+    "path": "scenarios/output/palu_terrain_sources_20261117/layer_metadata_20261118.json",
+    "bytes": 2415,
+    "sha256": "46ea8c9751a55b480976669a4a85aa1d24f4d48c79e1d3ca2d3286653f4fb4ce",
+    "notice_tokens_found": []
+  },
+  {
+    "path": "scenarios/output/palu_terrain_sources_20261117/mask_window.tif",
+    "bytes": 1976,
+    "sha256": "858aac9391bb7b371836f300960ad4b268eaf7145c9343ec75b62620c99b043f",
+    "tags": {
+      "null": {
+        "AREA_OR_POINT": "Area"
+      },
+      "IMAGE_STRUCTURE": {
+        "COMPRESSION": "DEFLATE",
+        "INTERLEAVE": "BAND"
+      },
+      "DERIVED_SUBDATASETS": {
+        "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:D:\\Drone_Sim_Sionna\\scenarios\\output\\palu_terrain_sources_20261117\\mask_window.tif",
+        "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from D:\\Drone_Sim_Sionna\\scenarios\\output\\palu_terrain_sources_20261117\\mask_window.tif"
+      }
+    },
+    "band_tags": {},
+    "descriptions": [
+      null
+    ],
+    "scales": [
+      1.0
+    ]
+  },
+  {
+    "path": "scenarios/output/palu_terrain_sources_20261117/provenance.json",
+    "bytes": 1235,
+    "sha256": "4010ed289757614318cf87a83a9b8dd3c35d7ee3a29d32db6f13a0c6d4b10b93",
+    "notice_tokens_found": [
+      "license"
+    ]
+  },
+  {
+    "path": "scenarios/output/palu_terrain_sources_20261117/provenance_before_audit_20261118.json",
+    "bytes": 940,
+    "sha256": "5417a01a50ca0569e44af5f8ec1e7f2fd78044d1969a04a00395177dad1f858f",
+    "notice_tokens_found": []
+  },
+  {
+    "path": "scenarios/output/palu_terrain_sources_20261117/sigma_stats_20261118.json",
+    "bytes": 461,
+    "sha256": "1127a77ebf9f886ba9b5311be1af69aa85364e8af10ce413090bb9b83b61ab46",
+    "notice_tokens_found": []
+  },
+  {
+    "path": "scenarios/output/palu_terrain_sources_20261117/std_window.tif",
+    "bytes": 24345,
+    "sha256": "07ce73cec18a0fe785cc57c09629f8cf60f0841a41145a5092cee539ea5d7300",
+    "tags": {
+      "null": {
+        "AREA_OR_POINT": "Area"
+      },
+      "IMAGE_STRUCTURE": {
+        "COMPRESSION": "DEFLATE",
+        "INTERLEAVE": "BAND"
+      },
+      "DERIVED_SUBDATASETS": {
+        "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:D:\\Drone_Sim_Sionna\\scenarios\\output\\palu_terrain_sources_20261117\\std_window.tif",
+        "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from D:\\Drone_Sim_Sionna\\scenarios\\output\\palu_terrain_sources_20261117\\std_window.tif"
+      }
+    },
+    "band_tags": {},
+    "descriptions": [
+      null
+    ],
+    "scales": [
+      0.01
+    ]
+  },
+  {
+    "path": "scenarios/output/palu_g2_profiles_20261118/profiles.json",
+    "bytes": 5397,
+    "sha256": "82d3e6ddba2e884c461eb7744da8595e8010cc6a2e98ff5eec73780297684630",
+    "notice_tokens_found": []
+  },
+  {
+    "path": "scenarios/output/palu_g2_profiles_20261118/profiles.png",
+    "bytes": 181505,
+    "sha256": "c1e97148d55c73515e97ebb5f85bc3f18432913c29c05d9767a6ae4e89a957e6"
+  },
+  {
+    "path": "scenarios/output/palu_g2_profiles_20261118/REPORT.md",
+    "bytes": 1602,
+    "sha256": "a9ea45f1557ac52defe665277da8cf8f2bfc2947d903835d0f69e30fee67bc22",
+    "notice_tokens_found": []
+  },
+  {
+    "path": "scenarios/output/palu_g2_water_20261118/assumptions_before.json",
+    "bytes": 22985,
+    "sha256": "14c01133c761c64b781c65f1615707a959e22d5d1d9807eb014c231b060903c0",
+    "notice_tokens_found": []
+  },
+  {
+    "path": "scenarios/output/palu_g2_water_20261118/disagree_pixels.json",
+    "bytes": 87219,
+    "sha256": "568f1b9071bf4b7ac3bf93bf80ffddb470252f5dfa138f530db7f9e8e091f696",
+    "notice_tokens_found": []
+  },
+  {
+    "path": "scenarios/output/palu_g2_water_20261118/emrs_landuse_inventory.json",
+    "bytes": 7301,
+    "sha256": "2596a1e3bc133de22ab55b64385ac6f085650170ec91e464150cf2466b2b394b",
+    "notice_tokens_found": []
+  },
+  {
+    "path": "scenarios/output/palu_g2_water_20261118/missing_land_pixels.json",
+    "bytes": 13725,
+    "sha256": "19a99873af1b9a37422b1456181e115843038183d5b38f3a6d80cecba0688cfe",
+    "notice_tokens_found": []
+  },
+  {
+    "path": "scenarios/output/palu_g2_water_20261118/missing_sigma_pixels.json",
+    "bytes": 270166,
+    "sha256": "e8c6f9c454c966ee93c9d6d5549394793272df3b8e1fcfce6209e373c3937437",
+    "notice_tokens_found": []
+  },
+  {
+    "path": "scenarios/output/palu_g2_water_20261118/REPORT.md",
+    "bytes": 2998,
+    "sha256": "2e776f86e608a7923680675b554264383da0167c794b50bc2907f8601a635bc2",
+    "notice_tokens_found": []
+  },
+  {
+    "path": "scenarios/output/palu_g2_water_20261118/summary.json",
+    "bytes": 2127,
+    "sha256": "36bc553941d68c5bdc6f8159e63d8299b31f1fb888622e9a0369bdf9e711ca0d",
+    "notice_tokens_found": []
+  },
+  {
+    "path": "scenarios/output/palu_g2_ring_coast_20261123/coast_disagreement.png",
+    "bytes": 78980,
+    "sha256": "d823ceb3bd2bf70381a362467b89e682c6b951e5d32bf4ce084852535c49eb1a"
+  },
+  {
+    "path": "scenarios/output/palu_g2_ring_coast_20261123/coast_summary.json",
+    "bytes": 1466,
+    "sha256": "abb8d86ceac9b5ccc6b976430897031f360268269cca2688721023089649f83a",
+    "notice_tokens_found": []
+  },
+  {
+    "path": "scenarios/output/palu_g2_ring_coast_20261123/REPORT.md",
+    "bytes": 2997,
+    "sha256": "9721f872e17cd0c1a358453cb284eb0378e844b1a1e1df56909e70aeb411ca70",
+    "notice_tokens_found": []
+  },
+  {
+    "path": "scenarios/output/palu_g2_ring_coast_20261123/ring_buildings.json",
+    "bytes": 226659,
+    "sha256": "8519476b9848af5dcf7c91ee848af8be2490a8ad21a1d536d63f446692b0755f",
+    "notice_tokens_found": []
+  },
+  {
+    "path": "scenarios/output/palu_g2_ring_coast_20261123/ring_summary.json",
+    "bytes": 1452,
+    "sha256": "22ddb4e977dc72cc22a9d4597507d34a73caf3e895195ae5f5197b57a2866b5b",
+    "notice_tokens_found": []
+  },
+  {
+    "path": "scenarios/output/palu_g2_water_union_20261123/assumptions_before.json",
+    "bytes": 24731,
+    "sha256": "d147f3b28da485125749ed2d6beb3e58272d3c2a3d0410b485caa25542c1cf6e",
+    "notice_tokens_found": []
+  },
+  {
+    "path": "scenarios/output/palu_g2_water_union_20261123/combined_water.png",
+    "bytes": 680982,
+    "sha256": "f09cfab3ebf0eede30c74f98dd170bc85d2d6f7bebe9f85af0d62d3eaf0dfa34"
+  },
+  {
+    "path": "scenarios/output/palu_g2_water_union_20261123/provenance.json",
+    "bytes": 1953,
+    "sha256": "2159280b83553a3f210dc7418a08b4711b99e29a88201ebac5828affc614a464",
+    "notice_tokens_found": [
+      "JRC"
+    ]
+  },
+  {
+    "path": "scenarios/output/palu_g2_water_union_20261123/REPORT.md",
+    "bytes": 4369,
+    "sha256": "27cbe791b685d165b9f19ca8ec955763488bad1a6f2a403bdb1c434d3adcd957",
+    "notice_tokens_found": []
+  },
+  {
+    "path": "scenarios/output/palu_g2_water_union_20261123/river_check.json",
+    "bytes": 605,
+    "sha256": "306a2ef87b6bf5c346971f51e066385d01428d4783ecf3c9c8c06c0ccfbf0fc4",
+    "notice_tokens_found": []
+  },
+  {
+    "path": "scenarios/output/palu_g2_water_union_20261123/water_hypothesis.tif",
+    "bytes": 1349,
+    "sha256": "7623c1b7c9b5873b6f38080ba7f7b17ef4bd7e81528f8f2ab484a419c6a6ce1d",
+    "tags": {
+      "null": {
+        "legend": "0 land hypothesis, 1 coast water, 2 GEDTM added water, 3 unknown, 255 outside",
+        "status": "HYPOTHESIS_NOT_VALIDATED",
+        "AREA_OR_POINT": "Area"
+      },
+      "IMAGE_STRUCTURE": {
+        "COMPRESSION": "DEFLATE",
+        "INTERLEAVE": "BAND"
+      },
+      "DERIVED_SUBDATASETS": {
+        "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:D:\\Drone_Sim_Sionna\\scenarios\\output\\palu_g2_water_union_20261123\\water_hypothesis.tif",
+        "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from D:\\Drone_Sim_Sionna\\scenarios\\output\\palu_g2_water_union_20261123\\water_hypothesis.tif"
+      }
+    },
+    "band_tags": {},
+    "descriptions": [
+      null
+    ],
+    "scales": [
+      1.0
+    ]
+  },
+  {
+    "path": "scenarios/output/palu_g2_stage_A_20261123/jrc_occurrence_window.tif",
+    "bytes": 2917,
+    "sha256": "5077b7731a3c2cfd9abb189a4bd49500034c7abea4d156bb05d8f4ac33c63832",
+    "tags": {
+      "null": {
+        "AREA_OR_POINT": "Area"
+      },
+      "IMAGE_STRUCTURE": {
+        "COMPRESSION": "DEFLATE",
+        "INTERLEAVE": "BAND"
+      },
+      "DERIVED_SUBDATASETS": {
+        "DERIVED_SUBDATASET_1_NAME": "DERIVED_SUBDATASET:LOGAMPLITUDE:D:\\Drone_Sim_Sionna\\scenarios\\output\\palu_g2_stage_A_20261123\\jrc_occurrence_window.tif",
+        "DERIVED_SUBDATASET_1_DESC": "log10 of amplitude of input bands from D:\\Drone_Sim_Sionna\\scenarios\\output\\palu_g2_stage_A_20261123\\jrc_occurrence_window.tif"
+      }
+    },
+    "band_tags": {},
+    "descriptions": [
+      null
+    ],
+    "scales": [
+      1.0
+    ]
+  },
+  {
+    "path": "scenarios/output/palu_g2_stage_A_20261123/jrc_provenance.json",
+    "bytes": 821,
+    "sha256": "f2723847a779917cb896ebd3dfd23ca304ca3dd73b0eefb74f77157923428bf6",
+    "notice_tokens_found": []
+  },
+  {
+    "path": "scenarios/output/palu_g2_stage_A_20261123/REPORT.md",
+    "bytes": 3411,
+    "sha256": "c090a043edccc2127782bc1492f42d800615e048a1001ede29f1ac84b5997678",
+    "notice_tokens_found": [
+      "JRC",
+      "license"
+    ]
+  },
+  {
+    "path": "scenarios/output/palu_g2_stage_A_20261123/water_provenance_before.json",
+    "bytes": 1584,
+    "sha256": "a41600edd44b6a5066e5d8c142e214d566a51898bc707e8ac5b1fd67c6e3fa1e",
+    "notice_tokens_found": []
+  },
+  {
+    "path": "scenarios/output/palu_g2_ring_coast_20261123/coast_disagreements.geojson",
+    "bytes": 94692,
+    "sha256": "97df4ab56fb55dae793c69c95d6d68d1b62b70c2e206fffef54b47e7fc42e6ba",
+    "notice_tokens_found": [],
+    "geojson_keys": [
+      "type",
+      "name",
+      "crs",
+      "features"
+    ],
+    "feature_count": 170
+  },
+  {
+    "path": "scenarios/output/palu_g2_water_union_20261123/water_components.geojson",
+    "bytes": 5147,
+    "sha256": "bf42c15fc6176adb1d412607cb0ff4b71438e3a3da4a31bc33d65d8bd8afbf4e",
+    "notice_tokens_found": [],
+    "geojson_keys": [
+      "type",
+      "name",
+      "crs",
+      "features"
+    ],
+    "feature_count": 6
+  }
+]

@@ -1,0 +1,9 @@
+jitc_llvm_init(): LLVM API initialization failed ..
+Traceback (most recent call last):
+  File "D:\Drone_Sim_Sionna\scenarios\scripts\g2_shadow_test.py", line 19, in <module>
+    for d in [-5,-3,-1,0,1,3,5]:rows+=run(mode,d,11)
+                                      ^^^^^^^^^^^^^^
+  File "D:\Drone_Sim_Sionna\scenarios\scripts\g2_shadow_test.py", line 14, in run
+    a=(ar[i]+1j*ai[i]).reshape(-1);valid=v[i].reshape(-1);ints=it[:,i].reshape(it.shape[0],-1);direct=np.all(ints==0,axis=0)&valid;c=(br[i]+1j*bi[i]).reshape(-1);gain=db(np.sum(abs(a[valid].astype(np.complex128))**2));coh=db(abs(np.sum(c[valid].astype(np.complex128)))**2);dist=np.linalg.norm(np.array(pos[i])-np.array([-30,0,9+delta]));fspl=-20*np.log10(4*np.pi*dist*freq/299792458);row={'mode':mode,'delta_m':delta,'seed':seed,'receiver':label,'frequency_hz':freq,'gain_db':gain,'coherent_gain_db':coh,'coherent_minus_incoherent_db':None if gain is None or coh is None else coh-gain,'LoS':bool(direct.any()),'path_count':int(valid.sum()),'direct_gain_db':db(np.sum(abs(a[direct].astype(np.complex128))**2)),'FSPL_gain_db':float(fspl),'interaction_codes':sorted(set(map(int,ints[:,valid].ravel())))};rows.append(row)
+                                                                                                                                      ~~^^^
+IndexError: index 1 is out of bounds for axis 0 with size 1

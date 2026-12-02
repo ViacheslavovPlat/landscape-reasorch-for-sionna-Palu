@@ -1,0 +1,160 @@
+{
+  "run_date": "2026-11-03",
+  "notebook": "D:\\Drone_Sim_Sionna\\learning skills\\sionna_rt\\e01\\e01.ipynb",
+  "method": "fresh sequential execution of existing code excluding preview; additional high-TX solve with same settings as low-TX solve",
+  "versions": {
+    "python": "3.12.10",
+    "numpy": "2.5.4",
+    "sionna-rt": "2.2.0",
+    "mitsuba": "3.9.1",
+    "drjit": "1.5.0",
+    "matplotlib": "3.11.2"
+  },
+  "tx_positions_m": [
+    [
+      -20,
+      0,
+      2
+    ],
+    [
+      -20,
+      0,
+      26
+    ]
+  ],
+  "rx_positions_m": [
+    [
+      20,
+      0,
+      2
+    ],
+    [
+      -20,
+      40,
+      2
+    ]
+  ],
+  "receiver_names": [
+    "Receiver-A",
+    "Receiver-B"
+  ],
+  "frequency_hz": 3500000000.0,
+  "antennas": {
+    "num_rows": 1,
+    "num_cols": 1,
+    "pattern": "iso",
+    "polarization": "V",
+    "polarization_model": "tr38901_2",
+    "orientation_rad": [
+      0,
+      0,
+      0
+    ]
+  },
+  "geometry": {
+    "building_bounds_m": [
+      [
+        -5,
+        -5,
+        0
+      ],
+      [
+        5,
+        5,
+        10
+      ]
+    ],
+    "building_surfaces": "four walls and roof; bottom omitted",
+    "building_material": "brick",
+    "building_material_thickness_m": 0.3,
+    "floor_bounds_m": [
+      [
+        -30,
+        -30,
+        0
+      ],
+      [
+        30,
+        50,
+        0
+      ]
+    ],
+    "floor_material": "brick",
+    "floor_material_thickness_m": 0.5
+  },
+  "solver": {
+    "max_depth": 2,
+    "los": true,
+    "refraction": true,
+    "specular_reflection": false,
+    "diffuse_reflection": false,
+    "diffraction": false,
+    "edge_diffraction": false,
+    "synthetic_array": true,
+    "seed": 42,
+    "deterministic": true
+  },
+  "valid": [
+    [
+      true,
+      true
+    ],
+    [
+      true,
+      true
+    ]
+  ],
+  "delay_ns": [
+    [
+      133.42562866210938,
+      133.42562866210938
+    ],
+    [
+      155.5996856689453,
+      155.5996856689453
+    ]
+  ],
+  "gain_linear": [
+    [
+      6.986626832627962e-10,
+      2.9037925841635115e-08
+    ],
+    [
+      2.1351407752945306e-08,
+      2.1351407752945306e-08
+    ]
+  ],
+  "loss_db": [
+    [
+      91.55731964111328,
+      75.37034606933594
+    ],
+    [
+      76.70573425292969,
+      76.70573425292969
+    ]
+  ],
+  "path_count_per_rx": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "checks": {
+    "saved_low_values_rtol": 1e-05,
+    "high_common_vs_high_los_only_gain_rtol": 1e-05,
+    "analytic_delay_rtol": 1e-05,
+    "analytic_delay_atol_ns": 0.001,
+    "status": "passed; engineering diagnostics, not independent validation by 02"
+  },
+  "limitations": [
+    "demonstration geometry, not measured building",
+    "single valid path per receiver in these cases",
+    "normalized power transfer, no absolute received power or network availability",
+    "generic masks and refactoring deferred by user"
+  ]
+}

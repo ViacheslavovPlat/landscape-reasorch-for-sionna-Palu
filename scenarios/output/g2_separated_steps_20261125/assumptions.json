@@ -1,0 +1,17 @@
+{
+  "status": "PROPOSED SYNTHETIC GEOMETRY ONLY",
+  "step_offset_from_wall_m": 2,
+  "building_base_fixed_z_m": 0,
+  "central_terrace_z_m": 0,
+  "external_ground_z": "delta",
+  "why": "retain differential ground error under building, isolate step from walls; moving base with all outside ground would revert to common translation",
+  "mesh_tolerance_m": 1e-08,
+  "overlap_area_tolerance_m2": 1e-08,
+  "original_side_m": 400,
+  "prepared_sides_m": [
+    800,
+    1600
+  ],
+  "no_radio_acceptance_threshold": null,
+  "boundary_caveat": "finite exterior edges still exist. Enlargement alone does not prove removal of boundary artifacts. RT comparison awaits heights."
+}

@@ -1,0 +1,100 @@
+{
+  "stage": 0,
+  "status": "ПРЕДПОЛОЖЕНИЕ: диагностический опыт, не параметры Палу",
+  "coordinate_system": "Локальные координаты встроенной сцены, метры, Z вверх; географическая привязка отсутствует",
+  "frequency_hz": 3500000000,
+  "tx_position_m": [
+    0,
+    0,
+    60
+  ],
+  "rx_position_m": [
+    0,
+    10,
+    60
+  ],
+  "position_rationale": "ПРЕДПОЛОЖЕНИЕ: высота 60 м выбрана выше всей сцены. Измеренная через scene.mi_scene.bbox() верхняя граница Z = 50.9438 м. Первая попытка на Z=10 м дала ноль допустимых прямых путей; причина отсутствия пути отдельно не исследована.",
+  "orientation_rad": [
+    0,
+    0,
+    0
+  ],
+  "tx_power_dbm": 0,
+  "array": {
+    "num_rows": 1,
+    "num_cols": 1,
+    "vertical_spacing": 0.5,
+    "horizontal_spacing": 0.5,
+    "pattern": "iso",
+    "polarization": "V",
+    "polarization_model": "tr38901_2"
+  },
+  "array_spacing_note": "Интервалы API заданы в длинах волн; при одной антенне не влияют на её размещение. Координаты геометрии — метры.",
+  "solver": {
+    "max_depth": 0,
+    "max_num_paths_per_src": 1000,
+    "samples_per_src": 1000,
+    "synthetic_array": true,
+    "los": true,
+    "specular_reflection": false,
+    "diffuse_reflection": false,
+    "refraction": false,
+    "diffraction": false,
+    "edge_diffraction": false,
+    "diffraction_lit_region": false,
+    "seed": 42
+  },
+  "deterministic": true,
+  "street_check": {
+    "status": "ПРЕДПОЛОЖЕНИЕ: диагностический уличный линк, не Палу",
+    "tx_xy_m": [
+      -20,
+      0
+    ],
+    "rx_xy_m": [
+      0,
+      0
+    ],
+    "antenna_height_above_floor_m": 1.5,
+    "floor_shape_id": "mesh-floor",
+    "position_source": "XY выбраны в свободном коридоре y=0 между AABB зданий установленной simple_street_canyon. Z пола измеряется из bbox mesh-floor при каждом запуске. Коридор и планарность пола проверяются программно.",
+    "max_depth": 1,
+    "samples_per_src": 100000,
+    "max_num_paths_per_src": 10000,
+    "fspl_tolerance_db": 0.01,
+    "tolerance_note": "Инженерный диагностический допуск, не согласованная независимая физическая приёмка. Сравнивается исключительно прямой путь при iso/V и одинаковой высоте антенн.",
+    "speed_of_light_m_s": 299792458,
+    "speed_of_light_source": "Точное значение скорости света в вакууме в СИ; сверяется с scipy.constants.speed_of_light, используемой установленной Sionna RT в Scene.wavelength",
+    "formula": "FSPL_dB = 20*log10(4*pi*d_m*f_hz/c_m_s); L_direct_dB = -10*log10(Re(a)^2+Im(a)^2); delta_dB = L_direct_dB - FSPL_dB"
+  },
+  "rationale": "Одна антенна на каждом конце и только прямой путь позволяют проверить запуск без исследования многолучевого распространения. Частота и мощность не описывают реальную сеть. Геометрия и материалы взяты без изменений из установленной Sionna RT.",
+  "osm_fetch": {
+    "analysis_side_m_default": {
+      "value": 500,
+      "source": "User stage 1 request: 500 x 500 m"
+    },
+    "geometry_buffer_m_default": {
+      "value": 0,
+      "source": "User debug configuration A=500, B=0"
+    },
+    "centre_lat_lon": "REQUIRED FROM USER; no coordinates assumed",
+    "osm_snapshot": "REQUIRED: explicit timestamp or explicit current-data debugging choice",
+    "download_side_m": "Default equals analysis+2*buffer; larger extent only by explicit CLI argument",
+    "projection": "Calculated UTM zone and hemisphere; planar grid metres; no vertical datum or heights created",
+    "height_handling": "No defaults, inference, or conversion of levels to metres in stage 1",
+    "area_distribution": "Full footprint areas, not boundary-clipped building areas; up to 10 equal-width histogram bins is an engineering display choice",
+    "empty_ground": "Fraction not covered by footprint union; not a measurement of missing OSM data",
+    "request_timeout_s": {
+      "value": 180,
+      "status": "Engineering network setting; installed OSMnx default"
+    },
+    "map_render": {
+      "figure_inches": [
+        8,
+        8
+      ],
+      "dpi": 160,
+      "status": "Engineering display settings, not geometry"
+    }
+  }
+}

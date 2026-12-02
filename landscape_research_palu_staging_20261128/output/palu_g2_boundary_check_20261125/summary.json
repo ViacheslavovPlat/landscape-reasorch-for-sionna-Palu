@@ -1,0 +1,23 @@
+{
+  "status": "PARTIAL; mask audit only; no validation of terrain",
+  "full_count": 645,
+  "clipped_count": 646,
+  "different_pixels": 1,
+  "pixels": [
+    {
+      "row": 58,
+      "col": 57,
+      "lon": 119.8443749999957,
+      "lat": -0.884624999998768,
+      "utm_x_m": 816601.1365551243,
+      "utm_y_m": 9902100.874566823,
+      "full_buffer": true,
+      "clipped_buffer": false,
+      "distance_full_geometry_m": 7.60084249221704,
+      "distance_clipped_geometry_m": 10.557501740690434,
+      "distance_scene_boundary_m": 1.1365551243070513
+    }
+  ],
+  "rule": "center in 10m buffer; rasterize all_touched=False",
+  "note": "Using same masks and domain for both calculations; available excludes all EMSR natural land use polygons"
+}

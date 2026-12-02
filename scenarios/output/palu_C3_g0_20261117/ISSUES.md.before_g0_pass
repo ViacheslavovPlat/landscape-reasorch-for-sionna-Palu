@@ -1,0 +1,9 @@
+# G0 — не пройден
+
+OHSOME_API_KEY отсутствует в окружении процесса агента: False. Переменная пользовательского PowerShell не наследуется агентом. Ключ не сохранялся и не выводился. Согласно требованию G0 остановка до G1; health/metadata и pytest не выполнены.
+
+rasterio отсутствует. pip dry-run: rasterio 1.5.2, affine 3.0.1, click 8.5.1; numpy 2.5.4 уже удовлетворяет; других изменений не заявлено. Установка не выполнялась, необходимо согласие пользователя. env_before.txt — pip freeze.
+
+Сохранённый снимок OSM на 2018-09-27: горизонтальная проекция центра TX (817500,9901500) не пересекает контуры (0 объектов). Это не проверка земной поверхности, высоты или отсутствия других препятствий.
+
+2026-11-17: rasterio 1.5.2, affine 3.0.1, click 8.5.1 installed after user approval; freeze diff only these three. Scene-loading pytest 1 passed; check_env: 4 street paths, 3 reflected, FSPL delta -6.710200466386596e-7 dB. requirements pinned; copy saved. G0 remains FAIL because key absent in agent process; complete current pytest suite and health/metadata pending. G1–G8 not started.

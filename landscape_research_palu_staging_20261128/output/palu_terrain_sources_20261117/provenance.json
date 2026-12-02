@@ -1,0 +1,34 @@
+{
+  "created_utc": "2026-11-17T22:30:21.717673+00:00",
+  "source": "https://s3.opengeohub.org/global/edtm/gedtm_rf_m_30m_s_20060101_20151231_go_epsg.4326.3855_v20250611.tif",
+  "source_file_length_bytes": 333361957920,
+  "method": "GDAL HTTP range reads; local derived GeoTIFF window, not the complete original global raster",
+  "source_bbox": [
+    -180.00125,
+    -65.00125,
+    180.00125,
+    85.00125
+  ],
+  "window_bbox": [
+    119.83,
+    -0.91,
+    119.87,
+    -0.87
+  ],
+  "window_sha256": "5f5f4b506f2c728eadf3df1782b0968c25ba89e45c424f5fcba6e622a06dfab6",
+  "window_pixels": [
+    160,
+    160
+  ],
+  "valid_pixels": 25600,
+  "scale": 0.1,
+  "offset": 0.0,
+  "horizontal_crs": "EPSG:4326",
+  "vertical_reference_documented": "EPSG:3855 EGM2008 height; downloaded TIFF only advertises EPSG:4326",
+  "other_datasets_downloaded": false,
+  "comparison": "not performed; RBI and DEMNAS files unavailable",
+  "dataset_version": "v1.1, associated with Zenodo record and source by filenames; not established from GeoTIFF version metadata",
+  "license_url": "https://zenodo.org/records/15689805",
+  "v1_1_warning": "Use for testing purposes only",
+  "audit_utc": "2026-11-18T10:35:50.668268+00:00"
+}

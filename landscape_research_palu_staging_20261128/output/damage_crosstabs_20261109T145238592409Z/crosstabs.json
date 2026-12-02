@@ -1,0 +1,329 @@
+{
+  "created_at_utc": "2026-11-09T14:52:38.592409+00:00",
+  "total_records": 122497,
+  "tables": {
+    "dmg_src_id": {
+      "columns": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "997"
+      ],
+      "rows": [
+        {
+          "damage_gra": "Damaged",
+          "counts": [
+            0,
+            11,
+            4790,
+            319,
+            3
+          ]
+        },
+        {
+          "damage_gra": "Destroyed",
+          "counts": [
+            0,
+            11,
+            3437,
+            1893,
+            11
+          ]
+        },
+        {
+          "damage_gra": "None",
+          "counts": [
+            10,
+            0,
+            0,
+            265,
+            105267
+          ]
+        },
+        {
+          "damage_gra": "Possibly damaged",
+          "counts": [
+            0,
+            35,
+            5525,
+            832,
+            88
+          ]
+        }
+      ]
+    },
+    "or_src_id": {
+      "columns": [
+        "1",
+        "2",
+        "3",
+        "6",
+        "994",
+        "997"
+      ],
+      "rows": [
+        {
+          "damage_gra": "Damaged",
+          "counts": [
+            335,
+            10,
+            47,
+            0,
+            4469,
+            262
+          ]
+        },
+        {
+          "damage_gra": "Destroyed",
+          "counts": [
+            766,
+            30,
+            4,
+            0,
+            2829,
+            1723
+          ]
+        },
+        {
+          "damage_gra": "None",
+          "counts": [
+            10,
+            0,
+            0,
+            0,
+            89138,
+            16394
+          ]
+        },
+        {
+          "damage_gra": "Possibly damaged",
+          "counts": [
+            627,
+            26,
+            33,
+            56,
+            4870,
+            868
+          ]
+        }
+      ]
+    },
+    "notation": {
+      "columns": [
+        "Building point",
+        "None"
+      ],
+      "rows": [
+        {
+          "damage_gra": "Damaged",
+          "counts": [
+            986,
+            4137
+          ]
+        },
+        {
+          "damage_gra": "Destroyed",
+          "counts": [
+            3364,
+            1988
+          ]
+        },
+        {
+          "damage_gra": "None",
+          "counts": [
+            67816,
+            37726
+          ]
+        },
+        {
+          "damage_gra": "Possibly damaged",
+          "counts": [
+            3167,
+            3313
+          ]
+        }
+      ]
+    },
+    "det_method": {
+      "columns": [
+        "None",
+        "Not Applicable",
+        "Photo-interpretation"
+      ],
+      "rows": [
+        {
+          "damage_gra": "Damaged",
+          "counts": [
+            4397,
+            226,
+            500
+          ]
+        },
+        {
+          "damage_gra": "Destroyed",
+          "counts": [
+            3813,
+            279,
+            1260
+          ]
+        },
+        {
+          "damage_gra": "None",
+          "counts": [
+            105517,
+            25,
+            0
+          ]
+        },
+        {
+          "damage_gra": "Possibly damaged",
+          "counts": [
+            4727,
+            864,
+            889
+          ]
+        }
+      ]
+    },
+    "dataset": {
+      "columns": [
+        "EMSR317_01LOMBONGA_GRA_v1_built_up_p",
+        "EMSR317_02LENDE_GRA_v1_built_up_p",
+        "EMSR317_03TOMPE_GRA_v1_built_up_p",
+        "EMSR317_04DAMPAL_GRA_v1_built_up_p",
+        "EMSR317_05OTI_GRA_v1_built_up_p",
+        "EMSR317_06PALUWEST_GRA_v1_built_up_p",
+        "EMSR317_07PALU_GRA_v1_built_up_p",
+        "EMSR317_08PALUEAST_GRA_v1_built_up_p",
+        "EMSR317_09DONGGALA_GRA_v1_built_up_p",
+        "EMSR317_10PELABUHAN_GRA_v1_built_up_p",
+        "EMSR317_11PALUEAST_GRA_v1_built_up_p",
+        "EMSR317_12PALUSOUTH_GRA_v1_built_up_p",
+        "EMSR317_13PALUSOUTHEAST_GRA_v1_built_up_p",
+        "EMSR317_14DOLO_GRA_v1_built_up_p",
+        "EMSR317_15DOLOEAST_GRA_v1_built_up_p",
+        "EMSR317_16SOULOWPATUA_GRA_v1_built_up_p",
+        "EMSR317_17SIBAWI_GRA_v1_built_up_p",
+        "EMSR317_18PAKOELI_GRA_v1_built_up_p"
+      ],
+      "rows": [
+        {
+          "damage_gra": "Damaged",
+          "counts": [
+            11,
+            71,
+            121,
+            6,
+            3,
+            243,
+            4145,
+            127,
+            10,
+            10,
+            7,
+            21,
+            122,
+            75,
+            151,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "damage_gra": "Destroyed",
+          "counts": [
+            11,
+            21,
+            73,
+            0,
+            2,
+            374,
+            1991,
+            692,
+            30,
+            1,
+            24,
+            26,
+            1509,
+            3,
+            450,
+            0,
+            144,
+            1
+          ]
+        },
+        {
+          "damage_gra": "None",
+          "counts": [
+            0,
+            0,
+            0,
+            0,
+            1418,
+            533,
+            37726,
+            0,
+            0,
+            0,
+            16482,
+            33033,
+            16350,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "damage_gra": "Possibly damaged",
+          "counts": [
+            35,
+            117,
+            130,
+            3,
+            2,
+            1485,
+            3313,
+            174,
+            26,
+            56,
+            3,
+            10,
+            592,
+            146,
+            325,
+            56,
+            5,
+            2
+          ]
+        }
+      ]
+    }
+  },
+  "summary": {
+    "None_total": 105542,
+    "None_dmg_src_id_not_997": 275,
+    "None_dmg_src_id_997": 105267,
+    "or_src_id_994_total": 101306,
+    "None_not_997_by_dataset": {
+      "EMSR317_13PALUSOUTHEAST_GRA_v1_built_up_p": 265,
+      "EMSR317_07PALU_GRA_v1_built_up_p": 10
+    }
+  },
+  "inputs_sha256": {
+    "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpts1copernicusdamagedbuilding\\sul_affd_bldg_pt_s1_copernicus_damagedBuilding.cpg": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+    "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpts1copernicusdamagedbuilding\\sul_affd_bldg_pt_s1_copernicus_damagedBuilding.dbf": "896da926200107213a90c5e7c5658b8319e592bc49571d3ac64571b2e5d10e64",
+    "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpts1copernicusdamagedbuilding\\sul_affd_bldg_pt_s1_copernicus_damagedBuilding.prj": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+    "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpts1copernicusdamagedbuilding\\sul_affd_bldg_pt_s1_copernicus_damagedBuilding.shp": "be46e35776442dbf20ede28bebb7b39626158a0aad6066998f6913eaaa3041bf",
+    "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpts1copernicusdamagedbuilding\\sul_affd_bldg_pt_s1_copernicus_damagedBuilding.shp.xml": "38e0b9e8b0eacdf42a80a20f180dfefdf43dc3fc0fbed2d755157a6327d771c8",
+    "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpts1copernicusdamagedbuilding\\sul_affd_bldg_pt_s1_copernicus_damagedBuilding.shx": "57d9ec5cdaee6909d4a56843618e455d211994a8b4d0d056dbedfed2280bc4d8"
+  },
+  "versions": {
+    "geopandas": "1.2.0",
+    "pandas": "3.1.1"
+  },
+  "class_mapping_performed": false
+}

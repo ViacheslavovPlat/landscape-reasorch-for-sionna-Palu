@@ -1,0 +1,435 @@
+[
+  {
+    "code": "05",
+    "unique_coordinate_pairs": 7,
+    "hdx_rows_on_duplicated_coordinates": 0,
+    "original_rows_on_duplicated_coordinates": 0,
+    "field_differences": {
+      "obj_type": {
+        "different": 0,
+        "examples": []
+      },
+      "name": {
+        "different": 0,
+        "examples": []
+      },
+      "info": {
+        "different": 7,
+        "examples": [
+          {
+            "hdx": "None",
+            "original": "997-Not Applicable"
+          },
+          {
+            "hdx": "None",
+            "original": "997-Not Applicable"
+          },
+          {
+            "hdx": "None",
+            "original": "997-Not Applicable"
+          }
+        ]
+      },
+      "damage_gra": {
+        "different": 0,
+        "examples": []
+      },
+      "det_method": {
+        "different": 7,
+        "examples": [
+          {
+            "hdx": "None",
+            "original": "Photo-interpretation"
+          },
+          {
+            "hdx": "None",
+            "original": "Photo-interpretation"
+          },
+          {
+            "hdx": "None",
+            "original": "Photo-interpretation"
+          }
+        ]
+      },
+      "notation": {
+        "different": 0,
+        "examples": []
+      },
+      "or_src_id": {
+        "different": 7,
+        "examples": [
+          {
+            "hdx": "3",
+            "original": "994"
+          },
+          {
+            "hdx": "3",
+            "original": "994"
+          },
+          {
+            "hdx": "3",
+            "original": "994"
+          }
+        ]
+      },
+      "dmg_src_id": {
+        "different": 7,
+        "examples": [
+          {
+            "hdx": "997",
+            "original": "3"
+          },
+          {
+            "hdx": "997",
+            "original": "3"
+          },
+          {
+            "hdx": "997",
+            "original": "3"
+          }
+        ]
+      },
+      "cd_value": {
+        "different": 7,
+        "examples": [
+          {
+            "hdx": "None",
+            "original": "Not Applicable"
+          },
+          {
+            "hdx": "None",
+            "original": "Not Applicable"
+          },
+          {
+            "hdx": "None",
+            "original": "Not Applicable"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "code": "06",
+    "unique_coordinate_pairs": 2633,
+    "hdx_rows_on_duplicated_coordinates": 0,
+    "original_rows_on_duplicated_coordinates": 0,
+    "field_differences": {
+      "obj_type": {
+        "different": 0,
+        "examples": []
+      },
+      "name": {
+        "different": 0,
+        "examples": []
+      },
+      "info": {
+        "different": 0,
+        "examples": []
+      },
+      "damage_gra": {
+        "different": 0,
+        "examples": []
+      },
+      "det_method": {
+        "different": 0,
+        "examples": []
+      },
+      "notation": {
+        "different": 0,
+        "examples": []
+      },
+      "or_src_id": {
+        "different": 0,
+        "examples": []
+      },
+      "dmg_src_id": {
+        "different": 0,
+        "examples": []
+      },
+      "cd_value": {
+        "different": 0,
+        "examples": []
+      }
+    }
+  },
+  {
+    "code": "07",
+    "unique_coordinate_pairs": 9456,
+    "hdx_rows_on_duplicated_coordinates": 0,
+    "original_rows_on_duplicated_coordinates": 0,
+    "field_differences": {
+      "obj_type": {
+        "different": 0,
+        "examples": []
+      },
+      "name": {
+        "different": 0,
+        "examples": []
+      },
+      "info": {
+        "different": 0,
+        "examples": []
+      },
+      "damage_gra": {
+        "different": 7,
+        "examples": [
+          {
+            "hdx": "None",
+            "original": "Damaged"
+          },
+          {
+            "hdx": "None",
+            "original": "Destroyed"
+          },
+          {
+            "hdx": "None",
+            "original": "Damaged"
+          }
+        ]
+      },
+      "det_method": {
+        "different": 0,
+        "examples": []
+      },
+      "notation": {
+        "different": 0,
+        "examples": []
+      },
+      "or_src_id": {
+        "different": 0,
+        "examples": []
+      },
+      "dmg_src_id": {
+        "different": 0,
+        "examples": []
+      },
+      "cd_value": {
+        "different": 0,
+        "examples": []
+      }
+    }
+  },
+  {
+    "code": "11",
+    "unique_coordinate_pairs": 16516,
+    "hdx_rows_on_duplicated_coordinates": 0,
+    "original_rows_on_duplicated_coordinates": 0,
+    "field_differences": {
+      "obj_type": {
+        "different": 0,
+        "examples": []
+      },
+      "name": {
+        "different": 0,
+        "examples": []
+      },
+      "info": {
+        "different": 34,
+        "examples": [
+          {
+            "hdx": "None",
+            "original": "997-Not Applicable"
+          },
+          {
+            "hdx": "None",
+            "original": "997-Not Applicable"
+          },
+          {
+            "hdx": "None",
+            "original": "997-Not Applicable"
+          }
+        ]
+      },
+      "damage_gra": {
+        "different": 0,
+        "examples": []
+      },
+      "det_method": {
+        "different": 34,
+        "examples": [
+          {
+            "hdx": "None",
+            "original": "Photo-interpretation"
+          },
+          {
+            "hdx": "None",
+            "original": "Photo-interpretation"
+          },
+          {
+            "hdx": "None",
+            "original": "Photo-interpretation"
+          }
+        ]
+      },
+      "notation": {
+        "different": 0,
+        "examples": []
+      },
+      "or_src_id": {
+        "different": 0,
+        "examples": []
+      },
+      "dmg_src_id": {
+        "different": 15,
+        "examples": [
+          {
+            "hdx": "997",
+            "original": "2"
+          },
+          {
+            "hdx": "997",
+            "original": "2"
+          },
+          {
+            "hdx": "997",
+            "original": "2"
+          }
+        ]
+      },
+      "cd_value": {
+        "different": 16501,
+        "examples": [
+          {
+            "hdx": "None",
+            "original": "Not Applicable"
+          },
+          {
+            "hdx": "None",
+            "original": "Not Applicable"
+          },
+          {
+            "hdx": "None",
+            "original": "Not Applicable"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "code": "12",
+    "unique_coordinate_pairs": 33090,
+    "hdx_rows_on_duplicated_coordinates": 0,
+    "original_rows_on_duplicated_coordinates": 0,
+    "field_differences": {
+      "obj_type": {
+        "different": 0,
+        "examples": []
+      },
+      "name": {
+        "different": 0,
+        "examples": []
+      },
+      "info": {
+        "different": 57,
+        "examples": [
+          {
+            "hdx": "None",
+            "original": "997-Not Applicable"
+          },
+          {
+            "hdx": "None",
+            "original": "997-Not Applicable"
+          },
+          {
+            "hdx": "None",
+            "original": "997-Not Applicable"
+          }
+        ]
+      },
+      "damage_gra": {
+        "different": 0,
+        "examples": []
+      },
+      "det_method": {
+        "different": 57,
+        "examples": [
+          {
+            "hdx": "None",
+            "original": "Photo-interpretation"
+          },
+          {
+            "hdx": "None",
+            "original": "Photo-interpretation"
+          },
+          {
+            "hdx": "None",
+            "original": "Photo-interpretation"
+          }
+        ]
+      },
+      "notation": {
+        "different": 0,
+        "examples": []
+      },
+      "or_src_id": {
+        "different": 0,
+        "examples": []
+      },
+      "dmg_src_id": {
+        "different": 0,
+        "examples": []
+      },
+      "cd_value": {
+        "different": 33090,
+        "examples": [
+          {
+            "hdx": "None",
+            "original": "Not Applicable"
+          },
+          {
+            "hdx": "None",
+            "original": "Not Applicable"
+          },
+          {
+            "hdx": "None",
+            "original": "Not Applicable"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "code": "13",
+    "unique_coordinate_pairs": 18573,
+    "hdx_rows_on_duplicated_coordinates": 0,
+    "original_rows_on_duplicated_coordinates": 0,
+    "field_differences": {
+      "obj_type": {
+        "different": 0,
+        "examples": []
+      },
+      "name": {
+        "different": 0,
+        "examples": []
+      },
+      "info": {
+        "different": 0,
+        "examples": []
+      },
+      "damage_gra": {
+        "different": 0,
+        "examples": []
+      },
+      "det_method": {
+        "different": 0,
+        "examples": []
+      },
+      "notation": {
+        "different": 0,
+        "examples": []
+      },
+      "or_src_id": {
+        "different": 0,
+        "examples": []
+      },
+      "dmg_src_id": {
+        "different": 0,
+        "examples": []
+      },
+      "cd_value": {
+        "different": 0,
+        "examples": []
+      }
+    }
+  }
+]

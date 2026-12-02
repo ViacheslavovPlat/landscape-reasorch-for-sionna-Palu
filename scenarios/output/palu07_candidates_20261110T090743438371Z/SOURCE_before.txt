@@ -1,0 +1,39 @@
+SOURCE.txt: происхождение данных повреждений, Палу 2018
+Заполнил: <ваше имя>
+Дата заполнения: 2026-11-09
+
+=== Файл 1 ===
+Имя файла: <точное имя архива>
+Название набора: Sulawesi Earthquake 2018, Copernicus Building Damage Classification
+Автор / издатель: Copernicus (через Humanitarian Data Exchange, HDX)
+Страница набора: https://data.humdata.org/dataset/a9455df0-e068-4ef9-8464-90a19586a80d
+Прямая ссылка на файл: <ссылка, по которой скачали, или "кнопка Download на странице набора">
+Дата скачивания: 2026-11-09
+Дата обновления данных (со страницы набора): <скопируйте; по каталогу ожидается 19.10.2018>
+Лицензия (скопировать дословно со страницы набора): <...>
+SHA-256: <результат команды ниже>
+Размер файла: <в МБ>
+Изменения после скачивания: нет (архив не распаковывался и не редактировался)
+Оговорки: оценка по спутниковым снимкам после события, в поле не проверена (подтвердите по странице набора)
+
+=== Файл 2 === (повторите блок для каждого файла: контуры зон анализа, гекс-сетка, UNOSAT и т. д.)
+
+=== Проверенные локально сведения инспекции 2026-11-09 ===
+Исходный шаблон выше сохранён; его незаполненные поля не являются фактами.
+
+Архив: C:\Users\platv\Downloads\sulaffdbldgpys1copernicusdamageddestroyedhexgrid.zip
+Размер: 8359 байт
+SHA-256: 644bc75eaebcd4572457988146e5b887b0fa545d25cdfffb1f0ac1e3d7dba6a1
+Распаковано: D:\Drone_Sim_Sionna\scenarios\data\palu\damage\sulaffdbldgpys1copernicusdamageddestroyedhexgrid
+
+Архив: C:\Users\platv\Downloads\sulaffdbldgpts1copernicusdamagedbuilding.zip
+Размер: 2377766 байт
+SHA-256: 5c7af0731effba92542772250e87b18a745437aaf76869850db74eaf876d09a9
+Распаковано: D:\Drone_Sim_Sionna\scenarios\data\palu\damage\sulaffdbldgpts1copernicusdamagedbuilding
+
+Архивы в Downloads не изменены. Распакованные компоненты побайтово сверены с архивами.
+Фактический URL скачивания, лицензия и дата обновления каталога не установлены этой локальной инспекцией.
+Отдельный слой зон анализа в двух архивах отсутствует.
+
+
+PALU 07 source policy 2026-11-10: primary original v3; HDX v1 cross-check only and separate or_src_id=994 OSM test pool. No version merging. Original 9457 versus HDX 47175 records; 1 original point without exact coordinate match, 7 coordinate pairs with different damage_gra. image_footprint code 3 absent from v3 SOURCE; unresolved. User removed None-presence filter. Candidate ranking is a review proposal, not final site selection.

@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<scene version="2.1.0"><bsdf type="itu-radio-material" id="preview_material"><string name="type" value="concrete" /><float name="thickness" value="0.1" /></bsdf><shape type="ply" id="mesh-preview_buildings"><string name="filename" value="buildings.ply" /><boolean name="face_normals" value="true" /><ref id="preview_material" name="bsdf" /></shape></scene>

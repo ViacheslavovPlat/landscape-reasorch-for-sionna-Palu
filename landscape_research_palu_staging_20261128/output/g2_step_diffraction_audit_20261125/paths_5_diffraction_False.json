@@ -1,0 +1,98 @@
+[
+  {
+    "receiver": "far",
+    "path_index": 0,
+    "delay_s": 2.3483123356982105e-07,
+    "length_from_delay_m": 70.40062713623047,
+    "polyline_length_m": 70.40063920164361,
+    "reflections": 0,
+    "diffractions": 0,
+    "interaction_codes": [
+      0,
+      0,
+      0
+    ],
+    "object_ids": [
+      4294967295,
+      4294967295,
+      4294967295
+    ],
+    "interaction_vertices_m": [],
+    "path_gain_db": -80.2806706763358
+  },
+  {
+    "receiver": "far",
+    "path_index": 1,
+    "delay_s": 2.3610706989529717e-07,
+    "length_from_delay_m": 70.78311920166016,
+    "polyline_length_m": 70.78311945658922,
+    "reflections": 1,
+    "diffractions": 0,
+    "interaction_codes": [
+      1,
+      0,
+      0
+    ],
+    "object_ids": [
+      1,
+      4294967295,
+      4294967295
+    ],
+    "interaction_vertices_m": [
+      [
+        29.999820709228516,
+        -4.76837158203125e-07,
+        5.0
+      ]
+    ],
+    "path_gain_db": -87.56499938621124
+  },
+  {
+    "receiver": "near",
+    "path_index": 0,
+    "delay_s": 4.169551104382663e-08,
+    "length_from_delay_m": 12.499999046325684,
+    "polyline_length_m": 12.5,
+    "reflections": 0,
+    "diffractions": 0,
+    "interaction_codes": [
+      0,
+      0,
+      0
+    ],
+    "object_ids": [
+      4294967295,
+      4294967295,
+      4294967295
+    ],
+    "interaction_vertices_m": [],
+    "path_gain_db": -65.26734722129507
+  },
+  {
+    "receiver": "near",
+    "path_index": 1,
+    "delay_s": 4.836679323716453e-08,
+    "length_from_delay_m": 14.499999046325684,
+    "polyline_length_m": 14.500000000044922,
+    "reflections": 1,
+    "diffractions": 0,
+    "interaction_codes": [
+      1,
+      0,
+      0
+    ],
+    "object_ids": [
+      1,
+      4294967295,
+      4294967295
+    ],
+    "interaction_vertices_m": [
+      [
+        -38.5714111328125,
+        -2.384185791015625e-07,
+        5.0
+      ]
+    ],
+    "path_gain_db": -78.62840509439891
+  }
+]

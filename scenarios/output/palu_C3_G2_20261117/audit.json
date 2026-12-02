@@ -1,0 +1,22 @@
+{
+  "source": {
+    "crs": "EPSG:4326",
+    "resolution_degrees": [
+      0.0002777777777777778,
+      0.0002777777777777778
+    ],
+    "nodata": null,
+    "source_tags": {
+      "AREA_OR_POINT": "Point"
+    }
+  },
+  "grid_resolution_m_assumption": 30,
+  "ring_width_m_diagnostic_assumption": 30,
+  "scene_pixels": 3600,
+  "scene_nodata_pixels": 0,
+  "scene_pixels_touching_osm_buildings": 2462,
+  "scene_building_objects": 4445,
+  "buildings_without_unoccupied_valid_ring_pixels": 2741,
+  "boundary_warning": "G1 extraction bbox may omit buildings beyond bbox; absence of OSM polygon is not proof of bare ground",
+  "limitation": "30 m DSM includes unlabelled roofs and vegetation; clean DSM cells and pre-earthquake ground are not verified."
+}

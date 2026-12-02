@@ -1,0 +1,138 @@
+[
+  {
+    "mode": "a",
+    "delta_m": 0,
+    "rx": "far",
+    "seeds": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "gain_range_db": 0.0,
+    "coherent_range_db": 0.0,
+    "LoS_values": [
+      false
+    ]
+  },
+  {
+    "mode": "a",
+    "delta_m": 0,
+    "rx": "near",
+    "seeds": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "gain_range_db": 0.0001316208203121505,
+    "coherent_range_db": 0.05196746759499149,
+    "LoS_values": [
+      true
+    ]
+  },
+  {
+    "mode": "a",
+    "delta_m": 3,
+    "rx": "far",
+    "seeds": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "gain_range_db": 7.296208082152589e-09,
+    "coherent_range_db": 0.0001659747484552554,
+    "LoS_values": [
+      false
+    ]
+  },
+  {
+    "mode": "a",
+    "delta_m": 3,
+    "rx": "near",
+    "seeds": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "gain_range_db": 0.00013163201248289624,
+    "coherent_range_db": 0.052208930371236306,
+    "LoS_values": [
+      true
+    ]
+  },
+  {
+    "mode": "b",
+    "delta_m": 0,
+    "rx": "far",
+    "seeds": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "gain_range_db": 7.296208082152589e-09,
+    "coherent_range_db": 0.0001659747484552554,
+    "LoS_values": [
+      false
+    ]
+  },
+  {
+    "mode": "b",
+    "delta_m": 0,
+    "rx": "near",
+    "seeds": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "gain_range_db": 1.0311759723435898e-05,
+    "coherent_range_db": 0.020446040416828737,
+    "LoS_values": [
+      true
+    ]
+  },
+  {
+    "mode": "b",
+    "delta_m": 3,
+    "rx": "far",
+    "seeds": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "gain_range_db": 1.880890465599805e-08,
+    "coherent_range_db": 7.66681154118487e-08,
+    "LoS_values": [
+      true
+    ]
+  },
+  {
+    "mode": "b",
+    "delta_m": 3,
+    "rx": "near",
+    "seeds": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "gain_range_db": 0.00013849076256633452,
+    "coherent_range_db": 0.062380213849706934,
+    "LoS_values": [
+      true
+    ]
+  }
+]

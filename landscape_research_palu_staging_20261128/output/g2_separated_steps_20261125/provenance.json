@@ -1,0 +1,7 @@
+{
+  "script_sha256": "9a917f2928e06720b1fce50f4335cc9f0ca1bf18b53ebbdba96e9106623b07e4",
+  "diffraction_model_source": "D:\\Drone_Sim_Sionna\\.venv\\Lib\\site-packages\\sionna\\rt\\radio_materials\\radio_material.py",
+  "diffraction_source_sha256": "e32aca941e7e1e841fff8d46b6fcbcbb59b9488b5401ff163559afda8d2ebb1e",
+  "model": "RadioMaterial._diffraction_matrix: wedge-edge UTD Jones matrix, complex relative permittivity, wavenumber, distances and wedge geometry",
+  "no_RT_run": true
+}

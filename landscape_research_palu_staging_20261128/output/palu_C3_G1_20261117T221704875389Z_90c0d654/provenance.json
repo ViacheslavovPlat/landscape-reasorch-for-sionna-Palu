@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "date_utc": "2018-09-27T23:59:59Z",
+  "started_utc": "2026-11-17T22:17:04.876389+00:00",
+  "api_base": "https://api.heigit.org/ohsome-api/v2",
+  "requests": [
+    {
+      "endpoint": "/extraction/features.parquet",
+      "http_status": 200,
+      "utc": "2026-11-17T22:17:05.636278+00:00",
+      "sha256": "66bbc3a0a61ca779ba41cd1200a366d3c95a5ea687be3883492686313c64ace8"
+    },
+    {
+      "endpoint": "/stats/features/count.json",
+      "http_status": 200,
+      "utc": "2026-11-17T22:17:11.093778+00:00",
+      "sha256": "e9dff34ba30db7f853ea686a2a5c709c5aedd5fdd32ec58b8388306958895945"
+    }
+  ],
+  "key_present": true,
+  "explanation": "OSM database snapshot, not proof of pre-disaster physical condition",
+  "buffer_m": 400,
+  "candidate": "C3",
+  "bbox_wgs84": [
+    119.84436274092,
+    -0.8981870161094604,
+    119.86053315181486,
+    -0.881909615527664
+  ],
+  "bbox_utm_m": [
+    816600.0,
+    9900600.0,
+    818400.0,
+    9902400.0
+  ],
+  "filter": "building=* and geometry:polygon",
+  "extraction_count": 4447,
+  "stats_count": 4447,
+  "stats_timestamp": "2018-09-27T23:59:59Z",
+  "api_version": "2.1.1",
+  "excluded_building_no": 1,
+  "features_intersecting_scene": 4445,
+  "extent_policy": "API envelope in WGS84, full geometries; local selection is intersection with UTM scene square",
+  "finished_utc": "2026-11-17T22:17:11.869708+00:00"
+}

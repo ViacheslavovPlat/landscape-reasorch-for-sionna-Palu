@@ -1,0 +1,27 @@
+.........F......                                                         [100%]
+================================== FAILURES ===================================
+_______________ test_http_failures_have_distinct_logs_and_pause _______________
+
+tmp_path = WindowsPath('C:/Users/platv/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{f3584c1a-5977-4a83-8bc4-7d45c6125127}/Temp/pytest-of-platv/pytest-0/test_http_failures_have_distin0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000227808923F0>
+
+    def test_http_failures_have_distinct_logs_and_pause(tmp_path, monkeypatch):
+        calls = []; sleeps = []
+        def fail(*args, **kwargs):
+            calls.append(kwargs)
+            raise http.requests.ConnectTimeout('synthetic timeout')
+        monkeypatch.setattr(http.requests, 'request', fail)
+        monkeypatch.setattr(http.time, 'sleep', sleeps.append)
+        client = http.HistoryHTTP(tmp_path)
+        for _ in range(2):
+            with pytest.raises(http.requests.ConnectTimeout):
+                client.get_json('https://example.invalid', {'data': 'query'})
+        logs = list(tmp_path.glob('*.request.json'))
+>       assert len(logs) == 2 and len(sleeps) == 1 and sleeps[0] > 4
+E       AssertionError: assert (1 == 2)
+E        +  where 1 = len([WindowsPath('C:/Users/platv/AppData/Local/Packages/OpenAI.Codex_2p2nqsd0c76g0/AC/#!sandbox.{f3584c1a-5977-4a83-8bc4-7...es_have_distin0/445ca8f26b3e1b878d4a0eb55609c1d43423482efbd8ec756bd0f19174ca0832.20261112T081709661322Z.request.json')])
+
+scenarios\tests\test_osm_history_fallback.py:77: AssertionError
+=========================== short test summary info ===========================
+FAILED scenarios/tests/test_osm_history_fallback.py::test_http_failures_have_distinct_logs_and_pause
+1 failed, 15 passed in 3.56s

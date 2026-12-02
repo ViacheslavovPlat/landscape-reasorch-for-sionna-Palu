@@ -1,0 +1,36 @@
+{
+  "status": "PARTIAL: cannot validate water independently, no accepted shoreline tolerance",
+  "primary_n": 167,
+  "osm_line_distance_m": {
+    "n": 167,
+    "min": 0.252977534799484,
+    "p10": 10.22321641261469,
+    "median": 63.0214272817824,
+    "p90": 1317.7678147838208,
+    "max": 1532.5075988765084
+  },
+  "height_minus_land_ring_m": {
+    "n": 167,
+    "min": -4.9,
+    "p10": -4.6000000000000005,
+    "median": -3.3000000000000003,
+    "p90": -0.40000000000000036,
+    "max": 2.5999999999999996
+  },
+  "jrc_occurrence_percent": {
+    "n": 167,
+    "min": 0.0,
+    "p10": 0.0,
+    "median": 50.0,
+    "p90": 88.0,
+    "max": 97.0
+  },
+  "jrc_unavailable_n": 0,
+  "jrc_mixed_1_to_99_n": 130,
+  "jrc_0_n": 37,
+  "jrc_100_n": 0,
+  "ring_definition": "200–300m between pixel centres, GEDTM finite and class !=2, any location within downloaded window; ring may be incomplete at window boundary; not independently verified land",
+  "mixed_definition": "JRC occurrence 1..99 percent over 1984–2021; temporal water variability, not proof of sub-pixel mixture",
+  "jrc_note": "JRC GSW used in GEDTM v1.1; not independent; v1.4 deprecated and may have known occurrence issues; no 2018 date assertion",
+  "osm_line_note": "line has no width; zero water polygons does not show water absence"
+}

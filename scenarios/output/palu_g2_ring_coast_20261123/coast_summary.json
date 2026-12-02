@@ -1,0 +1,63 @@
+{
+  "pixel_count": 170,
+  "component_sizes": [
+    99,
+    60,
+    8,
+    3
+  ],
+  "components": [
+    {
+      "n": 99,
+      "bbox_utm_m": [
+        818105.0013208905,
+        9901380.154567141,
+        818383.1192424728,
+        9902044.383781571
+      ],
+      "mask_water_coast_land": 99,
+      "mask_land_coast_water": 0
+    },
+    {
+      "n": 60,
+      "bbox_utm_m": [
+        816601.2425954351,
+        9902127.664202753,
+        817743.0118667651,
+        9902266.875826146
+      ],
+      "mask_water_coast_land": 60,
+      "mask_land_coast_water": 0
+    },
+    {
+      "n": 8,
+      "bbox_utm_m": [
+        817798.6910276536,
+        9902099.804034522,
+        817993.6428218596,
+        9902099.954192823
+      ],
+      "mask_water_coast_land": 5,
+      "mask_land_coast_water": 3
+    },
+    {
+      "n": 3,
+      "bbox_utm_m": [
+        818327.8039029513,
+        9902044.168912672,
+        818383.5046095452,
+        9902044.211901546
+      ],
+      "mask_water_coast_land": 3,
+      "mask_land_coast_water": 0
+    }
+  ],
+  "distance_quantiles_m": {
+    "0": 0.6943570424090063,
+    "0.5": 57.61189916362737,
+    "0.9": 462.63713539655856,
+    "1": 632.4965854441814
+  },
+  "status": "NOT RUN: no independent coastline or approved accuracy tolerance; clustered disagreement alone cannot identify erroneous layer",
+  "connectivity": "8 adjacent raster centres; not independent observations"
+}

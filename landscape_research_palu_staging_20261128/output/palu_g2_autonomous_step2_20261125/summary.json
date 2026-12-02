@@ -1,0 +1,85 @@
+{
+  "status": "PARTIAL; not an independent shoreline validation",
+  "selection": "0.15 is midpoint of user interval, an uncalibrated assumption",
+  "comparison": "all 167 GEDTM class 2 and hypothesised coast land; not overall sample",
+  "caveat": "spectral channels derived from Sentinel L2A, no GEDTM/JRC/CCI mask in formula; Sen2Cor atmospheric correction and SCL cloud exclusion depend on auxiliary inputs including CCI, so complete pipeline independence not established",
+  "sensitivity": [
+    {
+      "threshold": 0,
+      "valid": 112,
+      "water": 36,
+      "not_water": 76,
+      "excluded": 55,
+      "gedtm_agreement": 36,
+      "gedtm_disagreement": 76,
+      "coast_agreement": 76,
+      "coast_disagreement": 36
+    },
+    {
+      "threshold": 0.05,
+      "valid": 112,
+      "water": 36,
+      "not_water": 76,
+      "excluded": 55,
+      "gedtm_agreement": 36,
+      "gedtm_disagreement": 76,
+      "coast_agreement": 76,
+      "coast_disagreement": 36
+    },
+    {
+      "threshold": 0.1,
+      "valid": 112,
+      "water": 33,
+      "not_water": 79,
+      "excluded": 55,
+      "gedtm_agreement": 33,
+      "gedtm_disagreement": 79,
+      "coast_agreement": 79,
+      "coast_disagreement": 33
+    },
+    {
+      "threshold": 0.15,
+      "valid": 112,
+      "water": 4,
+      "not_water": 108,
+      "excluded": 55,
+      "gedtm_agreement": 4,
+      "gedtm_disagreement": 108,
+      "coast_agreement": 108,
+      "coast_disagreement": 4
+    },
+    {
+      "threshold": 0.2,
+      "valid": 112,
+      "water": 0,
+      "not_water": 112,
+      "excluded": 55,
+      "gedtm_agreement": 0,
+      "gedtm_disagreement": 112,
+      "coast_agreement": 112,
+      "coast_disagreement": 0
+    },
+    {
+      "threshold": 0.25,
+      "valid": 112,
+      "water": 0,
+      "not_water": 112,
+      "excluded": 55,
+      "gedtm_agreement": 0,
+      "gedtm_disagreement": 112,
+      "coast_agreement": 112,
+      "coast_disagreement": 0
+    },
+    {
+      "threshold": 0.3,
+      "valid": 112,
+      "water": 0,
+      "not_water": 112,
+      "excluded": 55,
+      "gedtm_agreement": 0,
+      "gedtm_disagreement": 112,
+      "coast_agreement": 112,
+      "coast_disagreement": 0
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "6a": [
+    {
+      "operation": "insert",
+      "user": "",
+      "pdf": "\n                     "
+    }
+  ],
+  "6b": [
+    {
+      "operation": "insert",
+      "user": "",
+      "pdf": "\""
+    },
+    {
+      "operation": "insert",
+      "user": "",
+      "pdf": "\n                     "
+    },
+    {
+      "operation": "insert",
+      "user": "",
+      "pdf": "                    "
+    },
+    {
+      "operation": "insert",
+      "user": "",
+      "pdf": "”."
+    }
+  ],
+  "6c": [
+    {
+      "operation": "insert",
+      "user": "",
+      "pdf": "\""
+    },
+    {
+      "operation": "insert",
+      "user": "",
+      "pdf": "\n            "
+    },
+    {
+      "operation": "insert",
+      "user": "",
+      "pdf": "\n            "
+    },
+    {
+      "operation": "insert",
+      "user": "",
+      "pdf": " "
+    },
+    {
+      "operation": "insert",
+      "user": "",
+      "pdf": "          "
+    },
+    {
+      "operation": "insert",
+      "user": "",
+      "pdf": "\"."
+    }
+  ]
+}

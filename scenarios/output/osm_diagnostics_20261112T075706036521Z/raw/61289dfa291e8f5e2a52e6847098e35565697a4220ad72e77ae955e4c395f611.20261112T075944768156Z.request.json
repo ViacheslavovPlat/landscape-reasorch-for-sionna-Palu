@@ -1,0 +1,14 @@
+{
+  "endpoint": "https://api.ohsome.org/v1/metadata",
+  "parameters": null,
+  "method": "GET",
+  "started_utc": "20261112T075944768156Z",
+  "timeouts_seconds": [
+    30,
+    240
+  ],
+  "http_status": 200,
+  "response_file": "61289dfa291e8f5e2a52e6847098e35565697a4220ad72e77ae955e4c395f611.20261112T075944768156Z.json",
+  "sha256": "6f50007ae0e6789a3a2ac74861f08e5f49387a296ef57d63ffe1f98a71073aa0",
+  "ended_utc": "2026-11-12T07:59:45.110917+00:00"
+}

@@ -1,0 +1,74 @@
+{
+  "inspection_time": "2026-11-09T12:17:16.551105+00:00",
+  "archives": [
+    {
+      "path": "C:\\Users\\platv\\Downloads\\sulaffdbldgpys1copernicusdamageddestroyedhexgrid.zip",
+      "sha256": "644bc75eaebcd4572457988146e5b887b0fa545d25cdfffb1f0ac1e3d7dba6a1",
+      "bytes": 8359
+    },
+    {
+      "path": "C:\\Users\\platv\\Downloads\\sulaffdbldgpts1copernicusdamagedbuilding.zip",
+      "sha256": "5c7af0731effba92542772250e87b18a745437aaf76869850db74eaf876d09a9",
+      "bytes": 2377766
+    }
+  ],
+  "extracted_files": [
+    {
+      "path": "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpys1copernicusdamageddestroyedhexgrid\\sul_affd_bldg_py_s1_copernicus_damaged_destroyed_hexgrid.shx",
+      "sha256": "f7ec2776e732942d94027a77cbef1279e06f378ddd9450238b85cb30600b8dbd"
+    },
+    {
+      "path": "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpys1copernicusdamageddestroyedhexgrid\\sul_affd_bldg_py_s1_copernicus_damaged_destroyed_hexgrid.cpg",
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    {
+      "path": "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpys1copernicusdamageddestroyedhexgrid\\sul_affd_bldg_py_s1_copernicus_damaged_destroyed_hexgrid.dbf",
+      "sha256": "7ce17fa656392f7e12f4df296001707c79cebd2d61285efeaf6dabc4628a4208"
+    },
+    {
+      "path": "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpys1copernicusdamageddestroyedhexgrid\\sul_affd_bldg_py_s1_copernicus_damaged_destroyed_hexgrid.prj",
+      "sha256": "98aaf3d1c0ecadf1a424a4536de261c3daf4e373697cb86c40c43b989daf52eb"
+    },
+    {
+      "path": "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpys1copernicusdamageddestroyedhexgrid\\sul_affd_bldg_py_s1_copernicus_damaged_destroyed_hexgrid.qpj",
+      "sha256": "1de411dcdeedce3219242306fc29bfa1d7fa08883e4ff6779baf798ec50d1657"
+    },
+    {
+      "path": "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpys1copernicusdamageddestroyedhexgrid\\sul_affd_bldg_py_s1_copernicus_damaged_destroyed_hexgrid.shp",
+      "sha256": "a8088bcc1f804887695d76cb9586d1705a607c89547e53fb90c2cd5d1ec495c1"
+    },
+    {
+      "path": "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpts1copernicusdamagedbuilding\\sul_affd_bldg_pt_s1_copernicus_damagedBuilding.cpg",
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+    },
+    {
+      "path": "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpts1copernicusdamagedbuilding\\sul_affd_bldg_pt_s1_copernicus_damagedBuilding.dbf",
+      "sha256": "896da926200107213a90c5e7c5658b8319e592bc49571d3ac64571b2e5d10e64"
+    },
+    {
+      "path": "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpts1copernicusdamagedbuilding\\sul_affd_bldg_pt_s1_copernicus_damagedBuilding.prj",
+      "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4"
+    },
+    {
+      "path": "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpts1copernicusdamagedbuilding\\sul_affd_bldg_pt_s1_copernicus_damagedBuilding.shp",
+      "sha256": "be46e35776442dbf20ede28bebb7b39626158a0aad6066998f6913eaaa3041bf"
+    },
+    {
+      "path": "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpts1copernicusdamagedbuilding\\sul_affd_bldg_pt_s1_copernicus_damagedBuilding.shp.xml",
+      "sha256": "38e0b9e8b0eacdf42a80a20f180dfefdf43dc3fc0fbed2d755157a6327d771c8"
+    },
+    {
+      "path": "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\damage\\sulaffdbldgpts1copernicusdamagedbuilding\\sul_affd_bldg_pt_s1_copernicus_damagedBuilding.shx",
+      "sha256": "57d9ec5cdaee6909d4a56843618e455d211994a8b4d0d056dbedfed2280bc4d8"
+    }
+  ],
+  "extraction_byte_equality_verified": true,
+  "versions": {
+    "geopandas": "1.2.0",
+    "pyogrio": "0.13.0",
+    "pyproj": "3.8.0",
+    "shapely": "2.2.0",
+    "pandas": "3.1.1"
+  },
+  "class_mapping_performed": false
+}
