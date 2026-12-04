@@ -725,5 +725,93 @@
     "B_variants": "suppress windows for uniquely matched destroyed buildings in B0/B1/B2",
     "assumptions": "all sizes and placements illustrative; buildings height 6m assumed",
     "limitations": "29 tiny/ambiguous shore edges need review; camera rendering not visually confirmed"
+  },
+  "visual_people_20261204": {
+    "status": "decorative fictional people in preview only, no Sionna RT geometry",
+    "count": 28,
+    "roof_arms_up": 8,
+    "ground_lying": 20,
+    "color_key": {
+      "boys": "blue",
+      "girls": "pink"
+    },
+    "seed": 20261204,
+    "placement": "rooftops selected from full G1 footprints excluding uniquely identified destroyed and ambiguous buildings; ground lying on road lines outside buildings, hypothetical land only",
+    "size": "stylised simplified figures about 1.8m with arms raised; visual assumption, not actual observed people",
+    "limitations": "no people data, no movement animation, placement may not match smooth terrain and B variants; visual only"
+  },
+  "visual_population_100k_20261204": {
+    "status": "entirely hypothetical synthetic visualization, not demographic estimate; not Sionna RT geometry",
+    "total": 100000,
+    "detailed_models": 28,
+    "ground_markers": 99972,
+    "seed": 20261204,
+    "marker_size_pixels": 3,
+    "marker_height_offset_m": 2,
+    "position": "random over hypothesized land within C3 plus 400m buffer excluding G1 building interiors",
+    "limitation": "does not reproduce post-disaster population, density, distribution or movement; markers can float or be hidden by smoothed terrain"
+  },
+  "visual_gray_population_20261204": {
+    "status": "hypothetical visualization only; G2 FAIL; not radio",
+    "counts": {
+      "total": 100000,
+      "detailed_prior_people": 28,
+      "gpu_instanced_people": 99972
+    },
+    "color": "gray for all",
+    "height_m_approx": 1.72,
+    "height_basis": "same body dimensions used for original detailed figures, no population measurement",
+    "domain": "C3 1km square and 400m surrounding buffer, scene 1.8km square",
+    "camera_distance_multiplier": 1.35,
+    "camera_note": "view only; no scaling of measured scene coordinates or object dimensions",
+    "population_seed": 20261204,
+    "warning": "GPU-instanced 200-triangle figure repeated 99972 times, potentially heavy; browser rendering not verified; no RF interaction",
+    "placement_limitation": "approximate original DEM cell heights and unvalidated water mask; may clip through smoothed ground"
+  },
+  "visual_black_population_10k_20261204": {
+    "status": "hypothetical visualization only; G2 FAIL; not radio",
+    "total": 10000,
+    "detailed_prior_people": 28,
+    "instanced_people": 9972,
+    "color": "black",
+    "height_m_approx": 1.72,
+    "seed": 20261204,
+    "domain": "C3 and 400m buffer; hypothetical land; positions are synthetic",
+    "camera_distance_multiplier": 1.35,
+    "limitations": "not population estimate; browser rendering unverified; may clip terrain"
+  },
+  "visual_scattered_population_20261204": {
+    "status": "hypothetical visualization only; G2 FAIL; not radio",
+    "count": 10000,
+    "instanced": 9972,
+    "separate": 28,
+    "position_seed": 20261204,
+    "rotation_seed": 20261205,
+    "positions": "random in hypothetical land, C3 and buffer, excluding building interiors; no measured people locations",
+    "orientation": "random uniform from 0 to 2pi radians",
+    "color": "black",
+    "height_m_approx": 1.72,
+    "limitation": "actual graphics rendering and performance in browser not verified; distribution is not population estimate"
+  },
+  "visual_rooftop_people_20261204": {
+    "status": "hypothetical visualization only; G2 FAIL; not radio",
+    "total_people": 10000,
+    "roof_people": 250,
+    "roof_existing": 8,
+    "roof_additional": 242,
+    "additional_roof_seed": 20261205,
+    "placement": "one figure per distinct G1 building roof, excludes uniquely Destroyed and ambiguous multiply-assessed buildings; 6m assumed where no height tag; no real person data",
+    "limitations": "unvalidated GEDTM and mask; some figures may look unusual; browser rendering unverified"
+  },
+  "visual_rooftop_only_250_20261204": {
+    "status": "hypothetical visualization only; G2 FAIL; not radio",
+    "total_figures": 250,
+    "ground_people": 0,
+    "unique_roofs": 250,
+    "pose": "all illustrative, arms up",
+    "color": "black",
+    "height_approx_m": 1.8,
+    "placement": "8 previous roof figures plus 242 selected distinct undestroyed/ambiguous-excluded roofs; no actual observations",
+    "limitation": "browser rendering not verified; positions based on assumed building heights and GEDTM"
   }
 }

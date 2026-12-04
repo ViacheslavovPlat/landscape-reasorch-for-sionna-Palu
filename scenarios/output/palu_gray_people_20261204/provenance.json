@@ -1,0 +1,12 @@
+{
+  "created_utc": "2026-12-04T16:41:24.032516+00:00",
+  "status": "synthetic visual only, G2 FAIL",
+  "test": "notebook handler creates widget containing 99972 GPU instances and 28 figures; original RT object count unchanged; browser rendering/performance not verified",
+  "sha256": {
+    "palu_scene_people_gray.ipynb": "bc93a141117c7008d250a0ca6d3501349cc05e03be3e516c50541af00423d103",
+    "scripts\\palu_gray_people_overlay.py": "dd976a3472c6d89d2d77dbf26acabd246eaa203a911cdbdc1eedff7bd0bd60b5",
+    "scripts\\palu_population_overlay.py": "c057d9f3061b32ed8c924b5168665f4b0435d0f09503b26eacf8a8e465eb320c",
+    "scripts\\palu_people_overlay.py": "0df33d579a1ecdfeaf795d58cdf799b084b3d33b33a044ab73e5fd5e077130b1",
+    "data\\palu\\assumptions.json": "af4dc916fb25526b759a01f9cfb2edbefcc8652750c55760acfe23196c6d31b5"
+  }
+}

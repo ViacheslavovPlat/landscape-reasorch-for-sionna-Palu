@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-12-04T16:56:12.655361+00:00",
+  "status": "synthetic visual only, G2 FAIL",
+  "test": "242 selected additional roofs have distinct OSM IDs and do not duplicate 8 prior roofs; 10000 total; RT object count unchanged; browser rendering not verified",
+  "sha256": {
+    "palu_scene_250_rooftops.ipynb": "f37a49e7689a330903577752f190892f75129207994506c3be233c47c0873422",
+    "scripts\\palu_rooftop_people.py": "20a393db954680d9045d269cf0abc62485936c82d2618bd80a2da2b89cffc15b",
+    "output\\palu_rooftop_people_20261204\\synthetic_rooftops.json": "dfe73636ed58a710d980652c7eb3f1cc0e02c386301c064d004724a46336a60c",
+    "data\\palu\\assumptions.json": "c6dc72faa91fb682881ddc4c62095c8d18378a7bd68604f7aa2dec392a71288f"
+  }
+}

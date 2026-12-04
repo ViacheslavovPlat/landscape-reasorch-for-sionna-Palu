@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-12-04T16:48:51.860791+00:00",
+  "status": "synthetic visual only, G2 FAIL",
+  "test": "9972 distinct positions and 9968 distinct rotations; +28 separate people; RT objects unchanged; browser rendering not verified",
+  "sha256": {
+    "palu_scene_people_scattered.ipynb": "f3f79bfa3cf1076d55b9150f49814593cba7c7d0b7547e5f26befa55b43a5cf5",
+    "scripts\\palu_scattered_people_overlay.py": "c2fd7d3e243362f8411c814afbcfba379689e9b81ea0d1e8c52b849c5ea80568",
+    "scripts\\palu_population_overlay.py": "c057d9f3061b32ed8c924b5168665f4b0435d0f09503b26eacf8a8e465eb320c",
+    "data\\palu\\assumptions.json": "a2477ff16e9ea33cf3c66874970579a901fb4c1d74e2a127b1b78c84eae1c758"
+  }
+}

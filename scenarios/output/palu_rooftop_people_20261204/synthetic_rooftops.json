@@ -1,0 +1,1942 @@
+{
+  "status": "fictional figures, no real people observed",
+  "seed": 20261205,
+  "roofs": [
+    {
+      "building_id": "516316670",
+      "x_m": -674.7363956533372,
+      "y_m": -447.52592884749174,
+      "z_m": 19.1,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517119853",
+      "x_m": -286.6600338120479,
+      "y_m": -335.5378085169941,
+      "z_m": 16.700000000000003,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517476045",
+      "x_m": 835.5078199858544,
+      "y_m": -624.4983037412167,
+      "z_m": 14.8,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190529079",
+      "x_m": -752.8936395483324,
+      "y_m": 472.9357012845576,
+      "z_m": 13.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190380304",
+      "x_m": 831.3459975009318,
+      "y_m": 308.4935246780515,
+      "z_m": 10.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516316744",
+      "x_m": -526.2067087501055,
+      "y_m": -612.1766970157623,
+      "z_m": 19.0,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517122450",
+      "x_m": -846.5876182022039,
+      "y_m": -361.90189844183624,
+      "z_m": 21.0,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516551363",
+      "x_m": -614.4392963586142,
+      "y_m": -899.9053234569728,
+      "z_m": 21.9,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "597405921",
+      "x_m": -325.0567260766402,
+      "y_m": 392.1400960460305,
+      "z_m": 10.9,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517477903",
+      "x_m": 809.5483792973682,
+      "y_m": -228.19424874708056,
+      "z_m": 11.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "597405923",
+      "x_m": -309.7460911173839,
+      "y_m": 390.38528239540756,
+      "z_m": 10.9,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517476037",
+      "x_m": 804.9751328041311,
+      "y_m": -578.7902722340077,
+      "z_m": 14.6,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517121843",
+      "x_m": -323.0763832537923,
+      "y_m": -126.72316008992493,
+      "z_m": 15.700000000000001,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190372061",
+      "x_m": -54.138919424498454,
+      "y_m": 576.8360117804259,
+      "z_m": 10.8,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517670222",
+      "x_m": 417.0735627497779,
+      "y_m": -253.97380405291915,
+      "z_m": 13.3,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516305302",
+      "x_m": 500.8559741678182,
+      "y_m": -757.2167225331068,
+      "z_m": 15.8,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516305310",
+      "x_m": 461.7333889801521,
+      "y_m": -791.1061386168003,
+      "z_m": 14.700000000000001,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517477835",
+      "x_m": 748.9973266321467,
+      "y_m": -294.908241359517,
+      "z_m": 12.3,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517475992",
+      "x_m": 705.4392140355194,
+      "y_m": -549.6398560013622,
+      "z_m": 14.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516305457",
+      "x_m": 161.26075896713883,
+      "y_m": -673.3470639921725,
+      "z_m": 15.200000000000001,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516412195",
+      "x_m": 806.0241982308216,
+      "y_m": -767.1000347994268,
+      "z_m": 14.8,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516316839",
+      "x_m": -394.428419014439,
+      "y_m": -740.576611964032,
+      "z_m": 19.0,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190380284",
+      "x_m": 892.6699611397926,
+      "y_m": 384.6267060767859,
+      "z_m": 13.0,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190534648",
+      "x_m": -589.959278346505,
+      "y_m": 268.2080131340772,
+      "z_m": 12.600000000000001,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517475953",
+      "x_m": 723.7037922439631,
+      "y_m": -477.09951447695494,
+      "z_m": 12.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516305596",
+      "x_m": -191.14447391591966,
+      "y_m": -572.8845411911607,
+      "z_m": 18.0,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516316791",
+      "x_m": -572.2065601183567,
+      "y_m": -769.8592411726713,
+      "z_m": 20.9,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516305390",
+      "x_m": 351.1011675365735,
+      "y_m": -716.9768433347344,
+      "z_m": 15.700000000000001,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517115676",
+      "x_m": -848.6200869332533,
+      "y_m": -91.08005499094725,
+      "z_m": 18.200000000000003,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516273523",
+      "x_m": 275.22886756109074,
+      "y_m": -326.58948231860995,
+      "z_m": 14.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517121826",
+      "x_m": -277.3966943398118,
+      "y_m": -105.31658070534468,
+      "z_m": 15.700000000000001,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516412266",
+      "x_m": -444.4507734910585,
+      "y_m": -487.5672688037157,
+      "z_m": 18.8,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517670119",
+      "x_m": 581.7948103668168,
+      "y_m": 142.3527759294957,
+      "z_m": 11.0,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516273511",
+      "x_m": 305.1700677087065,
+      "y_m": -325.06339709088206,
+      "z_m": 13.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190374480",
+      "x_m": 244.57366985315457,
+      "y_m": 363.2854655124247,
+      "z_m": 11.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516412210",
+      "x_m": 700.2263603901956,
+      "y_m": -776.3411746863276,
+      "z_m": 14.6,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190534856",
+      "x_m": -815.1047972415108,
+      "y_m": 32.09373673796654,
+      "z_m": 16.9,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190378160",
+      "x_m": 583.8740005239379,
+      "y_m": 38.71545001491904,
+      "z_m": 10.0,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190386611",
+      "x_m": -706.7788720030803,
+      "y_m": 656.199438655749,
+      "z_m": 11.7,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516552545",
+      "x_m": -721.3500742559554,
+      "y_m": -768.3044572547078,
+      "z_m": 22.900000000000002,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516412267",
+      "x_m": -456.3725347062573,
+      "y_m": -479.36304767616093,
+      "z_m": 18.8,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516305504",
+      "x_m": 108.7462967253523,
+      "y_m": -780.7983942627907,
+      "z_m": 16.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517121790",
+      "x_m": -134.05857272294816,
+      "y_m": 163.71758627146482,
+      "z_m": 13.0,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190376587",
+      "x_m": 384.77318119001575,
+      "y_m": 151.767155027017,
+      "z_m": 11.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517120059",
+      "x_m": -211.02775582647882,
+      "y_m": -385.6738521195948,
+      "z_m": 15.9,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190380280",
+      "x_m": 878.908017762471,
+      "y_m": 95.89608599990606,
+      "z_m": 10.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516721953",
+      "x_m": 840.4128743263427,
+      "y_m": -800.7703295331448,
+      "z_m": 15.700000000000001,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190374464",
+      "x_m": 327.74144276441075,
+      "y_m": 297.7813990600407,
+      "z_m": 10.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517122469",
+      "x_m": -710.2783475804608,
+      "y_m": -379.149960109964,
+      "z_m": 18.700000000000003,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517122438",
+      "x_m": -847.9382776464336,
+      "y_m": -300.7791247498244,
+      "z_m": 21.3,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517119875",
+      "x_m": -393.9401198469568,
+      "y_m": -298.5800004415214,
+      "z_m": 17.6,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516305600",
+      "x_m": -283.03315542778,
+      "y_m": -618.0043821819127,
+      "z_m": 17.8,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190373251",
+      "x_m": 35.508712742477655,
+      "y_m": 160.70366235636175,
+      "z_m": 12.3,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517670228",
+      "x_m": 468.61556722642854,
+      "y_m": -250.91513034701347,
+      "z_m": 12.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517475906",
+      "x_m": 840.3941959445365,
+      "y_m": -446.347015472129,
+      "z_m": 12.8,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517477820",
+      "x_m": 714.3392163435929,
+      "y_m": -375.80243230611086,
+      "z_m": 12.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190372054",
+      "x_m": -30.105239114025608,
+      "y_m": 372.899907939136,
+      "z_m": 11.7,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516305253",
+      "x_m": 539.8809365704656,
+      "y_m": -782.7840430773795,
+      "z_m": 15.700000000000001,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190374339",
+      "x_m": 217.73294222867116,
+      "y_m": 374.2130211200565,
+      "z_m": 11.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190372028",
+      "x_m": 190.94892987143248,
+      "y_m": 568.4744663201272,
+      "z_m": 11.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516305501",
+      "x_m": 182.71298786834814,
+      "y_m": -813.4867366366088,
+      "z_m": 16.8,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517122573",
+      "x_m": -617.0123981323559,
+      "y_m": -412.53882134892046,
+      "z_m": 17.9,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517477808",
+      "x_m": 713.6189530200791,
+      "y_m": -280.32220767624676,
+      "z_m": 12.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516508452",
+      "x_m": -169.57062840973958,
+      "y_m": -894.807490143925,
+      "z_m": 18.700000000000003,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "597405927",
+      "x_m": -264.7797372402856,
+      "y_m": 386.34445987828076,
+      "z_m": 12.9,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190380287",
+      "x_m": 867.7057345828507,
+      "y_m": 221.88497690856457,
+      "z_m": 11.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516762909",
+      "x_m": 495.57277018926106,
+      "y_m": -417.96295073628426,
+      "z_m": 13.3,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516316858",
+      "x_m": -312.8830772752408,
+      "y_m": -668.4236707352102,
+      "z_m": 22.3,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190374378",
+      "x_m": 292.5144562360365,
+      "y_m": 364.6996212080121,
+      "z_m": 10.600000000000001,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517477802",
+      "x_m": 659.4249255878385,
+      "y_m": -334.64063150063157,
+      "z_m": 12.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516763058",
+      "x_m": 594.9350398731185,
+      "y_m": -545.5197956655174,
+      "z_m": 13.600000000000001,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190373319",
+      "x_m": -27.092067880323157,
+      "y_m": 268.8529185652733,
+      "z_m": 11.2,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517119998",
+      "x_m": -493.34313230833504,
+      "y_m": -360.78685093671083,
+      "z_m": 18.9,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516551286",
+      "x_m": -319.3764931666665,
+      "y_m": -430.5984412394464,
+      "z_m": 17.700000000000003,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "603538306",
+      "x_m": -467.91646213876083,
+      "y_m": -565.4814146906137,
+      "z_m": 17.9,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517122567",
+      "x_m": -646.3629114481155,
+      "y_m": -357.91809692047536,
+      "z_m": 17.9,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516722047",
+      "x_m": 612.1002572053112,
+      "y_m": -853.9286474846303,
+      "z_m": 15.700000000000001,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "583515354",
+      "x_m": -594.6180269666947,
+      "y_m": -153.39424216374755,
+      "z_m": 13.600000000000001,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190373312",
+      "x_m": 143.32880406780168,
+      "y_m": 332.07344929873943,
+      "z_m": 11.2,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190386645",
+      "x_m": -645.9360000984743,
+      "y_m": 628.9449131339788,
+      "z_m": 11.8,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517119721",
+      "x_m": 254.85060476406943,
+      "y_m": -65.40686848759651,
+      "z_m": 12.2,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517120010",
+      "x_m": -449.27512488886714,
+      "y_m": -330.547808079049,
+      "z_m": 16.9,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190534916",
+      "x_m": -855.0195481852861,
+      "y_m": 470.3196101821959,
+      "z_m": 12.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "596616352",
+      "x_m": -867.4626950805541,
+      "y_m": -18.091279093176126,
+      "z_m": 17.9,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517121838",
+      "x_m": -334.80513454717584,
+      "y_m": -148.44929100945592,
+      "z_m": 17.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516316628",
+      "x_m": -853.1588159902021,
+      "y_m": -546.883264221251,
+      "z_m": 23.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "583515366",
+      "x_m": -690.1612014047569,
+      "y_m": -158.3391115553677,
+      "z_m": 16.1,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190534192",
+      "x_m": -587.6996802750509,
+      "y_m": 180.83580340445042,
+      "z_m": 13.9,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190703889",
+      "x_m": 691.4157127136132,
+      "y_m": -36.60624417848885,
+      "z_m": 11.7,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516763200",
+      "x_m": 523.0500874401769,
+      "y_m": -599.259857904166,
+      "z_m": 15.700000000000001,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516722040",
+      "x_m": 627.1913663749583,
+      "y_m": -819.7658955082297,
+      "z_m": 14.6,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517119968",
+      "x_m": -442.3254926803056,
+      "y_m": -228.81059814989567,
+      "z_m": 16.8,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517121804",
+      "x_m": -228.05818430171348,
+      "y_m": -117.08007184974849,
+      "z_m": 15.8,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190380309",
+      "x_m": 844.2961411686847,
+      "y_m": 273.4583812467754,
+      "z_m": 11.100000000000001,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190386636",
+      "x_m": -599.6587294728961,
+      "y_m": 625.8661378100514,
+      "z_m": 12.2,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517477993",
+      "x_m": 889.9097785248887,
+      "y_m": -440.996032461524,
+      "z_m": 13.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190375928",
+      "x_m": 477.4485076093115,
+      "y_m": 422.4809462465346,
+      "z_m": 11.3,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517119885",
+      "x_m": -301.04782709188294,
+      "y_m": -277.94603514671326,
+      "z_m": 16.6,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190374467",
+      "x_m": 299.30730931891594,
+      "y_m": 418.3411226645112,
+      "z_m": 11.2,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516316802",
+      "x_m": -585.3200259573059,
+      "y_m": -822.2225916683674,
+      "z_m": 20.9,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517120037",
+      "x_m": -362.07598812901415,
+      "y_m": -405.31083811819553,
+      "z_m": 17.3,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516305267",
+      "x_m": 555.7103903023526,
+      "y_m": -741.6608034521341,
+      "z_m": 14.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190529253",
+      "x_m": -668.2538543313276,
+      "y_m": 441.21994088217616,
+      "z_m": 14.200000000000001,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190374368",
+      "x_m": 260.1644372578012,
+      "y_m": 356.1094497181475,
+      "z_m": 11.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190377010",
+      "x_m": 480.5953943594359,
+      "y_m": 104.76618790253997,
+      "z_m": 11.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "191036246",
+      "x_m": 336.9607757017948,
+      "y_m": -12.869803370907903,
+      "z_m": 12.2,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517670199",
+      "x_m": 442.7619294549804,
+      "y_m": -199.94868307560682,
+      "z_m": 12.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "603538319",
+      "x_m": -686.6993915843777,
+      "y_m": -284.1931669935584,
+      "z_m": 16.8,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "597403504",
+      "x_m": -112.48053409624845,
+      "y_m": -209.93172159045935,
+      "z_m": 14.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516273515",
+      "x_m": 315.6812787365634,
+      "y_m": -320.62821982987225,
+      "z_m": 13.3,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190374444",
+      "x_m": -81.04409985570237,
+      "y_m": 165.83482466079295,
+      "z_m": 12.8,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516316799",
+      "x_m": -601.3066194276325,
+      "y_m": -809.001932207495,
+      "z_m": 20.9,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517121836",
+      "x_m": -347.323144299211,
+      "y_m": -98.77730942890048,
+      "z_m": 14.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190376020",
+      "x_m": 358.90274689835496,
+      "y_m": 400.79015147686005,
+      "z_m": 12.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190378142",
+      "x_m": 518.2511295173317,
+      "y_m": 311.2327793985605,
+      "z_m": 10.3,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516412204",
+      "x_m": 726.4671129720518,
+      "y_m": -761.7755177803338,
+      "z_m": 14.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190374335",
+      "x_m": 314.8706940719858,
+      "y_m": 406.92974523454905,
+      "z_m": 11.7,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517477775",
+      "x_m": 639.2807502862997,
+      "y_m": -195.0659206416458,
+      "z_m": 12.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517120045",
+      "x_m": -293.0717418715358,
+      "y_m": -397.69510943442583,
+      "z_m": 18.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516722134",
+      "x_m": 144.36526211025193,
+      "y_m": -871.7292853593826,
+      "z_m": 16.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517119997",
+      "x_m": -497.0358602385968,
+      "y_m": -378.24738262221217,
+      "z_m": 18.0,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516273537",
+      "x_m": 236.18814067635685,
+      "y_m": -211.97844749875367,
+      "z_m": 13.600000000000001,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "583515370",
+      "x_m": -619.7375116564799,
+      "y_m": -155.66009877435863,
+      "z_m": 15.8,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516721943",
+      "x_m": 787.8086791669484,
+      "y_m": -727.9642841257155,
+      "z_m": 15.700000000000001,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516316758",
+      "x_m": -575.6633837050758,
+      "y_m": -631.2007877025753,
+      "z_m": 19.0,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190380272",
+      "x_m": 854.4909242254216,
+      "y_m": 267.53505620732903,
+      "z_m": 11.100000000000001,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517121771",
+      "x_m": 193.80703672301024,
+      "y_m": -85.07515244185925,
+      "z_m": 12.8,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516316653",
+      "x_m": -751.7545387644786,
+      "y_m": -467.8290415070951,
+      "z_m": 21.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "581618047",
+      "x_m": -886.1979423437733,
+      "y_m": -360.2697163261473,
+      "z_m": 22.8,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516316654",
+      "x_m": -739.144866928691,
+      "y_m": -468.97316841967404,
+      "z_m": 20.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517670193",
+      "x_m": 501.4181039845571,
+      "y_m": -171.36422658339143,
+      "z_m": 11.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517477853",
+      "x_m": 807.5401179508772,
+      "y_m": -339.46489529311657,
+      "z_m": 11.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190380324",
+      "x_m": 889.8339287434937,
+      "y_m": 129.5193768516183,
+      "z_m": 11.3,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190375952",
+      "x_m": 469.7218057208229,
+      "y_m": 243.9503586962819,
+      "z_m": 10.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517121776",
+      "x_m": 217.2777009678539,
+      "y_m": -108.52741054072976,
+      "z_m": 12.9,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517477925",
+      "x_m": 869.4000066886656,
+      "y_m": -201.79642059467733,
+      "z_m": 11.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190703870",
+      "x_m": 715.1855927876895,
+      "y_m": 18.64311356842518,
+      "z_m": 10.7,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516722072",
+      "x_m": 456.0969866772648,
+      "y_m": -854.6366692520678,
+      "z_m": 15.9,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516508453",
+      "x_m": -187.23847556882538,
+      "y_m": -894.5889625325799,
+      "z_m": 18.700000000000003,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517122574",
+      "x_m": -606.1370920347981,
+      "y_m": -412.6579235047102,
+      "z_m": 17.8,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "583515363",
+      "x_m": -670.9561026000883,
+      "y_m": -176.4426143039018,
+      "z_m": 16.200000000000003,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517119864",
+      "x_m": -317.1285947323777,
+      "y_m": -312.2351385653019,
+      "z_m": 16.700000000000003,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190376536",
+      "x_m": 426.2180912246695,
+      "y_m": 156.36218898929656,
+      "z_m": 11.600000000000001,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190374458",
+      "x_m": 119.32322310644668,
+      "y_m": 67.43427633494139,
+      "z_m": 12.3,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517120007",
+      "x_m": -476.4740147853736,
+      "y_m": -324.15224343165755,
+      "z_m": 16.9,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516763351",
+      "x_m": 146.1336315482622,
+      "y_m": -593.3606877215207,
+      "z_m": 16.3,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517120019",
+      "x_m": -411.1593428363558,
+      "y_m": -348.27871708385646,
+      "z_m": 16.9,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516721969",
+      "x_m": 840.3851433827076,
+      "y_m": -862.3299920223653,
+      "z_m": 14.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517121760",
+      "x_m": 398.4733883392764,
+      "y_m": -3.9974857084453106,
+      "z_m": 12.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517475929",
+      "x_m": 796.0562290251255,
+      "y_m": -437.9790754802525,
+      "z_m": 11.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190529354",
+      "x_m": -602.3787830553483,
+      "y_m": 461.7035687658936,
+      "z_m": 10.8,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190534411",
+      "x_m": -862.7730520225596,
+      "y_m": 311.0932630971074,
+      "z_m": 15.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190375936",
+      "x_m": 429.7918169258628,
+      "y_m": 190.26829148456454,
+      "z_m": 11.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517119956",
+      "x_m": -512.899950413499,
+      "y_m": -213.92219343408942,
+      "z_m": 16.0,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517119903",
+      "x_m": -355.4304483276792,
+      "y_m": -238.88231352716684,
+      "z_m": 18.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516305277",
+      "x_m": 546.4885829060804,
+      "y_m": -675.1416285876185,
+      "z_m": 14.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516316850",
+      "x_m": -391.7280721650459,
+      "y_m": -670.1661875806749,
+      "z_m": 19.3,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517119908",
+      "x_m": -403.03389254712965,
+      "y_m": -123.36889400705695,
+      "z_m": 16.8,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516305551",
+      "x_m": 19.039069156977348,
+      "y_m": -658.9101829268038,
+      "z_m": 16.6,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517477829",
+      "x_m": 711.4144958748948,
+      "y_m": -293.3904987759888,
+      "z_m": 12.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190535148",
+      "x_m": -692.8893085326999,
+      "y_m": 384.74286451004446,
+      "z_m": 13.2,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517120069",
+      "x_m": -224.07224669354036,
+      "y_m": -364.3435006905347,
+      "z_m": 15.9,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190373261",
+      "x_m": -221.5139966448769,
+      "y_m": 121.65379360504448,
+      "z_m": 12.0,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517475969",
+      "x_m": 761.6690582088195,
+      "y_m": -524.4511861708015,
+      "z_m": 13.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190534955",
+      "x_m": -774.2755096753826,
+      "y_m": 26.048533339053392,
+      "z_m": 16.8,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517119893",
+      "x_m": -252.48243894823827,
+      "y_m": -238.8127113506198,
+      "z_m": 15.700000000000001,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517121761",
+      "x_m": 416.27576231595594,
+      "y_m": 9.966176828369498,
+      "z_m": 11.2,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516316548",
+      "x_m": -852.6153021433856,
+      "y_m": -625.0924899298698,
+      "z_m": 24.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190375940",
+      "x_m": 489.0470699921716,
+      "y_m": 369.1960509996861,
+      "z_m": 11.3,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517122577",
+      "x_m": -582.752761505777,
+      "y_m": -400.07099856995046,
+      "z_m": 17.8,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516722056",
+      "x_m": 568.1063617215259,
+      "y_m": -817.3126492537558,
+      "z_m": 14.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516305629",
+      "x_m": -187.69470482692122,
+      "y_m": -536.4441861659288,
+      "z_m": 18.200000000000003,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516305628",
+      "x_m": -191.08524769952055,
+      "y_m": -556.0740879029036,
+      "z_m": 18.0,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517475961",
+      "x_m": 714.6809471789747,
+      "y_m": -504.85379468277097,
+      "z_m": 13.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517476038",
+      "x_m": 814.5179164074361,
+      "y_m": -582.1067271400243,
+      "z_m": 14.6,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516316879",
+      "x_m": -139.12102405005135,
+      "y_m": -696.9453799631447,
+      "z_m": 16.6,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517119932",
+      "x_m": -527.3227441452909,
+      "y_m": -112.1561238411814,
+      "z_m": 16.1,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517476009",
+      "x_m": 746.6143894376,
+      "y_m": -639.2565213870257,
+      "z_m": 15.0,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516316835",
+      "x_m": -463.6560263023712,
+      "y_m": -688.0162881165743,
+      "z_m": 19.0,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517121816",
+      "x_m": -275.5892694615759,
+      "y_m": -116.16345532797277,
+      "z_m": 15.700000000000001,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517475947",
+      "x_m": 686.106915601762,
+      "y_m": -454.3941399268806,
+      "z_m": 14.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516722066",
+      "x_m": 531.4436724570114,
+      "y_m": -885.8156596645713,
+      "z_m": 15.8,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190376578",
+      "x_m": 479.64996182592586,
+      "y_m": 176.03276676125824,
+      "z_m": 10.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517477815",
+      "x_m": 670.5743729459355,
+      "y_m": -329.7964754551649,
+      "z_m": 12.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190375899",
+      "x_m": 341.08368076675106,
+      "y_m": 302.54935172200203,
+      "z_m": 10.9,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517477960",
+      "x_m": 844.8125655294862,
+      "y_m": -237.8222195301205,
+      "z_m": 10.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517119772",
+      "x_m": -21.436351322336122,
+      "y_m": -315.7514551002532,
+      "z_m": 15.1,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516305606",
+      "x_m": -264.02325586485676,
+      "y_m": -590.064405567944,
+      "z_m": 17.9,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "191036248",
+      "x_m": 345.37668238556944,
+      "y_m": -14.962419629096985,
+      "z_m": 12.2,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190380254",
+      "x_m": 862.4922731809784,
+      "y_m": 186.4749343879521,
+      "z_m": 11.7,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517119827",
+      "x_m": -254.20473014423624,
+      "y_m": -305.2011911999434,
+      "z_m": 16.9,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190374377",
+      "x_m": 167.34432583581656,
+      "y_m": 278.9728418625891,
+      "z_m": 10.9,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190534663",
+      "x_m": -832.032528279582,
+      "y_m": 144.04264689609408,
+      "z_m": 14.0,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190376529",
+      "x_m": 402.5897946312325,
+      "y_m": 151.81158037483692,
+      "z_m": 11.3,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516762864",
+      "x_m": 362.2977417707443,
+      "y_m": -292.31667674705386,
+      "z_m": 13.2,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516722100",
+      "x_m": 257.526392434258,
+      "y_m": -867.5016294196248,
+      "z_m": 17.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190375918",
+      "x_m": 449.41789504513144,
+      "y_m": 197.78421462327242,
+      "z_m": 11.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190377028",
+      "x_m": 459.5867367484607,
+      "y_m": 79.04520688578486,
+      "z_m": 11.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517475850",
+      "x_m": 885.4463281150674,
+      "y_m": -736.9550082944334,
+      "z_m": 13.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190374388",
+      "x_m": 227.61743130115792,
+      "y_m": 296.24587381258607,
+      "z_m": 10.600000000000001,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516762829",
+      "x_m": 431.5093670019414,
+      "y_m": -349.4091370049864,
+      "z_m": 13.600000000000001,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517119739",
+      "x_m": 306.3768921548035,
+      "y_m": -121.79927179962397,
+      "z_m": 12.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516316610",
+      "x_m": -875.1894945062231,
+      "y_m": -451.62009380944073,
+      "z_m": 23.7,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516305638",
+      "x_m": -187.98892224952579,
+      "y_m": -431.03803462162614,
+      "z_m": 16.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517122537",
+      "x_m": -730.7620938005857,
+      "y_m": -275.0344870649278,
+      "z_m": 18.0,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190535226",
+      "x_m": -632.9351323228329,
+      "y_m": 226.89000679552555,
+      "z_m": 12.3,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516305298",
+      "x_m": 509.8344984417781,
+      "y_m": -714.9150524884462,
+      "z_m": 15.700000000000001,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190535203",
+      "x_m": -696.7737630212214,
+      "y_m": 314.2338106222451,
+      "z_m": 12.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516763055",
+      "x_m": 600.927013453329,
+      "y_m": -543.5932938680053,
+      "z_m": 13.600000000000001,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190373308",
+      "x_m": 119.85632307780907,
+      "y_m": 325.445822622627,
+      "z_m": 11.2,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517670151",
+      "x_m": 627.8860521113966,
+      "y_m": -99.7324064169079,
+      "z_m": 11.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190529305",
+      "x_m": -441.49301325157285,
+      "y_m": 267.56775057315826,
+      "z_m": 12.8,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517120033",
+      "x_m": -363.4839294278063,
+      "y_m": -360.3785148784518,
+      "z_m": 17.8,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516508445",
+      "x_m": -107.9237299739616,
+      "y_m": -897.4120536744595,
+      "z_m": 19.1,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517121792",
+      "x_m": -101.7999480344588,
+      "y_m": 100.8773620724678,
+      "z_m": 14.6,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190374460",
+      "x_m": 210.04621757334098,
+      "y_m": 351.582668364048,
+      "z_m": 10.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190373272",
+      "x_m": 208.00465079653077,
+      "y_m": 446.47707037627697,
+      "z_m": 11.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190378166",
+      "x_m": 531.811928861076,
+      "y_m": 193.1719447299838,
+      "z_m": 10.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517120065",
+      "x_m": -177.2999164222274,
+      "y_m": -373.3218024354428,
+      "z_m": 16.0,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "597403518",
+      "x_m": -32.64063426409848,
+      "y_m": -138.3192917779088,
+      "z_m": 15.700000000000001,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190378223",
+      "x_m": 538.9096480670851,
+      "y_m": 180.9267436787486,
+      "z_m": 9.7,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "603538315",
+      "x_m": -328.88118840404786,
+      "y_m": -487.2586486674845,
+      "z_m": 17.700000000000003,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "583525572",
+      "x_m": -784.9978521431331,
+      "y_m": -130.28077138587832,
+      "z_m": 16.9,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516273503",
+      "x_m": 276.9127802855801,
+      "y_m": -378.1900269500911,
+      "z_m": 13.2,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190534752",
+      "x_m": -564.6703501150478,
+      "y_m": 131.53477822057903,
+      "z_m": 13.9,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517122549",
+      "x_m": -706.3098803116009,
+      "y_m": -325.4459803774953,
+      "z_m": 17.9,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516305471",
+      "x_m": 106.14737794129178,
+      "y_m": -674.0455738715827,
+      "z_m": 15.600000000000001,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516721970",
+      "x_m": 859.6799456331646,
+      "y_m": -876.389007339254,
+      "z_m": 15.700000000000001,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "191036238",
+      "x_m": 370.8867093381705,
+      "y_m": 0.9044059403240681,
+      "z_m": 12.2,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190378201",
+      "x_m": 548.5791702533606,
+      "y_m": 198.42125006765127,
+      "z_m": 9.7,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516305604",
+      "x_m": -268.07437656994443,
+      "y_m": -617.850022431463,
+      "z_m": 17.700000000000003,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190373232",
+      "x_m": 113.69917033752427,
+      "y_m": 313.62018209695816,
+      "z_m": 11.100000000000001,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190371966",
+      "x_m": -72.69265155005269,
+      "y_m": 385.8031206205487,
+      "z_m": 11.3,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "597408064",
+      "x_m": -63.084477881668136,
+      "y_m": -743.8770751133561,
+      "z_m": 17.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517475875",
+      "x_m": 874.8366322640795,
+      "y_m": -484.7317847646773,
+      "z_m": 11.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190373296",
+      "x_m": 185.1629907109309,
+      "y_m": 366.6913491524756,
+      "z_m": 12.3,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190374462",
+      "x_m": 272.7054625048768,
+      "y_m": 397.30701687559485,
+      "z_m": 11.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517477963",
+      "x_m": 839.4546059080167,
+      "y_m": -256.4215264208615,
+      "z_m": 12.3,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190377015",
+      "x_m": 444.1099379817024,
+      "y_m": 87.41833850741386,
+      "z_m": 10.8,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "190376527",
+      "x_m": 444.03160460828803,
+      "y_m": 127.6852700188756,
+      "z_m": 11.5,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "517477888",
+      "x_m": 832.8929925996345,
+      "y_m": -198.9238331504166,
+      "z_m": 11.4,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    },
+    {
+      "building_id": "516316697",
+      "x_m": -532.2298459691228,
+      "y_m": -519.869619987905,
+      "z_m": 19.3,
+      "building_height_m": 6.0,
+      "height_source": "assumed_default"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "created_utc": "2026-12-04T16:33:28.044925+00:00",
+  "status": "synthetic visual only, G2 FAIL",
+  "count": 100000,
+  "render_method": "28 detailed figures + 99972 colored GPU points, not RT geometry",
+  "validation": "notebook handler executed; widget holds 99972 points and 28 figures, Sionna objects unchanged; browser performance/visibility not tested",
+  "sha256": {
+    "palu_scene_100k.ipynb": "d74b26698ab993078affa8ac93cbc5cc9fe723d615c2a310dc4543aa32d67831",
+    "scripts\\palu_population_overlay.py": "c057d9f3061b32ed8c924b5168665f4b0435d0f09503b26eacf8a8e465eb320c",
+    "data\\palu\\assumptions.json": "053e6e1532cbb687ee26355d0dd5e3a84854eea379f6774456398bd432e31b1e"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "created_utc": "2026-12-04T16:27:44.962682+00:00",
+  "status": "fictional preview overlay; G2 FAIL; not radio",
+  "counts": {
+    "total": 28,
+    "roof_arms_up": 8,
+    "ground_lying": 20,
+    "blue": 14,
+    "pink": 14
+  },
+  "tests": "notebook handler creates preview with two people meshes; scene object count remains four; browser visual rendering not checked",
+  "sha256": {
+    "palu_scene_people.ipynb": "b2c9d74beb5bee969edbbbc5631d3da8f929f846317045fadea616b74843679f",
+    "scripts\\palu_people_overlay.py": "0df33d579a1ecdfeaf795d58cdf799b084b3d33b33a044ab73e5fd5e077130b1",
+    "output\\palu_people_overlay_20261204\\illustrative_people.json": "34f44465603c647af032b3becd9b98d45b394c84c4adb09b1e86f9ed0f77be9c",
+    "data\\palu\\assumptions.json": "7203a7c063e2d95e1e288a60be93a0c9d69f863219efd94b858ce151a348e20b"
+  }
+}

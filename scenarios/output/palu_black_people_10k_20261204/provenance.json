@@ -1,0 +1,10 @@
+{
+  "created_utc": "2026-12-04T16:45:44.485115+00:00",
+  "status": "synthetic visual only, G2 FAIL",
+  "test": "notebook handler creates 9972 instanced + 28 detailed figures, RT object count unchanged; browser rendering not verified",
+  "sha256": {
+    "palu_scene_people_black_10k.ipynb": "32a6414a310eb2d7482be01300c1568ca1bbd61e941072f3c108bfdfe7efcb4d",
+    "scripts\\palu_black_people_overlay.py": "357cedcd9f75cbb9e510a77a6f91d9034cc6e7a6f58cdbdb440b0c3579dd1725",
+    "data\\palu\\assumptions.json": "fcfce5bdcd92d00a86dd1a4ed95320eb9574760b33ded0f57c0458e7da157b35"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-12-04T16:59:05.618963+00:00",
+  "status": "synthetic visual only, G2 FAIL",
+  "test": "B0 notebook handler created one roof-only people mesh, 250 people on 250 distinct building IDs, ground people zero, RT scene object count 4; browser rendering not verified",
+  "sha256": {
+    "palu_scene_250_roof_only.ipynb": "5e597516f3b207ad6a016f29356c0a0d2eb8e0a8ca19f4ee071523e197e4cee8",
+    "scripts\\palu_roof_only_overlay.py": "1b3ea0f09b4aaa7c35304bbf8ddddf6fbf8f337d11576ef135c7e1de752a6bc4",
+    "scripts\\palu_rooftop_people.py": "20a393db954680d9045d269cf0abc62485936c82d2618bd80a2da2b89cffc15b",
+    "data\\palu\\assumptions.json": "ae841544958f254482e5ac48a071b8bd784b5a39d651a2bb11d1b5776c22dce0"
+  }
+}

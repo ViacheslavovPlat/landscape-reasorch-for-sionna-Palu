@@ -1,0 +1,238 @@
+{
+  "status": "fictional, decorative, no real people observed",
+  "seed": 20261204,
+  "people": [
+    {
+      "placement": "roof_arms_up",
+      "color_group": "boy",
+      "x_m": -320.8104096218012,
+      "y_m": -333.9287592843175,
+      "z_m": 16.8,
+      "building_id": "517119868",
+      "angle": 6.0277047148234235
+    },
+    {
+      "placement": "roof_arms_up",
+      "color_group": "girl",
+      "x_m": 403.95201138593256,
+      "y_m": 162.2751019410789,
+      "z_m": 11.3,
+      "building_id": "190376591",
+      "angle": 5.405582563284708
+    },
+    {
+      "placement": "roof_arms_up",
+      "color_group": "boy",
+      "x_m": 450.37360475223977,
+      "y_m": -254.53642541915178,
+      "z_m": 12.4,
+      "building_id": "517670229",
+      "angle": 1.3708629753314445
+    },
+    {
+      "placement": "roof_arms_up",
+      "color_group": "girl",
+      "x_m": 203.10098010650836,
+      "y_m": -188.7787723671645,
+      "z_m": 13.5,
+      "building_id": "516273538",
+      "angle": 1.7495707962994604
+    },
+    {
+      "placement": "roof_arms_up",
+      "color_group": "boy",
+      "x_m": -387.4222376635298,
+      "y_m": -372.62195787392557,
+      "z_m": 17.8,
+      "building_id": "517120034",
+      "angle": 1.8637031788496723
+    },
+    {
+      "placement": "roof_arms_up",
+      "color_group": "girl",
+      "x_m": -236.09317188803107,
+      "y_m": -483.4518347978592,
+      "z_m": 17.9,
+      "building_id": "516305634",
+      "angle": 1.4388643885324284
+    },
+    {
+      "placement": "roof_arms_up",
+      "color_group": "boy",
+      "x_m": 280.6131768684136,
+      "y_m": 439.7809313777834,
+      "z_m": 11.8,
+      "building_id": "190374451",
+      "angle": 6.1404088896162206
+    },
+    {
+      "placement": "roof_arms_up",
+      "color_group": "girl",
+      "x_m": 359.2664234829135,
+      "y_m": 120.46005802974105,
+      "z_m": 10.8,
+      "building_id": "190377012",
+      "angle": 0.08819314394142334
+    },
+    {
+      "placement": "ground_lying",
+      "color_group": "boy",
+      "x_m": -39.43956103164237,
+      "y_m": -392.8717952091247,
+      "z_m": 10.850000000000001,
+      "angle": 1.1555843100366041
+    },
+    {
+      "placement": "ground_lying",
+      "color_group": "girl",
+      "x_m": 20.209497350966558,
+      "y_m": -148.642328184098,
+      "z_m": 8.450000000000001,
+      "angle": 4.043314526478437
+    },
+    {
+      "placement": "ground_lying",
+      "color_group": "boy",
+      "x_m": 22.51908240886405,
+      "y_m": -362.9267241768539,
+      "z_m": 9.05,
+      "angle": 1.8190525028795226
+    },
+    {
+      "placement": "ground_lying",
+      "color_group": "girl",
+      "x_m": 255.1184605549788,
+      "y_m": -396.5021335761994,
+      "z_m": 8.05,
+      "angle": 1.112882676310637
+    },
+    {
+      "placement": "ground_lying",
+      "color_group": "boy",
+      "x_m": -299.3755965718301,
+      "y_m": 478.2685062661767,
+      "z_m": 4.250000000000001,
+      "angle": 2.676110783429418
+    },
+    {
+      "placement": "ground_lying",
+      "color_group": "girl",
+      "x_m": -378.7901842389256,
+      "y_m": -150.66489403694868,
+      "z_m": 10.850000000000001,
+      "angle": 2.655553729862155
+    },
+    {
+      "placement": "ground_lying",
+      "color_group": "boy",
+      "x_m": 406.4243692950113,
+      "y_m": -231.629968367517,
+      "z_m": 7.050000000000001,
+      "angle": 3.5845282447315356
+    },
+    {
+      "placement": "ground_lying",
+      "color_group": "girl",
+      "x_m": -137.8419018597342,
+      "y_m": -81.0104198306799,
+      "z_m": 8.450000000000001,
+      "angle": 6.068129301334287
+    },
+    {
+      "placement": "ground_lying",
+      "color_group": "boy",
+      "x_m": 368.9591931827599,
+      "y_m": -479.5433432981372,
+      "z_m": 8.75,
+      "angle": 2.526040739262867
+    },
+    {
+      "placement": "ground_lying",
+      "color_group": "girl",
+      "x_m": 200.05226759880316,
+      "y_m": 58.904341872781515,
+      "z_m": 5.950000000000001,
+      "angle": 3.817400157801789
+    },
+    {
+      "placement": "ground_lying",
+      "color_group": "boy",
+      "x_m": 466.65302648581564,
+      "y_m": 123.62186538986862,
+      "z_m": 5.750000000000001,
+      "angle": 1.6297469345318059
+    },
+    {
+      "placement": "ground_lying",
+      "color_group": "girl",
+      "x_m": 475.4855818330543,
+      "y_m": 122.91939433850348,
+      "z_m": 5.750000000000001,
+      "angle": 2.2262371333619364
+    },
+    {
+      "placement": "ground_lying",
+      "color_group": "boy",
+      "x_m": -138.17269519460388,
+      "y_m": -80.81937428936362,
+      "z_m": 8.450000000000001,
+      "angle": 5.825256460535631
+    },
+    {
+      "placement": "ground_lying",
+      "color_group": "girl",
+      "x_m": -342.64205045835115,
+      "y_m": 341.9197581987828,
+      "z_m": 5.15,
+      "angle": 5.89336559234769
+    },
+    {
+      "placement": "ground_lying",
+      "color_group": "boy",
+      "x_m": -63.99355042015668,
+      "y_m": -114.29693663306534,
+      "z_m": 10.55,
+      "angle": 4.3621906671529525
+    },
+    {
+      "placement": "ground_lying",
+      "color_group": "girl",
+      "x_m": -477.28530996257905,
+      "y_m": 227.08749925903976,
+      "z_m": 6.550000000000001,
+      "angle": 5.372690967411263
+    },
+    {
+      "placement": "ground_lying",
+      "color_group": "boy",
+      "x_m": 43.461047046701424,
+      "y_m": -109.53811193443835,
+      "z_m": 8.55,
+      "angle": 5.880863975733733
+    },
+    {
+      "placement": "ground_lying",
+      "color_group": "girl",
+      "x_m": -10.52267251117155,
+      "y_m": -485.6169189233333,
+      "z_m": 10.05,
+      "angle": 1.0621658370871736
+    },
+    {
+      "placement": "ground_lying",
+      "color_group": "boy",
+      "x_m": -8.992947032675147,
+      "y_m": -27.92713369242847,
+      "z_m": 6.15,
+      "angle": 3.1189384186962528
+    },
+    {
+      "placement": "ground_lying",
+      "color_group": "girl",
+      "x_m": -42.58933553250972,
+      "y_m": -254.25675704702735,
+      "z_m": 8.55,
+      "angle": 2.5611977866288886
+    }
+  ]
+}
