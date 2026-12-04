@@ -1,0 +1,50 @@
+{
+  "created_utc": "2026-12-04T17:05:33.576900+00:00",
+  "status": "visual only; no transmitter; G2 FAIL",
+  "placement": {
+    "x_utm_m": 818375,
+    "y_utm_m": 9902025,
+    "x_local_m": 875,
+    "y_local_m": 525,
+    "base_z_m": 3.8000000000000003,
+    "height_m": 9.0,
+    "nearest_building_m": 80.68766497352658,
+    "distance_from_distant_corner_m": 355.0352095215346,
+    "distant_corner": {
+      "x": 818380,
+      "y": 9902380,
+      "nearest_building_m": 431.86265365334253
+    },
+    "all_corners": [
+      {
+        "x": 816620,
+        "y": 9900620,
+        "nearest_building_m": 0.0
+      },
+      {
+        "x": 818380,
+        "y": 9900620,
+        "nearest_building_m": 0.0
+      },
+      {
+        "x": 816620,
+        "y": 9902380,
+        "nearest_building_m": 140.01150205636262
+      },
+      {
+        "x": 818380,
+        "y": 9902380,
+        "nearest_building_m": 431.86265365334253
+      }
+    ],
+    "candidate_count": 545,
+    "location_status": "visual hypothesis; no actual tower or operating site confirmed"
+  },
+  "test": "notebook handler creates tower and boundary overlays; 250 roof figures remain; RT object count unchanged; browser rendering not verified",
+  "sha256": {
+    "palu_scene_tower.ipynb": "48ed0169c6b96611b99b13b9128a92b1a9538e8a4b171c64e401074e61ac0550",
+    "scripts\\palu_visual_tower.py": "53813906b68182ffc99f2f029befe60698613371239aaaca8b9c121f2934030f",
+    "output\\palu_visual_tower_20261204\\tower_visual.ply": "e2fc85717794d129f3974ff9ccf4597929e943e8913c557399eefb44ab2d179b",
+    "data\\palu\\assumptions.json": "8303e35b58afa7dc0d25ee61ec1bb9cc30510132be327201f23e863acf6860e1"
+  }
+}

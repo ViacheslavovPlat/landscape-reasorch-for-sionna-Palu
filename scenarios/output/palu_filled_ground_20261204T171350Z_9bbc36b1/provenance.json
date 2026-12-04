@@ -1,0 +1,31 @@
+{
+  "status": "experimental visual-only; G2 FAIL; not for radio",
+  "method": "polygonize existing terrain triangles with 0.03m precision; find enclosed holes; exclude water plus 0.2m margin; constrained triangulation with nearest boundary heights plus 0.02m graphic offset",
+  "holes_filled": 16,
+  "filled_area_m2": 12329.199900000025,
+  "triangles": 33,
+  "dropped_degenerate": 0,
+  "max_boundary_distance_m": 0.01984443859533465,
+  "warning": "fills gaps with estimated heights; not new ground measurements; outer-edge gaps may remain; water areas and north coast remain excluded",
+  "base_scene": "D:\\Drone_Sim_Sionna\\scenarios\\output\\palu_terrain_perimeter_20261204T170802Z_6c665f00",
+  "water_file": "D:\\Drone_Sim_Sionna\\scenarios\\output\\palu_smooth_coast_20261204T160812Z_0a1910ab\\coast_comparison.geojson",
+  "water_sha256": "851085fe6f84f9fad447a3bbed0eda463bd9ca6832f2e6cb28f65f042581c3a5",
+  "files_sha256": {
+    "A.xml": "2dc22cc55f8b3f375ab168093a8531076d4126525d2d564d18694be26fdfd2e5",
+    "A_buildings.ply": "064dd3512a342cc67a6918ee9f8cd9f21ca0fc0aed2f49c602eeac13983bd4d5",
+    "B0.xml": "426be570d170d81ec85dc9bcabcb87a6f0eab327a8c488c9a55f10fe530c3207",
+    "B0_buildings.ply": "921144058340ecb0b91eb8a67246dc2df168bb9e6f3f1358a47c0834c035b376",
+    "B1.xml": "09825cddc08ce523a310249ee28a11f6839871cfb52aaca2f1a78e3caac766ed",
+    "B1_buildings.ply": "921144058340ecb0b91eb8a67246dc2df168bb9e6f3f1358a47c0834c035b376",
+    "B1_rubble.ply": "77f28b636fa71726f4f7ac2212659c85c845bc6636a89629d5832e01c9e7e1dd",
+    "B2.xml": "94f25315fffd0fcef1a3997e571d5d1faf3f42bfdec2e7ef66508d7baacd4693",
+    "B2_buildings.ply": "921144058340ecb0b91eb8a67246dc2df168bb9e6f3f1358a47c0834c035b376",
+    "B2_rubble.ply": "f4db243f0ab92c9e4128e2193cb123cdf4678884c123b37dd5da0b4b2b905442",
+    "roads.ply": "8fe25fc8c432adf7ab41d4c9cfc569e33dbe596f9a8876c2afa72386388af24a",
+    "shore_banks.ply": "d52c94b0705dd22b63b097272cb4e1a8ccf7285dac1b7e1c46435bff98b20763",
+    "terrain.ply": "9462675ccd81957a216141229757d915eb8485a48c7c0cc853163e813f1cf00a",
+    "terrain_patches.ply": "b2733f8cf7a7c5e320399d6eeff81470574ebce336314bdc1ff16e6543b5c12c",
+    "terrain_perimeter.ply": "35ef00f80fbffa3d0fe7ef34a2c935743cd9d140f70c663344b8ce7d4aa0c655",
+    "water_overlay.ply": "c24c3cde5b51cea39d4cbe68d3502a6e7450bfe0b820bda3e09aef1a5952925d"
+  }
+}

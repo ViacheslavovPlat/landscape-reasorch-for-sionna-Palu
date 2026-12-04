@@ -1,0 +1,52 @@
+{
+  "status": "experimental visual only; G2 FAIL; not for radio",
+  "source_scene": "D:\\Drone_Sim_Sionna\\scenarios\\output\\palu_soft_bank_windows_20261204T162016Z_e5feaded",
+  "additional_strip_m_assumption": 400,
+  "sides": "west east south; never north of existing scene; coastline and water geometry unchanged",
+  "coast_exclusion_distance_m_assumption": 30,
+  "method": "sample GEDTM corner mean, add valid class1 cells outside 1800m scene, exclude AOI water side and cells within 30m coastline; no new terrain cells added north",
+  "outer_bounds_UTM_m": [
+    816200,
+    9900200,
+    818800,
+    9902400
+  ],
+  "stats": {
+    "land_cells": 2802,
+    "skipped_coast_or_water": 39,
+    "skipped_nodata_or_unknown": 290
+  },
+  "skipped_north_edge_crossing_cells": 0,
+  "faces": 5604,
+  "dropped_degenerate_faces": 0,
+  "source_sha256": {
+    "dem": "5f5f4b506f2c728eadf3df1782b0968c25ba89e45c424f5fcba6e622a06dfab6",
+    "mask": "858aac9391bb7b371836f300960ad4b268eaf7145c9343ec75b62620c99b043f",
+    "emsr": "fed7cc6858ba011281eee7e7e1828b98ddfbb86eca97ee16b43d816328dd3452"
+  },
+  "limitations": [
+    "400m width is visual assumption",
+    "hypothetical coastwater and raw water class not validated",
+    "outer ground lacks buildings roads",
+    "perimeter cells outside AOI and water/unknown are omitted",
+    "existing shoreline, water and blue overlay are not changed",
+    "not a radio scene"
+  ],
+  "files_sha256": {
+    "A.xml": "890e7b8f07abd7b4cee60e9f5a865dd3e6f94d399c6bc60f8c3bcedc8d6af2ca",
+    "A_buildings.ply": "064dd3512a342cc67a6918ee9f8cd9f21ca0fc0aed2f49c602eeac13983bd4d5",
+    "B0.xml": "75b64a3be6e9d377f7c6d9b5ae2e52a7f30f8ed199fffbdeb94764c6322bbfee",
+    "B0_buildings.ply": "921144058340ecb0b91eb8a67246dc2df168bb9e6f3f1358a47c0834c035b376",
+    "B1.xml": "f76a57be7be76ff35ebb973fcf99c91e05210fa0e57a0fcd30567cc41f0b386a",
+    "B1_buildings.ply": "921144058340ecb0b91eb8a67246dc2df168bb9e6f3f1358a47c0834c035b376",
+    "B1_rubble.ply": "77f28b636fa71726f4f7ac2212659c85c845bc6636a89629d5832e01c9e7e1dd",
+    "B2.xml": "65760f7f3fb652d18ac407480ba75f0f87c02a2f8a822cd193a15206f057fb96",
+    "B2_buildings.ply": "921144058340ecb0b91eb8a67246dc2df168bb9e6f3f1358a47c0834c035b376",
+    "B2_rubble.ply": "f4db243f0ab92c9e4128e2193cb123cdf4678884c123b37dd5da0b4b2b905442",
+    "roads.ply": "8fe25fc8c432adf7ab41d4c9cfc569e33dbe596f9a8876c2afa72386388af24a",
+    "shore_banks.ply": "d52c94b0705dd22b63b097272cb4e1a8ccf7285dac1b7e1c46435bff98b20763",
+    "terrain.ply": "9462675ccd81957a216141229757d915eb8485a48c7c0cc853163e813f1cf00a",
+    "terrain_perimeter.ply": "35ef00f80fbffa3d0fe7ef34a2c935743cd9d140f70c663344b8ce7d4aa0c655",
+    "water_overlay.ply": "c24c3cde5b51cea39d4cbe68d3502a6e7450bfe0b820bda3e09aef1a5952925d"
+  }
+}

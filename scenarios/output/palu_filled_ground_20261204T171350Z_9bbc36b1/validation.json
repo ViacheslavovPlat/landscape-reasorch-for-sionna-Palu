@@ -1,0 +1,42 @@
+{
+  "status": "PASS detected enclosed non-water holes fixed; visual-only; no coverage",
+  "remaining_enclosed_holes_nonwater_gt_1m2": 0,
+  "patch_water_overlap_m2": 0.0,
+  "variants": {
+    "A": [
+      "buildings",
+      "ground",
+      "roads_visual",
+      "shore_banks",
+      "terrain_patches",
+      "terrain_perimeter"
+    ],
+    "B0": [
+      "buildings",
+      "ground",
+      "roads_visual",
+      "shore_banks",
+      "terrain_patches",
+      "terrain_perimeter"
+    ],
+    "B1": [
+      "buildings",
+      "ground",
+      "roads_visual",
+      "rubble",
+      "shore_banks",
+      "terrain_patches",
+      "terrain_perimeter"
+    ],
+    "B2": [
+      "buildings",
+      "ground",
+      "roads_visual",
+      "rubble",
+      "shore_banks",
+      "terrain_patches",
+      "terrain_perimeter"
+    ]
+  },
+  "note": "open boundary gaps and sub-1m2 holes not tested as closed holes"
+}

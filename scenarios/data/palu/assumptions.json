@@ -813,5 +813,61 @@
     "height_approx_m": 1.8,
     "placement": "8 previous roof figures plus 242 selected distinct undestroyed/ambiguous-excluded roofs; no actual observations",
     "limitation": "browser rendering not verified; positions based on assumed building heights and GEDTM"
+  },
+  "visual_tower_buffer_20261204": {
+    "status": "hypothetical visual only; no confirmed tower, no TX, G2 FAIL",
+    "height_m": 9,
+    "height_source": "user confirmed tower height 2026-11-27",
+    "position_UTM50S_m": [
+      818375,
+      9902025
+    ],
+    "location_method": "select corner with greatest distance to nearest G1 building, then nearest 25m-grid dry unobstructed buffer candidate; minimum 10m to building; exclude assumed road and smoothed water",
+    "tower_shape": "illustrative red steel lattice, not measured",
+    "tower_base": "GEDTM sampled nearest pixel, unvalidated",
+    "outlines": "C3 and 1800m outer scene, yellow and pink lines at z=30m, display only",
+    "not_a_transmitter": true
+  },
+  "visual_terrain_perimeter_20261204": {
+    "status": "experimental visualization only; G2 FAIL; not for radio",
+    "extra_width_m": 400,
+    "extra_width_status": "visual assumption; three sides only",
+    "sides": "west east south; north coastal side unchanged",
+    "coastline_exclusion_buffer_m": 30,
+    "coastline_buffer_status": "visual precaution assumption, not measured",
+    "source": "GEDTM v1.1 nearest cell elevations, average adjacent finite raster pixels",
+    "water_class": "GEDTM class1 and AOI-side hypothesis; not validated",
+    "features": "additional area is terrain only; no buildings or roads added in extension",
+    "outputs": "output/palu_terrain_perimeter_20261204T170802Z_6c665f00/provenance.json"
+  },
+  "visual_filled_ground_20261204": {
+    "status": "experimental visual only; G2 FAIL; not for radio",
+    "patch_count": 16,
+    "patch_area_m2": 12329.2,
+    "method": "fill enclosed nonwater holes with triangulation using nearest terrain boundary heights; offset 0.02m for visualization",
+    "water": "exclude previous smoothed water hypothesis and 0.2m margin; no claim of actual shoreline",
+    "limitations": "interpolated patches are not measured terrain, open-edge gaps may remain, browser rendering not verified",
+    "tower": "previous 9m visual-only tower retained, camera zoom button added; not a transmitter"
+  },
+  "visual_yellow_tower_20261204": {
+    "status": "hypothetical visual only; no confirmed tower TX; G2 FAIL",
+    "position_UTM50S_m": [
+      818677.4700851046,
+      9900348.890610397
+    ],
+    "position_local_m": [
+      1177.4700851046214,
+      -1151.1093896037337
+    ],
+    "position_method": "approximate inverse projective transform from screenshot, guide corners at z30, parallax uncorrected; user visual verification required",
+    "height_range_m": [
+      16,
+      60
+    ],
+    "height_default_m": 30,
+    "height_default_status": "visual choice within user range, not measured",
+    "tower_base_z_m": 8.42956941856102,
+    "tower_base_source": "interpolated triangle of existing unvalidated perimeter mesh",
+    "radio_geometry": "not added, visual overlay only"
   }
 }

@@ -1,0 +1,37 @@
+{
+  "status": "all variants load, no RF run; viewer constructed, browser unverified",
+  "max_local_y_m": 891.6428833007812,
+  "triangles": 5604,
+  "objects": {
+    "A": [
+      "buildings",
+      "ground",
+      "roads_visual",
+      "shore_banks",
+      "terrain_perimeter"
+    ],
+    "B0": [
+      "buildings",
+      "ground",
+      "roads_visual",
+      "shore_banks",
+      "terrain_perimeter"
+    ],
+    "B1": [
+      "buildings",
+      "ground",
+      "roads_visual",
+      "rubble",
+      "shore_banks",
+      "terrain_perimeter"
+    ],
+    "B2": [
+      "buildings",
+      "ground",
+      "roads_visual",
+      "rubble",
+      "shore_banks",
+      "terrain_perimeter"
+    ]
+  }
+}

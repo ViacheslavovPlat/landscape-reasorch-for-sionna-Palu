@@ -1,0 +1,51 @@
+{
+  "created_utc": "2026-12-04T17:19:47.060490+00:00",
+  "status": "visual only; no confirmed TX; G2 FAIL",
+  "point": {
+    "x_local_m": 1177.4700851046214,
+    "y_local_m": -1151.1093896037337,
+    "base_z_m": 8.42956941856102,
+    "x_utm_m": 818677.4700851046,
+    "y_utm_m": 9900348.890610397,
+    "terrain_mesh": "terrain_perimeter.ply",
+    "status": "approximate position inferred from image; parallax not corrected",
+    "height_m": 30.0,
+    "height_range_m": [
+      16,
+      60
+    ],
+    "reference_height_m": 30,
+    "height_default_status": "assumed midpoint-ish adjustable choice, not measurement",
+    "original_height_m": 9.0
+  },
+  "screen_anchor_px": [
+    335,
+    640
+  ],
+  "screen_C3_corners_px": [
+    [
+      423,
+      139
+    ],
+    [
+      723,
+      93
+    ],
+    [
+      950,
+      186
+    ],
+    [
+      588,
+      275
+    ]
+  ],
+  "accuracy": "approximate, screenshot perspective and varying elevation not accounted for",
+  "tests": "notebook handler creates preview, slider tested at 16,30,60m, focus target updated, Sionna RT scene object count unchanged",
+  "sha256": {
+    "palu_scene_tower_yellow.ipynb": "a5be154930e081286452ff60c3a1503abf0e8a84e8686791486e5274bf498cde",
+    "scripts\\palu_selected_tower.py": "2dc1e5c65e226a2017ed3fc008545c485e3dfa88939011331f1e7fc36d8c5e53",
+    "output\\palu_yellow_tower_20261204\\tower_30m_visual.ply": "85b655c90c6f604cabdae6ccb10cf0534230b94aa0bc900369f6ab41971bc010",
+    "data\\palu\\assumptions.json": "eaef45ee2e3dd18e2bbb5c6f1bc40a247ab23b7a0d25b4ef7308e1a9765cbd29"
+  }
+}
