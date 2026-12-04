@@ -1,0 +1,35 @@
+{
+  "status": "PASS load and counts; preview widget constructed; browser unverified; no propagation",
+  "variants": {
+    "A": {
+      "scene_objects": [
+        "buildings",
+        "ground"
+      ],
+      "expected": 2
+    },
+    "B0": {
+      "scene_objects": [
+        "buildings",
+        "ground"
+      ],
+      "expected": 2
+    },
+    "B1": {
+      "scene_objects": [
+        "buildings",
+        "ground",
+        "rubble"
+      ],
+      "expected": 3
+    },
+    "B2": {
+      "scene_objects": [
+        "buildings",
+        "ground",
+        "rubble"
+      ],
+      "expected": 3
+    }
+  }
+}

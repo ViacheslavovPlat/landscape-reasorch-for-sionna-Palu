@@ -1,0 +1,721 @@
+{
+  "stage": 0,
+  "status": "ПРЕДПОЛОЖЕНИЕ: диагностический опыт, не параметры Палу",
+  "coordinate_system": "Локальные координаты встроенной сцены, метры, Z вверх; географическая привязка отсутствует",
+  "frequency_hz": 3500000000,
+  "tx_position_m": [
+    0,
+    0,
+    60
+  ],
+  "rx_position_m": [
+    0,
+    10,
+    60
+  ],
+  "position_rationale": "ПРЕДПОЛОЖЕНИЕ: высота 60 м выбрана выше всей сцены. Измеренная через scene.mi_scene.bbox() верхняя граница Z = 50.9438 м. Первая попытка на Z=10 м дала ноль допустимых прямых путей; причина отсутствия пути отдельно не исследована.",
+  "orientation_rad": [
+    0,
+    0,
+    0
+  ],
+  "tx_power_dbm": 0,
+  "array": {
+    "num_rows": 1,
+    "num_cols": 1,
+    "vertical_spacing": 0.5,
+    "horizontal_spacing": 0.5,
+    "pattern": "iso",
+    "polarization": "V",
+    "polarization_model": "tr38901_2"
+  },
+  "array_spacing_note": "Интервалы API заданы в длинах волн; при одной антенне не влияют на её размещение. Координаты геометрии — метры.",
+  "solver": {
+    "max_depth": 0,
+    "max_num_paths_per_src": 1000,
+    "samples_per_src": 1000,
+    "synthetic_array": true,
+    "los": true,
+    "specular_reflection": false,
+    "diffuse_reflection": false,
+    "refraction": false,
+    "diffraction": false,
+    "edge_diffraction": false,
+    "diffraction_lit_region": false,
+    "seed": 42
+  },
+  "deterministic": true,
+  "street_check": {
+    "status": "ПРЕДПОЛОЖЕНИЕ: диагностический уличный линк, не Палу",
+    "tx_xy_m": [
+      -20,
+      0
+    ],
+    "rx_xy_m": [
+      0,
+      0
+    ],
+    "antenna_height_above_floor_m": 1.5,
+    "floor_shape_id": "mesh-floor",
+    "position_source": "XY выбраны в свободном коридоре y=0 между AABB зданий установленной simple_street_canyon. Z пола измеряется из bbox mesh-floor при каждом запуске. Коридор и планарность пола проверяются программно.",
+    "max_depth": 1,
+    "samples_per_src": 100000,
+    "max_num_paths_per_src": 10000,
+    "fspl_tolerance_db": 0.01,
+    "tolerance_note": "Инженерный диагностический допуск, не согласованная независимая физическая приёмка. Сравнивается исключительно прямой путь при iso/V и одинаковой высоте антенн.",
+    "speed_of_light_m_s": 299792458,
+    "speed_of_light_source": "Точное значение скорости света в вакууме в СИ; сверяется с scipy.constants.speed_of_light, используемой установленной Sionna RT в Scene.wavelength",
+    "formula": "FSPL_dB = 20*log10(4*pi*d_m*f_hz/c_m_s); L_direct_dB = -10*log10(Re(a)^2+Im(a)^2); delta_dB = L_direct_dB - FSPL_dB"
+  },
+  "rationale": "Одна антенна на каждом конце и только прямой путь позволяют проверить запуск без исследования многолучевого распространения. Частота и мощность не описывают реальную сеть. Геометрия и материалы взяты без изменений из установленной Sionna RT.",
+  "osm_fetch": {
+    "analysis_side_m_default": {
+      "value": 500,
+      "source": "User stage 1 request: 500 x 500 m"
+    },
+    "geometry_buffer_m_default": {
+      "value": 0,
+      "source": "User debug configuration A=500, B=0"
+    },
+    "centre_lat_lon": "REQUIRED FROM USER; no coordinates assumed",
+    "osm_snapshot": "REQUIRED: explicit timestamp or explicit current-data debugging choice",
+    "download_side_m": "Default equals analysis+2*buffer; larger extent only by explicit CLI argument",
+    "projection": "Calculated UTM zone and hemisphere; planar grid metres; no vertical datum or heights created",
+    "height_handling": "No defaults, inference, or conversion of levels to metres in stage 1",
+    "area_distribution": "Full footprint areas, not boundary-clipped building areas; up to 10 equal-width histogram bins is an engineering display choice",
+    "empty_ground": "Fraction not covered by footprint union; not a measurement of missing OSM data",
+    "request_timeout_s": {
+      "value": 180,
+      "status": "Engineering network setting; installed OSMnx default"
+    },
+    "map_render": {
+      "figure_inches": [
+        8,
+        8
+      ],
+      "dpi": 160,
+      "status": "Engineering display settings, not geometry"
+    }
+  },
+  "damage_area_selection": {
+    "side_m_default": {
+      "value": 1000,
+      "source": "User request"
+    },
+    "grid_origin_utm_m": [
+      0,
+      0
+    ],
+    "grid_origin_status": "Engineering choice: one fixed projection grid, not an optimized sliding window",
+    "eligibility": "AOI union covers the entire square; partial cells rejected without rounding coverage",
+    "ranking": "Destroyed descending, damaged descending, stable ID tie-break; provisional engineering criterion",
+    "source_fusion": "None. Each dataset uses its own analysis zones; overlapping product observations are never summed",
+    "boundary_points": "Assigned once to lexicographically first eligible ix/iy cell",
+    "outside_analysis_zone": "unknown, irrespective of source damage label",
+    "class_fields_and_mapping": "Unset until actual input field inventory is shown and reviewed",
+    "unknown_classes": "Unmapped non-null values are errors; nulls are unknown; possibly damaged is not silently merged",
+    "top_n": {
+      "value": 3,
+      "source": "User request"
+    },
+    "map_render": {
+      "figure_inches": [
+        10,
+        9
+      ],
+      "dpi": 160,
+      "status": "Engineering display choice"
+    }
+  },
+  "osm_snapshot_comparison": {
+    "dates_utc": [
+      "2018-09-27T23:59:59Z",
+      "2018-10-10T23:59:59Z",
+      "2018-10-31T23:59:59Z",
+      "2018-12-31T23:59:59Z",
+      "today at run start UTC"
+    ],
+    "date_only_convention": "End of specified UTC day; explicit engineering convention for user dates without times",
+    "plateau_relative_tolerance": 0.05,
+    "plateau_min_snapshots": 3,
+    "plateau_status": "PROVISIONAL HEURISTIC, HYPOTHESIS: earliest positive stable suffix; requires user review",
+    "plateau_definition": "At least min_snapshots in suffix; (max_count-min_count)/max_count <= tolerance; no missing observations",
+    "changeset_review_limit": 100,
+    "changeset_limit_status": "Engineering request cap; truncation and unavailable comments reported explicitly",
+    "evidence_limits": "Count stability and vague source tags do not establish imagery date or actual pre-disaster building state",
+    "snapshot_selection": "User only; no automatic acceptance",
+    "probe_node_id": {
+      "value": 1,
+      "purpose": "Public protocol probe only, unrelated to Palu scene"
+    }
+  },
+  "scene_A": {
+    "side_m": 500.0,
+    "side_source": "User stage 2: scene size 500 m",
+    "level_height_m": 3.0,
+    "level_height_source": "User instruction levels x 3 m; still an approximation of actual height",
+    "default_height_m": 9.0,
+    "default_height_status": "ПРЕДПОЛОЖЕНИЕ: fallback only when no valid positive height or building:levels; not a measured Palu height",
+    "ground_z_m": 0.0,
+    "ground_status": "ПРЕДПОЛОЖЕНИЕ: horizontal terrain and all building bases at local Z=0; no terrain/min_height/roof geometry",
+    "building_material": "concrete",
+    "ground_material": "very_dry_ground",
+    "materials_status": "ПРЕДПОЛОЖЕНИЕ: homogeneous ITU materials, not identified real materials; names verified in installed Sionna RT 2.2.0 table",
+    "material_thickness_m": 0.1,
+    "material_thickness_status": "ПРЕДПОЛОЖЕНИЕ: radio material slab parameter, not the building height",
+    "frequency_hz": 3500000000,
+    "frequency_status": "ПРЕДПОЛОЖЕНИЕ: diagnostic frequency within both verified material model ranges",
+    "minimum_footprint_area_m2": 1e-06,
+    "minimum_triangle_area_m2": 1e-10,
+    "extent_tolerance_m": 0.001,
+    "geometry_area_relative_tolerance": 1e-06,
+    "tolerances_status": "Engineering numerical tolerances; independent validation not claimed",
+    "boundary_policy": "Clip building footprints to square; record every clipped object; artificial walls at crop boundary",
+    "multipolygon_policy": "One source building object -> one PLY mesh containing all polygon components; courtyards preserved",
+    "height_policy": "Positive numeric height in metres (optional m suffix), else positive numeric building:levels x 3 m, else default. Invalid/unsupported values logged; no parsing of ambiguous units/ranges",
+    "render": {
+      "resolution": [
+        800,
+        600
+      ],
+      "num_samples": 16,
+      "camera_side_multipliers": [
+        1,
+        -1,
+        1
+      ],
+      "status": "Engineering visual settings; camera Z additionally includes tallest building height"
+    },
+    "demo_link": {
+      "clearance_above_roofs_m": 5,
+      "x_side_fraction": 0.25,
+      "max_depth": 1,
+      "samples_per_src": 10000,
+      "max_num_paths_per_src": 10000,
+      "seed": 42,
+      "status": "ПРЕДПОЛОЖЕНИЕ: optional diagnostic link above roofs, not street coverage"
+    }
+  },
+  "rubble_height": {
+    "status": "ПРЕДПОЛОЖЕНИЕ, не измерение и не реалистичная форма завала",
+    "formula": "For k>0: H_i = min(max(k*h_i, lower_m), upper_m). For k=0: REMOVE matched destroyed object, do not apply lower clamp.",
+    "default_k": 0.33,
+    "lower_m": 0.5,
+    "upper_m": 3.0,
+    "variants": {
+      "B0": 0.0,
+      "B1": 0.33,
+      "B2": 0.66
+    },
+    "source": "FEMA 329 Debris Estimating Field Guide, September 2010, printed page 9, General Building Formula",
+    "source_url": "https://www.fema.gov/pdf/government/grant/pa/fema_329_debris_estimating.pdf",
+    "verified_source_formula": "L_ft * W_ft * H_ft * 0.33 / 27 -> cubic yards; coefficient accounts for air space",
+    "adaptation": "In metric units the inferred volume is area_m2*h_m*k. Converting this to constant height over the original footprint and clipping to 0.5..3m are OUR USER-SPECIFIED modelling assumptions, not FEMA guidance. Clamping does not preserve the volume estimate.",
+    "scope_limit": "US FEMA debris estimation context, not validated for Palu or pile shape. FEMA describes 0.33 as a general volume calculation; the separate empirical single-family formula uses 0.20, not 0.33.",
+    "height_origins": "Preserve height_source from scene A: height, building:levels, assumed_default; report count and fraction of matched destroyed buildings using assumed_default separately."
+  },
+  "rubble_material": {
+    "status": "ПРЕДПОЛОЖЕНИЕ, independent of rubble height",
+    "itu_type": "brick",
+    "scene_material_id": "rubble_material",
+    "thickness_m": 0.1,
+    "source": "Name verified in installed Sionna RT 2.2.0 ITU_MATERIALS_PROPERTIES; no universal rubble ITU type exists in that table",
+    "reason": "Homogeneous brick proxy chosen for demonstrative masonry debris, not a measured mixture; configurable independently with --rubble-itu-type",
+    "frequency_range_note": "Verified brick table includes 1..40 GHz; stage A diagnostic frequency is 3.5 GHz"
+  },
+  "damage_matching": {
+    "criterion": "Reciprocal unique best polygon intersection-over-union (IoU) with score >= threshold",
+    "iou_threshold": 0.5,
+    "tie_tolerance": 1e-09,
+    "status": "Engineering matching assumption; must be reviewed against actual footprints, CRS, accuracy and source semantics",
+    "reason": "Avoid edge touches and tiny overlaps; require comparable individual building footprints, not large damage zones",
+    "ambiguity_policy": "Ties and many-to-one conflicts -> unknown, no geometry modification",
+    "analysis_scope": "Only full original OSM footprint inside documented damage analysis AOI is eligible; outside or partial coverage -> unknown",
+    "input_geometry": "Actual polygon/multipolygon building damage features required; points are not buffered or converted without a new explicit method",
+    "class_mapping": "Explicit reviewed actual field/value mapping only; unknown is never silently no_damage"
+  },
+  "palu07_source_policy": {
+    "status": "user instruction + observed limitations",
+    "primary": "EMSR317 07 PALU v3",
+    "HDX_v1": "cross-check; separate or_src_id=994 point pool for OSM snapshot metric only; never append to v3",
+    "observed_version_differences": {
+      "original_points": 9457,
+      "HDX_points": 47175,
+      "original_without_exact_coordinate_match": 1,
+      "pairs_with_different_damage_gra": 7
+    },
+    "observed_source_issue": "image_footprint references code 3 absent from SOURCE v3; do not invent its sensor/date",
+    "removed_rule": "dataset must contain None",
+    "candidate_proposal": {
+      "source": "original PALU v3 only",
+      "side_m": 1000,
+      "epsg": 32750,
+      "grid_origin_m": [
+        0,
+        0
+      ],
+      "review_order": "C1 maximum total records; C2 maximum Destroyed without area overlap; C3 maximum total records without area overlap; ties total then grid_id",
+      "distinctness": "zero overlap area; shared boundaries allowed; boundary points assigned to half-open bins",
+      "minimum_records": null,
+      "Not_Analysed_scope": "image_footprint only; per-object land-use/road grading is not a building analysis mask",
+      "limitation": "No Not Analysed polygons in coverage layer does not prove full assessment; missing building point remains unknown."
+    },
+    "missing_point": "unknown, never infer no visible damage",
+    "scenario13": "deferred separate user-proposed landslide/B0 scenario; not classified by this script"
+  },
+  "scene_B_damage_scope": {
+    "status": "user accepted modelling rule",
+    "replace_only": "matched original v3 Destroyed",
+    "other_buildings": "geometry unchanged from A; no mark = status not established",
+    "interpretation": "нижняя оценка разрушений в рамках принятого правила; не доказанная нижняя граница потерь радиоканала",
+    "variants": "B0 removal; B1 clamp(0.33*h,0.5,3); B2 clamp(0.66*h,0.5,3)",
+    "coastal_B0_hypothesis": {
+      "rule": "AOI split by BA010-Coastline; water is component containing representative point of northern C2 split polygon.",
+      "water_seed_utm_m": [
+        816500.0,
+        9902768.88142315
+      ],
+      "aoi_split_parts": 2,
+      "status": "ГИПОТЕЗА: coastline is a line, not a labelled water polygon; not a tidal or historical water reconstruction.",
+      "B0_warning": "ГИПОТЕЗА: для прибрежной зоны B0 может быть вероятнее B1; вероятность не установлена. Причина разрушений не утверждается."
+    }
+  },
+  "coastal_land_mask_hypothesis": {
+    "method": {
+      "rule": "AOI split by BA010-Coastline; water is component containing representative point of northern C2 split polygon.",
+      "water_seed_utm_m": [
+        816500.0,
+        9902768.88142315
+      ],
+      "aoi_split_parts": 2,
+      "status": "ГИПОТЕЗА: coastline is a line, not a labelled water polygon; not a tidal or historical water reconstruction.",
+      "B0_warning": "ГИПОТЕЗА: для прибрежной зоны B0 может быть вероятнее B1; вероятность не установлена. Причина разрушений не утверждается."
+    },
+    "candidates": [
+      {
+        "candidate": "C1",
+        "status": "ГИПОТЕЗА",
+        "water_fraction_hypothesis": 0.00811092081435372,
+        "land_area_m2_hypothesis": 991889.0791856463,
+        "land_area_km2_hypothesis": 0.9918890791856463,
+        "destroyed_all_square": 65,
+        "destroyed_on_land_hypothesis": 65,
+        "destroyed_in_water_hypothesis": 0,
+        "destroyed_per_land_km2_hypothesis": 65.5315209774926,
+        "all_destroyed_divided_by_land_km2": 65.5315209774926
+      },
+      {
+        "candidate": "C2",
+        "status": "ГИПОТЕЗА",
+        "water_fraction_hypothesis": 0.6551978202131559,
+        "land_area_m2_hypothesis": 344802.17978684406,
+        "land_area_km2_hypothesis": 0.3448021797868441,
+        "destroyed_all_square": 237,
+        "destroyed_on_land_hypothesis": 237,
+        "destroyed_in_water_hypothesis": 0,
+        "destroyed_per_land_km2_hypothesis": 687.3506430455656,
+        "all_destroyed_divided_by_land_km2": 687.3506430455656
+      },
+      {
+        "candidate": "C3",
+        "status": "ГИПОТЕЗА",
+        "water_fraction_hypothesis": 0.0,
+        "land_area_m2_hypothesis": 1000000.0,
+        "land_area_km2_hypothesis": 1.0,
+        "destroyed_all_square": 86,
+        "destroyed_on_land_hypothesis": 86,
+        "destroyed_in_water_hypothesis": 0,
+        "destroyed_per_land_km2_hypothesis": 86.0,
+        "all_destroyed_divided_by_land_km2": 86.0
+      }
+    ],
+    "accepted_for_metrics": true,
+    "numerical_tolerance_m2": 0.01
+  },
+  "water_scenarios": {
+    "baseline": "W0",
+    "decision_date": "2026-11-12",
+    "W0": {
+      "status": "ПРИНЯТО",
+      "report_label": "контрольный вариант без водного отражения, не физическое описание моря, не граница покрытия",
+      "water_mesh": false,
+      "ground_over_water": false,
+      "receiver_domain": "land mask only",
+      "coverage_domain": "land mask only, land area reported separately",
+      "ground_domain": "land mask including scene buffer",
+      "implementation_status": "mask available; real scene and radio coverage not yet implemented"
+    },
+    "W1": {
+      "status": "НЕ ВЫПОЛНЕНО",
+      "purpose": "отложенный анализ чувствительности, не реальное покрытие",
+      "source": {
+        "document": "ITU-R P.527-6 (09/2021)",
+        "section": "Annex 1, 5.1.2 Sea water",
+        "url": "https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.527-6-202109-I%21%21PDF-E.pdf",
+        "verification": "Official indexed section text confirms frequency GHz, temperature degC, salinity g/kg (ppt). Full PDF fetch timed out; full equations/domain to verify before implementation."
+      },
+      "frequency": {
+        "value_Hz": null,
+        "source": "experiment; convert Hz to GHz for method"
+      },
+      "temperature": {
+        "value_degC": null,
+        "range_degC": [
+          20,
+          30
+        ],
+        "status": "ПРЕДПОЛОЖЕНИЕ",
+        "basis": "engineering sensitivity proposal, not Palu measurement or ITU range",
+        "range_accepted": false
+      },
+      "salinity": {
+        "value_g_per_kg": null,
+        "range_g_per_kg": [
+          0,
+          40
+        ],
+        "status": "ПРЕДПОЛОЖЕНИЕ",
+        "basis": "engineering broad sensitivity proposal including freshwater endpoint, not Palu measurement or ITU range",
+        "range_accepted": false,
+        "method_input": "independent S input in g/kg (ppt), not fixed implicitly"
+      },
+      "eps_r": null,
+      "sigma_S_per_m": null,
+      "thickness_m": null,
+      "required_before_implementation": [
+        "Verify full P.527 equations and applicability; calculate and show complex permittivity and eps_r/sigma conversion",
+        "Inspect installed RadioMaterial signature and documentation, eps_r >= 1, sigma constraints and recalculation with changed frequency",
+        "Verify shoreline clipping, surface/slab semantics, electromagnetic versus geometric thickness, normals and overlaps before choosing thickness"
+      ],
+      "limitations": [
+        "гладкая плоскость не описывает волны",
+        "не описывает шероховатость",
+        "не описывает прилив",
+        "не описывает временное затопление",
+        "W1 — чувствительность, не реальное покрытие"
+      ]
+    }
+  },
+  "inland_window_proposal": {
+    "status": "PROPOSAL; NOT SELECTED",
+    "search": {
+      "status": "PROPOSAL ONLY; user selects",
+      "source_sha256": "fed7cc6858ba011281eee7e7e1828b98ddfbb86eca97ee16b43d816328dd3452",
+      "source": "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\ESMR317\\EMSR317_07PALU_02GRADING_MAP_v3_vector.zip",
+      "epsg": 32750,
+      "S_m": 1000,
+      "criterion": "first south-only translation with land>=90% and AOI fully contains square",
+      "step_m_assumption": 25,
+      "max_shift_m_assumption": 2000,
+      "minimum_land_fraction_user_requirement": 0.9,
+      "coast_side": "HYPOTHESIS: northern C2-connected AOI component is water",
+      "no_optimization_claim": "No search of lateral shifts or all orientations; not a global optimum"
+    },
+    "candidate": {
+      "candidate": "C2_inland_proposal",
+      "south_shift_m": 575,
+      "bounds_utm_m": [
+        816000.0,
+        9901425.0,
+        817000.0,
+        9902425.0
+      ],
+      "fully_inside_AOI": true,
+      "land_fraction_hypothesis": 0.904994775465462,
+      "land_km2_hypothesis": 0.904994775465462,
+      "all_records": 936,
+      "Destroyed": 195,
+      "Damaged": 298,
+      "Possibly damaged": 443,
+      "Destroyed_994": 190,
+      "Destroyed_on_land": 195,
+      "Destroyed_per_land_km2_hypothesis": 215.47085716567423,
+      "Not_Analysed_fraction_recorded_coverage_layer": 0.0,
+      "Not_Analysed_limitation": "No such coverage polygons in original image_footprint; not proof of complete assessment",
+      "buffer_outside_AOI_fraction": {
+        "0": 0.0,
+        "200": 0.0,
+        "400": 0.0
+      }
+    }
+  },
+  "current_OSM_debug_policy": {
+    "authorization": "user 2026-11-12",
+    "label": "не довоенное состояние",
+    "use": "pipeline debugging only; excluded from conclusions",
+    "historical_selection": "not replaced by debug snapshot"
+  },
+  "g2_water_height_screen": {
+    "status": "ГИПОТЕЗА диагностическая, не критерий приёмки",
+    "abs_height_le_m": 5,
+    "basis": "широкое условное окно для сопоставления EGM2008 высот с нулём; не установлены локальный прилив, вертикальная ошибка и смещение дат",
+    "no_inference": "высоты сами по себе не доказывают расположение берега",
+    "reference": "scenarios/output/palu_g2_water_20261118/summary.json"
+  },
+  "g2_exploratory_building_buffer": {
+    "value_m": 5,
+    "status": "ПРЕДПОЛОЖЕНИЕ, предварительное, не принято для G2",
+    "reason": "первичная проверка чувствительности к соседству с контурами; геометрическая точность не проверена",
+    "source": "scripts/g2_land_audit.py"
+  },
+  "g2_exploratory_building_exclusion": {
+    "buffer_m": 10,
+    "status": "ПРЕДПОЛОЖЕНИЕ для диагностики, не подтверждённая полнота безлесных областей",
+    "source": "контуры OSM G1; квадрат C3 и буфер",
+    "rationale": "пространственный отступ порядка размера небольшого здания; проверка чувствительности и леса не выполнены",
+    "slope_spacing_m_per_degree": [
+      111320,
+      110574
+    ],
+    "slope_spacing_status": "приближённое допущение; не для принятия гейта"
+  },
+  "g2_proposed_combined_water_20261123": {
+    "status": "COMBINED HYPOTHESIS: proposed for review; not applied to scene or radio metrics",
+    "rule": "coast side water OR GEDTM v1.1 mask class 2; missing mask on non-coast side -> unknown",
+    "coast_water_side": "northern C2-connected AOI component, HYPOTHESIS",
+    "sources": "EMSR317 07 PALU v3 hydrography_l and GEDTM30 v1.1 mask",
+    "boundary_method": "classify GEDTM pixel by centre and use its entire footprint clipped to the scene; raster approximation",
+    "W0": "no reflecting water surface",
+    "risk": "land may be wrongly excluded; water may be included as land; historical water unconfirmed",
+    "resolution": "resampling adds no terrain details; signal effect untested",
+    "outputs": "scenarios\\output\\palu_g2_water_union_20261123\\provenance.json"
+  },
+  "g2_block_positive_fraction_proposal": {
+    "value": 0.6,
+    "status": "ПРЕДПОЛОЖЕНИЕ, только предварительный триггер; не утверждено пользователем и не критерий PASS",
+    "reason": "60% как простой сигнал асимметрии против 50% без смещения; не статистический тест и не основан на измерениях Палу",
+    "exclusion": "нули исключить из знаменателя; пространственная корреляция и тренд рельефа требуют отдельной модели",
+    "block_pixels": 5,
+    "ring_pixels": 2,
+    "warning": "не эквивалентно отсутствию артефактов; радиограницы артефактов меньше разрешения"
+  },
+  "g2_user_R1_R3": {
+    "date": "2026-11-23",
+    "R1": {
+      "occupancy_fraction_gt": 0.1,
+      "positive_fraction_ge": 0.6,
+      "one_sided_exact_binomial_null_p": 0.5,
+      "alpha": 0.05,
+      "footprints": "full G1 only",
+      "no_significance": "not established"
+    },
+    "R2": {
+      "primary_added_water_points": 167,
+      "diagnostic_group_points": 102
+    },
+    "R3": {
+      "spatial_blocks_m": 500,
+      "small_sample_guide": 20,
+      "fallback": "binomial interval labelled optimistic if reliable spatial method unavailable"
+    }
+  },
+  "g2_ndwi_threshold_diagnostic": {
+    "value": 0.15,
+    "status": "ASSUMPTION, diagnostic only; midpoint of sensitivity interval 0–0.3, not calibrated or validated",
+    "recorded_date": "2026-11-25",
+    "water_rule": "NDWI > threshold",
+    "cloud_classes_excluded": [
+      3,
+      7,
+      8,
+      9,
+      10
+    ],
+    "other_invalid_classes_excluded": [
+      0,
+      1,
+      11
+    ]
+  },
+  "synthetic_ground_test": {
+    "status": "ASSUMPTION; synthetic only",
+    "date": "2026-11-25",
+    "block_xy_m": [
+      20,
+      20
+    ],
+    "ground_extent_m": 400,
+    "tx_xy_m": [
+      -60,
+      0
+    ],
+    "drone_xy_m": [
+      40,
+      0
+    ],
+    "users_xy_m": [
+      [
+        -40,
+        0
+      ],
+      [
+        40,
+        0
+      ]
+    ],
+    "tx_agl_m": 150,
+    "H_m": 6,
+    "ground_material": "concrete (synthetic reflecting plane, not Palu soil)",
+    "antenna": "single isotropic vertical polarization",
+    "metric": "10log10(sum(abs(a_path)^2)); incoherent resolved-path power, not RSS, frequency fixed",
+    "max_depth": 3,
+    "samples_per_src": [
+      100000,
+      200000
+    ],
+    "seed": 42,
+    "seam": "variant b central ground patch fixed z=0; outside z=delta; vertical walls close four edges; may bury lower facade for positive delta",
+    "numerical_checks": "report deviations; no user acceptance tolerance for convergence supplied",
+    "TX_fixed": "fixed horizontal position and AGL; absolute Z follows local ground",
+    "not_ground_validation": true
+  },
+  "shadow_sensitivity_test": {
+    "status": "ASSUMPTION, synthetic only",
+    "TX_m": [
+      -30,
+      0,
+      9
+    ],
+    "RX_far_m": [
+      40,
+      0,
+      1.5
+    ],
+    "RX_near_m": [
+      -40,
+      0,
+      1.5
+    ],
+    "building_bounds_m": [
+      -10,
+      -10,
+      0,
+      10,
+      10,
+      6
+    ],
+    "frequency_hz": 3500000000,
+    "FSPL_second_frequency_hz": 2400000000,
+    "ground_extent_m": 400,
+    "materials": "concrete, synthetic ground and building",
+    "antenna": "single isotropic, vertical polarization",
+    "metric": "incoherent sum |a|^2; assumes resolved/incoherent powers; compare coherent |sum a exp(-j2pi f tau)|^2 via Paths.cir",
+    "seeds": [
+      11,
+      22,
+      33,
+      44,
+      55
+    ],
+    "samples_per_src": 100000,
+    "depth": 3,
+    "diffraction": true,
+    "edge_diffraction": true,
+    "deltas_m": [
+      -5,
+      -3,
+      -1,
+      0,
+      1,
+      3,
+      5
+    ],
+    "selection": "z(x)=9-7.5*(x+30)/70; at x=-10 ->6.857142857; x=10 ->4.714285714. a translates both ray and roof; b +3 ray clears fixed roof by 1.714m at exit.",
+    "incompatibility": "a NLoS-to-LoS impossible under common rigid translation",
+    "interpretation": "no drone inference, not access or backhaul coverage, no Palu validation"
+  },
+  "interactive_sionna_preview_20261202": {
+    "status": "visualization only; no G2 acceptance or propagation",
+    "building_height_default_m": 6,
+    "height_per_level_m": 3,
+    "building_base": "GEDTM at representative point of intersection with C3",
+    "material": "concrete, unverified for Palu",
+    "material_thickness_m": 0.1,
+    "terrain_mesh": "none",
+    "water_surface": "none",
+    "footprints": "full G1 objects intersecting C3",
+    "notebook": "palu_sionna_interactive.ipynb"
+  },
+  "palu_experimental_visual_20261204": {
+    "status": "experimental visual only, G2 FAIL; not authorized for radio coverage",
+    "ground": "GEDTM v1.1 unverified; unsmoothed horizontal raster tiles",
+    "water": "coastline-side OR GEDTM class2 unvalidated hypothesis; mask for visualization only; water holes no reflecting surface",
+    "building_height_default_m": 6,
+    "height_per_level_m": 3,
+    "base": "sampled GEDTM at representative point",
+    "itu_buildings": "concrete, unverified",
+    "itu_ground": "very_dry_ground, unverified",
+    "itu_rubble": "brick, visual distinction only, unverified",
+    "material_thickness_m": 0.1,
+    "rubble": "B0 removed, B1 clamp(0.33*h,0.5,3), B2 clamp(0.66*h,0.5,3) m",
+    "source_idea": "FEMA Debris Estimating Field Guide FEMA 329; volume heuristic, not pile geometry",
+    "limitations": "no claimed realistic terrain or real-world radio coverage"
+  },
+  "palu_visual_smooth_20261204": {
+    "status": "experimental visual only, G2 FAIL, no radio coverage",
+    "method": "each raster corner elevation is mean of adjacent valid land pixel heights; shared vertices and vertex normals",
+    "data_resolution": "same as source GEDTM; no extra information",
+    "water": "unverified water hypothesis; holes; no interpolation across water cells",
+    "building_placement": "unchanged bases from nearest original GEDTM; intersections may persist",
+    "source": "output/palu_smooth_visual_20261204T155407Z_3e0ae85c/provenance.json"
+  },
+  "visual_roads_20261204": {
+    "status": "experimental visualization only; G2 FAIL; not for radio",
+    "source": "EMSR317 07 PALU v3 transportation_l; exact road date not confirmed",
+    "width_m": {
+      "primary": 8,
+      "secondary": 6,
+      "local": 4,
+      "cart_track": 2,
+      "unknown": 4
+    },
+    "basis": "visual engineering assumptions, not measurements",
+    "surface": "ITU asphalt_concrete for every class as a visual assumption, including unpaved tracks; actual surfaces not checked",
+    "height_offset_m": 0.15,
+    "offset_reason": "avoid graphics overlap; not physical geometry",
+    "water": "no road geometry created on water or unknown holes; bridges not modeled"
+  },
+  "visual_water_overlay_20261204": {
+    "status": "visual overlay only; G2 FAIL; not a Sionna RT scene object; no radio coverage use",
+    "water_level_z_m": 0,
+    "water_level_status": "ASSUMPTION for visualization; not measured sea or inland water level",
+    "mask": "coastline-side OR GEDTM class2; unvalidated",
+    "label": "550 coastline-side cells and 167 GEDTM class2 cells; 0 water cells in C3; buffer only",
+    "implementation": "pythreejs-only overlay using Sionna 2.2.0 internal _preview_widget._p3s_scene, may need adaptation for other versions",
+    "no_water_reflection": true
+  },
+  "visual_trees_20261204": {
+    "status": "SYNTHETIC visualization only; not actual trees; no radio",
+    "count": 250,
+    "seed": 20261204,
+    "height_m_range": [
+      4,
+      8
+    ],
+    "crown_radius_m_range": [
+      1.3,
+      2.4
+    ],
+    "trunk_radius_m": 0.23,
+    "exclusion": "4m from buildings, 3m beyond assumed road half-width; excludes unvalidated hypothetical water and unknown; approximated representative pixel terrain",
+    "sources": "G1 complete footprints, EMSR317 07 v3 transport lines, GEDTM and hypothetical water",
+    "note": "artistic choice, not forest cover or ecosystem data"
+  },
+  "visual_smooth_coast_20261204": {
+    "status": "visualization hypothesis only; not accepted as shoreline; G2 FAIL; not for radio",
+    "smoothing_radius_m": 25,
+    "method": "morphological closing and opening of coastal water polygon; inland class2 remains unsmoothed; ground clipped to result",
+    "water_z_m": 0,
+    "water_z_status": "visual assumption not measurement",
+    "ground_corner_values": "average adjacent finite GEDTM pixels, including water-adjacent; no claimed accuracy gain",
+    "limitations": "roads and synthetic trees use original mask and may overlap new shoreline; shore area changed",
+    "provenance": "output/palu_smooth_coast_20261204T160812Z_0a1910ab/provenance.json"
+  },
+  "visual_sky_shore_20261204": {
+    "status": "experimental visualization only; G2 FAIL; not for radio",
+    "shore_banks": "vertical walls to assumed z=0 added at terrain boundary within 0.1m of water hypothesis; not bathymetry",
+    "sky": "blue viewer background, illustrative sun and clouds; not weather observations and not Sionna scene objects",
+    "water": "smoothed visual overlay at assumed z=0, no radio surface",
+    "limits": "water/land hypotheses unverified; shore remains approximate, roads and synthetic trees may overlap"
+  }
+}

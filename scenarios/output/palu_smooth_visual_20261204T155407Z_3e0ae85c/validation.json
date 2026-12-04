@@ -1,0 +1,26 @@
+{
+  "status": "all variants loaded; mesh shared edges verified; preview widget constructed; browser not tested; no propagation",
+  "variants": {
+    "A": [
+      "buildings",
+      "ground"
+    ],
+    "B0": [
+      "buildings",
+      "ground"
+    ],
+    "B1": [
+      "buildings",
+      "ground",
+      "rubble"
+    ],
+    "B2": [
+      "buildings",
+      "ground",
+      "rubble"
+    ]
+  },
+  "terrain_vertices": 3656,
+  "terrain_faces": 7014,
+  "shared_edges": 10375
+}

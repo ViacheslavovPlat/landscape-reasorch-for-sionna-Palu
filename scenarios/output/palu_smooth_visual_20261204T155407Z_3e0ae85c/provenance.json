@@ -1,0 +1,27 @@
+{
+  "status": "experimental visual only; G2 FAIL; do not use for coverage",
+  "method": "each raster corner elevation = arithmetic mean of adjacent valid hypothetical-land pixel elevations; shared grid vertices, two triangles per land cell; no interpolation across water cells; smooth vertex normals; raster resolution is unchanged",
+  "original_scene": "D:\\Drone_Sim_Sionna\\scenarios\\output\\palu_experimental_scenes_20261204T154338Z_035a37a4",
+  "source_terrain_sha256": "5f5f4b506f2c728eadf3df1782b0968c25ba89e45c424f5fcba6e622a06dfab6",
+  "source_mask_sha256": "7623c1b7c9b5873b6f38080ba7f7b17ef4bd7e81528f8f2ab484a419c6a6ce1d",
+  "cells": 3507,
+  "terrain_vertices": 3656,
+  "terrain_triangles": 7014,
+  "old_terrain_was_disconnected_pixel_quads": true,
+  "buildings": "unchanged from prior experimental scenes; height 6m assumed for all; bases sampled from prior raw GEDTM so ground intersections can remain",
+  "water": "unverified water hypothesis; holes with no reflective water surface; no mask for coverage",
+  "assumptions": "corner averaging and corner positioning are visual interpolation assumptions, not measured elevations",
+  "files_sha256": {
+    "A.xml": "0a257a4cb04f8d92bfb019f87c59dfb1460331d561530cca372d69014503d238",
+    "A_buildings.ply": "064dd3512a342cc67a6918ee9f8cd9f21ca0fc0aed2f49c602eeac13983bd4d5",
+    "B0.xml": "00a0b325b0f5e41a235ec82ce7717df6d8b032226a4d86ae8387c87a3ad19def",
+    "B0_buildings.ply": "921144058340ecb0b91eb8a67246dc2df168bb9e6f3f1358a47c0834c035b376",
+    "B1.xml": "913dc5c4a477f0a03a7bd67d020acc2ac5bf38afc25c5cb6eb4e63df2fd371fd",
+    "B1_buildings.ply": "921144058340ecb0b91eb8a67246dc2df168bb9e6f3f1358a47c0834c035b376",
+    "B1_rubble.ply": "77f28b636fa71726f4f7ac2212659c85c845bc6636a89629d5832e01c9e7e1dd",
+    "B2.xml": "7ece90d459591c6b6716c31517f355e6c2363785615f4bfc011f6d30b640abff",
+    "B2_buildings.ply": "921144058340ecb0b91eb8a67246dc2df168bb9e6f3f1358a47c0834c035b376",
+    "B2_rubble.ply": "f4db243f0ab92c9e4128e2193cb123cdf4678884c123b37dd5da0b4b2b905442",
+    "terrain.ply": "a667b7098f559f902c0c043cd7988464f91ed818e4124ff69231202cc6b62d42"
+  }
+}

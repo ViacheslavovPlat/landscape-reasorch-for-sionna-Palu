@@ -1,0 +1,43 @@
+{
+  "status": "experimental visual only; G2 FAIL, no radio coverage",
+  "source_dataset": "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\ESMR317\\EMSR317_07PALU_02GRADING_MAP_v3_vector.zip",
+  "dataset_sha256": "fed7cc6858ba011281eee7e7e1828b98ddfbb86eca97ee16b43d816328dd3452",
+  "layer": "EMSR317_07PALU_GRA_v3_transportation_l.shp",
+  "source_date": "EMSR317 07 PALU v3; road observation/attribute date not confirmed",
+  "method": "buffer transport centre lines by assumed half-width; intersect road polygons with land terrain triangles; interpolate elevations from each triangle and add 0.15m display offset",
+  "width_m_assumptions": {
+    "21120-Primary Road": 8.0,
+    "21121-Secondary Road": 6.0,
+    "21122-Local Road": 4.0,
+    "21124-Cart Track": 2.0,
+    "None": 4.0
+  },
+  "line_counts": {
+    "21120-Primary Road": 6,
+    "21121-Secondary Road": 9,
+    "None": 4,
+    "21122-Local Road": 147,
+    "21124-Cart Track": 3
+  },
+  "line_count": 169,
+  "roads_faces": 8050,
+  "roads_vertices": 24150,
+  "materials": "asphalt_concrete for every class including tracks; visualization assumption, road surface not verified",
+  "water": "no roads drawn over water/unknown holes or bridge reconstruction",
+  "osm_network_requests": 0,
+  "buildings_and_ground": "unchanged from smooth visual scene",
+  "files_sha256": {
+    "A.xml": "911fcf56ee64cfa5527c94ae4a8fbbf30921d87edfbf8d823d29ade9fb41c18b",
+    "A_buildings.ply": "064dd3512a342cc67a6918ee9f8cd9f21ca0fc0aed2f49c602eeac13983bd4d5",
+    "B0.xml": "aca18c529e634304d4b142f4196372d70c6a4749a9fb8a73b9a2168589407256",
+    "B0_buildings.ply": "921144058340ecb0b91eb8a67246dc2df168bb9e6f3f1358a47c0834c035b376",
+    "B1.xml": "0b8475b79e564855f93621d8102bd349e0eea0923cbd50ad9836993fd462fa84",
+    "B1_buildings.ply": "921144058340ecb0b91eb8a67246dc2df168bb9e6f3f1358a47c0834c035b376",
+    "B1_rubble.ply": "77f28b636fa71726f4f7ac2212659c85c845bc6636a89629d5832e01c9e7e1dd",
+    "B2.xml": "d55aeb9434eb64e3e65e32b756c1ac9fd75ebbd97a26baa4641c729369533afe",
+    "B2_buildings.ply": "921144058340ecb0b91eb8a67246dc2df168bb9e6f3f1358a47c0834c035b376",
+    "B2_rubble.ply": "f4db243f0ab92c9e4128e2193cb123cdf4678884c123b37dd5da0b4b2b905442",
+    "roads.ply": "8fe25fc8c432adf7ab41d4c9cfc569e33dbe596f9a8876c2afa72386388af24a",
+    "terrain.ply": "a667b7098f559f902c0c043cd7988464f91ed818e4124ff69231202cc6b62d42"
+  }
+}

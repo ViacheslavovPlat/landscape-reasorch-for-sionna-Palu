@@ -1,0 +1,22 @@
+{
+  "palu_scene_sunny.ipynb": "bdc17d9b7f5200e96f24e227a3d0a31e4d3514377e4a1f34affd09699fe6bdfe",
+  "scripts\\palu_visual_banks.py": "df517e90b32932be9bf264374ccb77904d5f786ab4f40933398ca22692a19afe",
+  "scripts\\palu_sky_overlay.py": "e89c3147a57d1220b8bc98a4403dafb9b46c5c721e19ef76ca17f1ffe37f20f6",
+  "data\\palu\\assumptions.json": "bd74ae4b00d2c6b9acad7026bedb673a5486e22d9f6ddf74123ac93cf1b871be",
+  "output\\palu_sky_coast_20261204T161416Z_bc9b96f8\\A.xml": "934a9cde86f28e08c500bacf0a871943f4d35daa48bbb156cfa715958610effc",
+  "output\\palu_sky_coast_20261204T161416Z_bc9b96f8\\assumptions_before.json": "1639f36fd253e8ec6e2691b1cc0ccb5782dc94386844b9e7304dad664a84a83e",
+  "output\\palu_sky_coast_20261204T161416Z_bc9b96f8\\A_buildings.ply": "064dd3512a342cc67a6918ee9f8cd9f21ca0fc0aed2f49c602eeac13983bd4d5",
+  "output\\palu_sky_coast_20261204T161416Z_bc9b96f8\\B0.xml": "f3b1ee977da27f51d0767e86da1c8de0e6b0f4dbe87663fd7f4a004211b2e66c",
+  "output\\palu_sky_coast_20261204T161416Z_bc9b96f8\\B0_buildings.ply": "921144058340ecb0b91eb8a67246dc2df168bb9e6f3f1358a47c0834c035b376",
+  "output\\palu_sky_coast_20261204T161416Z_bc9b96f8\\B1.xml": "75cd95d682803f1b908a09ee83c027c6c24874d353d61073092b21f63ec7e28f",
+  "output\\palu_sky_coast_20261204T161416Z_bc9b96f8\\B1_buildings.ply": "921144058340ecb0b91eb8a67246dc2df168bb9e6f3f1358a47c0834c035b376",
+  "output\\palu_sky_coast_20261204T161416Z_bc9b96f8\\B1_rubble.ply": "77f28b636fa71726f4f7ac2212659c85c845bc6636a89629d5832e01c9e7e1dd",
+  "output\\palu_sky_coast_20261204T161416Z_bc9b96f8\\B2.xml": "99ef35af3b113530f85ffb8874705b12c3c667dd67c6a1e830ed201d438dee28",
+  "output\\palu_sky_coast_20261204T161416Z_bc9b96f8\\B2_buildings.ply": "921144058340ecb0b91eb8a67246dc2df168bb9e6f3f1358a47c0834c035b376",
+  "output\\palu_sky_coast_20261204T161416Z_bc9b96f8\\B2_rubble.ply": "f4db243f0ab92c9e4128e2193cb123cdf4678884c123b37dd5da0b4b2b905442",
+  "output\\palu_sky_coast_20261204T161416Z_bc9b96f8\\provenance.json": "e4bd48cd6dca1c7e967545a1482d1f3ebabe96e480a5b3ae73c444f4dd5cd3cf",
+  "output\\palu_sky_coast_20261204T161416Z_bc9b96f8\\roads.ply": "8fe25fc8c432adf7ab41d4c9cfc569e33dbe596f9a8876c2afa72386388af24a",
+  "output\\palu_sky_coast_20261204T161416Z_bc9b96f8\\shore_banks.ply": "7d16e04cefe6de55ef68c2f8946a8dc009e2b071d622346a61bc64ff76131586",
+  "output\\palu_sky_coast_20261204T161416Z_bc9b96f8\\terrain.ply": "9462675ccd81957a216141229757d915eb8485a48c7c0cc853163e813f1cf00a",
+  "output\\palu_sky_coast_20261204T161416Z_bc9b96f8\\water_overlay.ply": "c24c3cde5b51cea39d4cbe68d3502a6e7450bfe0b820bda3e09aef1a5952925d"
+}

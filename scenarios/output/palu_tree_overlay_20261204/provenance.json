@@ -1,0 +1,13 @@
+{
+  "created_utc": "2026-12-04T16:04:49.198449+00:00",
+  "status": "illustrative synthetic trees only; G2 FAIL",
+  "count": 250,
+  "attempts": 808,
+  "tests": "notebook handler creates two visible renderer meshes; Sionna RT scene object count unchanged; browser interaction not checked",
+  "sha256": {
+    "palu_scene_trees.ipynb": "2eec0e8f89d9db4aa88ea8f51e6aba60c2af8175fa63a252b4f267e0dac6bc5c",
+    "scripts\\palu_tree_overlay.py": "a676f554d38d25d877bfd4bd1807cf1ce536805f6acda37a575ce5ec9ddd8843",
+    "output\\palu_tree_overlay_20261204\\illustrative_tree_locations.json": "d83ec6633de4fa414d58b265092d776c51530f8cf7500e1f03755746d0fc0f79",
+    "data\\palu\\assumptions.json": "42700132142d34ff9918d5d0930ee242558dcb5691178428fd04ae98888e555d"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "status": "experimental visual scene; G2 FAIL; DO NOT USE FOR RADIO COVERAGE",
+  "created_utc": "2026-12-04T15:43:49.195136+00:00",
+  "sources": {
+    "buildings": {
+      "path": "D:\\Drone_Sim_Sionna\\scenarios\\output\\palu_C3_G1_20261117T221704875389Z_90c0d654\\features.parquet",
+      "sha256": "66bbc3a0a61ca779ba41cd1200a366d3c95a5ea687be3883492686313c64ace8"
+    },
+    "terrain": {
+      "path": "D:\\Drone_Sim_Sionna\\scenarios\\output\\palu_terrain_sources_20261117\\gedtm30_window.tif",
+      "sha256": "5f5f4b506f2c728eadf3df1782b0968c25ba89e45c424f5fcba6e622a06dfab6"
+    },
+    "mask": {
+      "path": "D:\\Drone_Sim_Sionna\\scenarios\\output\\palu_g2_water_union_20261123\\water_hypothesis.tif",
+      "sha256": "7623c1b7c9b5873b6f38080ba7f7b17ef4bd7e81528f8f2ab484a419c6a6ce1d"
+    },
+    "damage": {
+      "path": "D:\\Drone_Sim_Sionna\\scenarios\\data\\palu\\ESMR317\\EMSR317_07PALU_02GRADING_MAP_v3_vector.zip",
+      "sha256": "fed7cc6858ba011281eee7e7e1828b98ddfbb86eca97ee16b43d816328dd3452"
+    }
+  },
+  "input_buildings": 4445,
+  "accepted_buildings_A": 4444,
+  "objects_B0": 4221,
+  "objects_B1": 4444,
+  "objects_B2": 4444,
+  "counts": {
+    "height_assumed_default": 4445,
+    "class_Damaged": 1487,
+    "class_Possibly damaged": 376,
+    "class_status_unset": 2352,
+    "class_Destroyed": 224,
+    "destroyed_accepted": 223,
+    "class_ambiguous_multiple_assessments": 6,
+    "terrain_land_cells": 3507
+  },
+  "point_matching": {
+    "one_building": 2099,
+    "no_building": 104,
+    "multiple_buildings": 1
+  },
+  "damaged_point_rule": "point intersects exactly one full G1 building; building has exactly one assessment; otherwise unresolved",
+  "height_default_destroyed_count": 223,
+  "B1_height_m": {
+    "n": 223,
+    "min": 1.98,
+    "median": 1.98,
+    "max": 1.98
+  },
+  "discarded": [
+    {
+      "id": "190386686",
+      "reason": "Extruded mesh volume differs from area x height"
+    }
+  ],
+  "assumptions": {
+    "terrain": "GEDTM v1.1 unvalidated; per pixel flat quad, no smoothing; gaps and discontinuities",
+    "land_mask": "coastline side OR GEDTM water, unvalidated; applied ONLY to visualization; do not use for coverage",
+    "water_surface": "none; water areas are holes",
+    "building_footprints": "full G1 objects intersecting 1800m scene; no crop",
+    "building_base": "nearest GEDTM at representative point",
+    "height_default_m": 6,
+    "level_height_m": 3,
+    "B0": "destroyed buildings removed",
+    "B1": "height clamp(0.33*h,0.5,3.0) m",
+    "B2": "height clamp(0.66*h,0.5,3.0) m",
+    "B_material": "brick for rubble, visual distinction only, unverified; separate ITU material, not measured",
+    "materials": "ITU concrete and very_dry_ground, unverified; 0.1m thickness assumed; NOT for radio",
+    "center_utm_50s_m": [
+      817500,
+      9901500
+    ]
+  },
+  "files_sha256": {
+    "A.xml": "5b744838899dfc6e68ba1f44ed00bd8c89e2c9d1a7d694d62608507e9230a14f",
+    "A_buildings.ply": "064dd3512a342cc67a6918ee9f8cd9f21ca0fc0aed2f49c602eeac13983bd4d5",
+    "B0.xml": "1834bb02841c9525e4b3b0af3b9af91e5abd86d26e061713bd410126e662985b",
+    "B0_buildings.ply": "921144058340ecb0b91eb8a67246dc2df168bb9e6f3f1358a47c0834c035b376",
+    "B1.xml": "212c29c639c65997bcffa72f6597ecb0a9f7773d99ea876c17ab75192456b109",
+    "B1_buildings.ply": "921144058340ecb0b91eb8a67246dc2df168bb9e6f3f1358a47c0834c035b376",
+    "B1_rubble.ply": "77f28b636fa71726f4f7ac2212659c85c845bc6636a89629d5832e01c9e7e1dd",
+    "B2.xml": "1dfe32547fbb7208ca2e94184475e01ea0da33cb2bd62ba97d4da811c44827d4",
+    "B2_buildings.ply": "921144058340ecb0b91eb8a67246dc2df168bb9e6f3f1358a47c0834c035b376",
+    "B2_rubble.ply": "f4db243f0ab92c9e4128e2193cb123cdf4678884c123b37dd5da0b4b2b905442",
+    "terrain.ply": "c3f5acb651d174c3a628b661400849407e732b10358ac032b5e50a2d598055dd"
+  }
+}

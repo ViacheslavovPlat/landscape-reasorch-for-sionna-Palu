@@ -1,0 +1,30 @@
+{
+  "status": "PASS load and geometry; visual-only; browser unverified",
+  "objects": {
+    "A": [
+      "buildings",
+      "ground",
+      "roads_visual"
+    ],
+    "B0": [
+      "buildings",
+      "ground",
+      "roads_visual"
+    ],
+    "B1": [
+      "buildings",
+      "ground",
+      "roads_visual",
+      "rubble"
+    ],
+    "B2": [
+      "buildings",
+      "ground",
+      "roads_visual",
+      "rubble"
+    ]
+  },
+  "terrain_vertices": 4171,
+  "terrain_faces": 7486,
+  "water_faces": 217
+}

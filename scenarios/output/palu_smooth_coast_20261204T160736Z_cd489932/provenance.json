@@ -1,0 +1,43 @@
+{
+  "status": "experimental visual only; G2 FAIL; not for radio coverage",
+  "coast_smoothing_radius_m_assumption": 25,
+  "method": "morphological closing and opening of coastal water polygon in UTM, preserve GEDTM class2; clip terrain triangles against smoothed water; shared vertices; water overlay at z=0",
+  "water_level_z_m_assumption": 0,
+  "old_coast_area_m2": 422397.911401765,
+  "smoothed_coast_area_m2": 422838.68662144453,
+  "coast_symmetric_difference_m2": 2467.9335071260607,
+  "source_cells": 4224,
+  "terrain_vertices": 4173,
+  "terrain_faces": 7501,
+  "filtered_zero_area_sliver_triangles": 15,
+  "water_faces": 217,
+  "limitations": [
+    "land/water hypothesis not validated",
+    "coast averaging and 25m scale are assumptions, not measured historical shoreline",
+    "heights averaged across adjacent cells near coast",
+    "roads and illustrative trees retained from old mask; some may overlap new shoreline",
+    "buildings may intersect terrain",
+    "physical water reflection not modeled"
+  ],
+  "sources": {
+    "mask_sha256": "7623c1b7c9b5873b6f38080ba7f7b17ef4bd7e81528f8f2ab484a419c6a6ce1d",
+    "dem_sha256": "5f5f4b506f2c728eadf3df1782b0968c25ba89e45c424f5fcba6e622a06dfab6",
+    "base_path": "D:\\Drone_Sim_Sionna\\scenarios\\output\\palu_smooth_roads_20261204T155826Z_684e1686"
+  },
+  "files_sha256": {
+    "A.xml": "911fcf56ee64cfa5527c94ae4a8fbbf30921d87edfbf8d823d29ade9fb41c18b",
+    "A_buildings.ply": "064dd3512a342cc67a6918ee9f8cd9f21ca0fc0aed2f49c602eeac13983bd4d5",
+    "B0.xml": "aca18c529e634304d4b142f4196372d70c6a4749a9fb8a73b9a2168589407256",
+    "B0_buildings.ply": "921144058340ecb0b91eb8a67246dc2df168bb9e6f3f1358a47c0834c035b376",
+    "B1.xml": "0b8475b79e564855f93621d8102bd349e0eea0923cbd50ad9836993fd462fa84",
+    "B1_buildings.ply": "921144058340ecb0b91eb8a67246dc2df168bb9e6f3f1358a47c0834c035b376",
+    "B1_rubble.ply": "77f28b636fa71726f4f7ac2212659c85c845bc6636a89629d5832e01c9e7e1dd",
+    "B2.xml": "d55aeb9434eb64e3e65e32b756c1ac9fd75ebbd97a26baa4641c729369533afe",
+    "B2_buildings.ply": "921144058340ecb0b91eb8a67246dc2df168bb9e6f3f1358a47c0834c035b376",
+    "B2_rubble.ply": "f4db243f0ab92c9e4128e2193cb123cdf4678884c123b37dd5da0b4b2b905442",
+    "coast_comparison.geojson": "851085fe6f84f9fad447a3bbed0eda463bd9ca6832f2e6cb28f65f042581c3a5",
+    "roads.ply": "8fe25fc8c432adf7ab41d4c9cfc569e33dbe596f9a8876c2afa72386388af24a",
+    "terrain.ply": "e3466baff9c5135efc03780f68cf6e2cf99630991aa96d5ecec5fb721400e780",
+    "water_overlay.ply": "c24c3cde5b51cea39d4cbe68d3502a6e7450bfe0b820bda3e09aef1a5952925d"
+  }
+}

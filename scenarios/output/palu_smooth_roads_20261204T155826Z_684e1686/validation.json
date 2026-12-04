@@ -1,0 +1,27 @@
+{
+  "status": "all variants loaded; viewer constructed; browser unverified; no RF calculation",
+  "variants": {
+    "A": [
+      "buildings",
+      "ground",
+      "roads_visual"
+    ],
+    "B0": [
+      "buildings",
+      "ground",
+      "roads_visual"
+    ],
+    "B1": [
+      "buildings",
+      "ground",
+      "roads_visual",
+      "rubble"
+    ],
+    "B2": [
+      "buildings",
+      "ground",
+      "roads_visual",
+      "rubble"
+    ]
+  }
+}

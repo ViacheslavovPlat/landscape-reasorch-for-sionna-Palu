@@ -1,0 +1,16 @@
+{
+  "status": "visual overlay only, no propagation",
+  "tests": "four RT scenes loaded; preview widget constructed; overlay adds one THREE object while Sionna scene objects stay unchanged; notebook handler executed; browser rendering not verified",
+  "counts": {
+    "coast": 550,
+    "gedtm_additional": 167
+  },
+  "water_z_m_assumption": 0,
+  "input_sha256": {
+    "palu_scene_roads_water.ipynb": "45d77ed550b535fd655cc4cfbf287bfb8ab2519f53c6444fe3eb74c8fef0893e",
+    "scripts\\palu_water_overlay.py": "40586f58f7993b1a153325827ca59f659c9d0d5fccaa0863d65eda14654bc2f1",
+    "output\\palu_g2_water_union_20261123\\water_hypothesis.tif": "7623c1b7c9b5873b6f38080ba7f7b17ef4bd7e81528f8f2ab484a419c6a6ce1d",
+    "data\\palu\\assumptions.json": "e671f2fa9287a2a62e5bfb1b389943ff6f48f39a40b05faf651d88fcbd200e17"
+  },
+  "created_utc": "2026-12-04T16:02:05.034571+00:00"
+}

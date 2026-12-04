@@ -1,0 +1,46 @@
+{
+  "status": "experimental visual scene; G2 FAIL; not for radio coverage",
+  "method": "10m assumed sloped shore bank into hypothetical water to z=0; adjacent edge directions averaged; windows generated along exterior polygon edges, 1 row, 0.08m from facade",
+  "shore_offset_m_assumption": 10,
+  "shore_edges": 595,
+  "shore_edges_skipped_ambiguous": 41,
+  "shore_degenerate_triangles_removed": 4,
+  "shore_triangles": 1186,
+  "windows_count": 41426,
+  "window_rows": 1,
+  "window_width_m_assumption": 1.0,
+  "window_height_m_assumption": 1.2,
+  "window_colors": "illustrative; no facade data",
+  "windows_missing_ground_or_low_building": 0,
+  "base_scene": "D:\\Drone_Sim_Sionna\\scenarios\\output\\palu_sky_coast_20261204T161416Z_bc9b96f8",
+  "water_mask_and_z": "unverified; graphics only",
+  "limits": [
+    "window placement invented, not real building facade",
+    "10m slope not observed shoreline or bathymetry",
+    "synthetic trees and roads can overlap water",
+    "windows and blue water are pythreejs overlay and do not affect RT",
+    "scene remains unvalidated"
+  ],
+  "source_sha256": {
+    "coast": "851085fe6f84f9fad447a3bbed0eda463bd9ca6832f2e6cb28f65f042581c3a5",
+    "terrain": "5f5f4b506f2c728eadf3df1782b0968c25ba89e45c424f5fcba6e622a06dfab6",
+    "OSM": "66bbc3a0a61ca779ba41cd1200a366d3c95a5ea687be3883492686313c64ace8"
+  },
+  "files_sha256": {
+    "A.xml": "934a9cde86f28e08c500bacf0a871943f4d35daa48bbb156cfa715958610effc",
+    "A_buildings.ply": "064dd3512a342cc67a6918ee9f8cd9f21ca0fc0aed2f49c602eeac13983bd4d5",
+    "B0.xml": "f3b1ee977da27f51d0767e86da1c8de0e6b0f4dbe87663fd7f4a004211b2e66c",
+    "B0_buildings.ply": "921144058340ecb0b91eb8a67246dc2df168bb9e6f3f1358a47c0834c035b376",
+    "B1.xml": "75cd95d682803f1b908a09ee83c027c6c24874d353d61073092b21f63ec7e28f",
+    "B1_buildings.ply": "921144058340ecb0b91eb8a67246dc2df168bb9e6f3f1358a47c0834c035b376",
+    "B1_rubble.ply": "77f28b636fa71726f4f7ac2212659c85c845bc6636a89629d5832e01c9e7e1dd",
+    "B2.xml": "99ef35af3b113530f85ffb8874705b12c3c667dd67c6a1e830ed201d438dee28",
+    "B2_buildings.ply": "921144058340ecb0b91eb8a67246dc2df168bb9e6f3f1358a47c0834c035b376",
+    "B2_rubble.ply": "f4db243f0ab92c9e4128e2193cb123cdf4678884c123b37dd5da0b4b2b905442",
+    "roads.ply": "8fe25fc8c432adf7ab41d4c9cfc569e33dbe596f9a8876c2afa72386388af24a",
+    "shore_banks.ply": "b714592fb5dc10308d7550e61628f4ddd3468b1086125cdec111e1d48896d716",
+    "terrain.ply": "9462675ccd81957a216141229757d915eb8485a48c7c0cc853163e813f1cf00a",
+    "water_overlay.ply": "c24c3cde5b51cea39d4cbe68d3502a6e7450bfe0b820bda3e09aef1a5952925d",
+    "windows_triangles.npy": "77cea5a1d0ae25229bcb3b5979d3a8100626e583954321e316b7140d4e35d364"
+  }
+}

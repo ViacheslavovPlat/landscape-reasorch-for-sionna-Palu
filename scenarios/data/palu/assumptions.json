@@ -635,5 +635,95 @@
     "water_surface": "none",
     "footprints": "full G1 objects intersecting C3",
     "notebook": "palu_sionna_interactive.ipynb"
+  },
+  "palu_experimental_visual_20261204": {
+    "status": "experimental visual only, G2 FAIL; not authorized for radio coverage",
+    "ground": "GEDTM v1.1 unverified; unsmoothed horizontal raster tiles",
+    "water": "coastline-side OR GEDTM class2 unvalidated hypothesis; mask for visualization only; water holes no reflecting surface",
+    "building_height_default_m": 6,
+    "height_per_level_m": 3,
+    "base": "sampled GEDTM at representative point",
+    "itu_buildings": "concrete, unverified",
+    "itu_ground": "very_dry_ground, unverified",
+    "itu_rubble": "brick, visual distinction only, unverified",
+    "material_thickness_m": 0.1,
+    "rubble": "B0 removed, B1 clamp(0.33*h,0.5,3), B2 clamp(0.66*h,0.5,3) m",
+    "source_idea": "FEMA Debris Estimating Field Guide FEMA 329; volume heuristic, not pile geometry",
+    "limitations": "no claimed realistic terrain or real-world radio coverage"
+  },
+  "palu_visual_smooth_20261204": {
+    "status": "experimental visual only, G2 FAIL, no radio coverage",
+    "method": "each raster corner elevation is mean of adjacent valid land pixel heights; shared vertices and vertex normals",
+    "data_resolution": "same as source GEDTM; no extra information",
+    "water": "unverified water hypothesis; holes; no interpolation across water cells",
+    "building_placement": "unchanged bases from nearest original GEDTM; intersections may persist",
+    "source": "output/palu_smooth_visual_20261204T155407Z_3e0ae85c/provenance.json"
+  },
+  "visual_roads_20261204": {
+    "status": "experimental visualization only; G2 FAIL; not for radio",
+    "source": "EMSR317 07 PALU v3 transportation_l; exact road date not confirmed",
+    "width_m": {
+      "primary": 8,
+      "secondary": 6,
+      "local": 4,
+      "cart_track": 2,
+      "unknown": 4
+    },
+    "basis": "visual engineering assumptions, not measurements",
+    "surface": "ITU asphalt_concrete for every class as a visual assumption, including unpaved tracks; actual surfaces not checked",
+    "height_offset_m": 0.15,
+    "offset_reason": "avoid graphics overlap; not physical geometry",
+    "water": "no road geometry created on water or unknown holes; bridges not modeled"
+  },
+  "visual_water_overlay_20261204": {
+    "status": "visual overlay only; G2 FAIL; not a Sionna RT scene object; no radio coverage use",
+    "water_level_z_m": 0,
+    "water_level_status": "ASSUMPTION for visualization; not measured sea or inland water level",
+    "mask": "coastline-side OR GEDTM class2; unvalidated",
+    "label": "550 coastline-side cells and 167 GEDTM class2 cells; 0 water cells in C3; buffer only",
+    "implementation": "pythreejs-only overlay using Sionna 2.2.0 internal _preview_widget._p3s_scene, may need adaptation for other versions",
+    "no_water_reflection": true
+  },
+  "visual_trees_20261204": {
+    "status": "SYNTHETIC visualization only; not actual trees; no radio",
+    "count": 250,
+    "seed": 20261204,
+    "height_m_range": [
+      4,
+      8
+    ],
+    "crown_radius_m_range": [
+      1.3,
+      2.4
+    ],
+    "trunk_radius_m": 0.23,
+    "exclusion": "4m from buildings, 3m beyond assumed road half-width; excludes unvalidated hypothetical water and unknown; approximated representative pixel terrain",
+    "sources": "G1 complete footprints, EMSR317 07 v3 transport lines, GEDTM and hypothetical water",
+    "note": "artistic choice, not forest cover or ecosystem data"
+  },
+  "visual_smooth_coast_20261204": {
+    "status": "visualization hypothesis only; not accepted as shoreline; G2 FAIL; not for radio",
+    "smoothing_radius_m": 25,
+    "method": "morphological closing and opening of coastal water polygon; inland class2 remains unsmoothed; ground clipped to result",
+    "water_z_m": 0,
+    "water_z_status": "visual assumption not measurement",
+    "ground_corner_values": "average adjacent finite GEDTM pixels, including water-adjacent; no claimed accuracy gain",
+    "limitations": "roads and synthetic trees use original mask and may overlap new shoreline; shore area changed",
+    "provenance": "output/palu_smooth_coast_20261204T160812Z_0a1910ab/provenance.json"
+  },
+  "visual_sky_shore_20261204": {
+    "status": "experimental visualization only; G2 FAIL; not for radio",
+    "shore_banks": "vertical walls to assumed z=0 added at terrain boundary within 0.1m of water hypothesis; not bathymetry",
+    "sky": "blue viewer background, illustrative sun and clouds; not weather observations and not Sionna scene objects",
+    "water": "smoothed visual overlay at assumed z=0, no radio surface",
+    "limits": "water/land hypotheses unverified; shore remains approximate, roads and synthetic trees may overlap"
+  },
+  "visual_sloped_bank_windows_20261204": {
+    "status": "experimental visualization only; G2 FAIL; not for radio",
+    "shore_bank": "average adjacent edge water-directed normals, extend 10m into water down to assumed z=0; fallback for ambiguous geometry; not bathymetry",
+    "windows": "invented rectangular panes on OSM footprint exteriors, one row, approximate 1m x 1.2m, no real facade evidence; viewer only",
+    "B_variants": "suppress windows for uniquely matched destroyed buildings in B0/B1/B2",
+    "assumptions": "all sizes and placements illustrative; buildings height 6m assumed",
+    "limitations": "29 tiny/ambiguous shore edges need review; camera rendering not visually confirmed"
   }
 }

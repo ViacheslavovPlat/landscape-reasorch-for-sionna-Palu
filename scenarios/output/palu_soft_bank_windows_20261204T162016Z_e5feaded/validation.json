@@ -1,0 +1,34 @@
+{
+  "status": "PASS load and window widget creation; browser unverified; visual only",
+  "scenes": {
+    "A": [
+      "buildings",
+      "ground",
+      "roads_visual",
+      "shore_banks"
+    ],
+    "B0": [
+      "buildings",
+      "ground",
+      "roads_visual",
+      "shore_banks"
+    ],
+    "B1": [
+      "buildings",
+      "ground",
+      "roads_visual",
+      "rubble",
+      "shore_banks"
+    ],
+    "B2": [
+      "buildings",
+      "ground",
+      "roads_visual",
+      "rubble",
+      "shore_banks"
+    ]
+  },
+  "A_windows": 41426,
+  "B_windows": 40006,
+  "shore_edges_skipped": 29
+}
